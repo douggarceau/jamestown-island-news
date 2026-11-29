@@ -1,16 +1,16 @@
 {
- "updated": "2026-11-29T09:25:13Z",
+ "updated": "2026-11-29T10:24:44Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-11-29T08:48:00Z",
-   "wdir": 260,
-   "wspd_kt": 11.1,
-   "gst_kt": 15.0,
-   "pres_mb": 1009.9,
+   "time": "2026-11-29T09:48:00Z",
+   "wdir": 250,
+   "wspd_kt": 8.9,
+   "gst_kt": 12.1,
+   "pres_mb": 1010.8,
    "atmp_f": 47,
    "wtmp_f": 54
   },
@@ -18,40 +18,40 @@
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-11-29T08:48:00Z",
-   "wdir": 240,
+   "time": "2026-11-29T09:48:00Z",
+   "wdir": 250,
    "wspd_kt": 2.9,
    "gst_kt": 6.0,
-   "pres_mb": 1009.6,
-   "atmp_f": 45
+   "pres_mb": 1010.6,
+   "atmp_f": 44
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-11-29T08:48:00Z",
-   "wdir": 250,
-   "wspd_kt": 9.9,
-   "gst_kt": 13.0,
-   "pres_mb": 1009.4,
-   "atmp_f": 45,
-   "wtmp_f": 51
+   "time": "2026-11-29T09:48:00Z",
+   "wdir": 240,
+   "wspd_kt": 8.0,
+   "gst_kt": 12.1,
+   "pres_mb": 1010.3,
+   "atmp_f": 46,
+   "wtmp_f": 52
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-11-29T08:00:00Z",
-   "atmp_f": 47
+   "time": "2026-11-29T09:30:00Z",
+   "atmp_f": 46
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-11-29T09:00:00Z",
-   "wvht_ft": 9.5,
-   "dpd_s": 10.0,
-   "mwd": 200,
+   "time": "2026-11-29T10:00:00Z",
+   "wvht_ft": 9.2,
+   "dpd_s": 11.0,
+   "mwd": 188,
    "atmp_f": 51,
    "wtmp_f": 56
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-11-29T09:00:00Z",
-   "wdir": 280,
-   "wspd_kt": 24.1,
-   "gst_kt": 27.0,
-   "pres_mb": 1010.0
+   "time": "2026-11-29T10:00:00Z",
+   "wdir": 290,
+   "wspd_kt": 21.0,
+   "gst_kt": 22.9,
+   "pres_mb": 1011.3
   }
  ],
  "uscg": [
