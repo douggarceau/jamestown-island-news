@@ -330,6 +330,10 @@ def main():
         import info_pages; info_pages.main()
     except Exception as ex:
         print('info pages skipped:', ex)
+    try:  # This Week, Visitor Guide, Corrections and the search index of site pages (tools/reader_pages.py)
+        import reader_pages; reader_pages.main()
+    except Exception as ex:
+        print('reader pages skipped:', ex)
     print(f'{len(L)} stories')
 
 

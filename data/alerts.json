@@ -1,0 +1,4 @@
+{
+  "note": "Breaking alerts for the red banner at the top of every page. Add an item only when an official source (town, state, utility, police, fire, NWS, RITBA, water department) shows a current alert. Each item: text (one plain line), source (who said it), url (the official page), expires (YYYY-MM-DDTHH:MM in Jamestown time). Expired items stop showing on their own. NWS warnings for Jamestown are added by the page itself.",
+  "alerts": []
+}

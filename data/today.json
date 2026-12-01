@@ -1,0 +1,13 @@
+{
+  "note": "Today on the Island box. Hours come from each office's own site (read Oct. 28, 2026, for data/visit.json). days: 0=Sun..6=Sat. Holidays may differ.",
+  "ferry": [
+    {"from": "2026-10-13", "to": "2027-05-15", "text": "Jamestown Newport Ferry: off season. The 2026 season ended Oct. 12.", "url": "https://cruiseri.com/jamestown-newport-ferry/hop-on-hop-off/"}
+  ],
+  "ferry_default": {"text": "Jamestown Newport Ferry schedule", "url": "https://cruiseri.com/jamestown-newport-ferry/hop-on-hop-off/"},
+  "open": [
+    {"name": "Town Hall", "url": "https://jamestownri.gov/", "hours": {"1": ["08:00", "16:30"], "2": ["08:00", "16:30"], "3": ["08:00", "16:30"], "4": ["08:00", "16:30"], "5": ["08:00", "16:30"]}},
+    {"name": "Library", "url": "https://jplri.org/", "hours": {"1": ["09:00", "20:00"], "2": ["09:00", "20:00"], "3": ["09:00", "20:00"], "4": ["09:00", "17:00"], "5": ["09:00", "17:00"], "6": ["09:00", "17:00"]}},
+    {"name": "Transfer Station", "url": "https://www.jamestownri.gov/trashandrecycling", "hours": {"0": ["08:30", "15:30"], "1": ["08:30", "15:30"], "4": ["08:30", "15:30"], "5": ["08:30", "15:30"], "6": ["08:30", "15:30"]}},
+    {"name": "Recreation Center", "url": "https://www.jamestownri.gov/parksandrec", "hours": {"1": ["08:00", "16:30"], "2": ["08:00", "16:30"], "3": ["08:00", "16:30"], "4": ["08:00", "16:30"], "5": ["08:00", "16:30"]}}
+  ]
+}

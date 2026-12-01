@@ -1,0 +1,5 @@
+{
+  "note": "Push alerts by OneSignal. Off until the owner makes a OneSignal account and adds this site. Then set appId and enabled true.",
+  "enabled": false,
+  "appId": ""
+}
