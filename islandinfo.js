@@ -42,12 +42,13 @@ window.T27.rails=function(l,r,P){
   return '<li><a href="'+E(e.href||'#')+'"'+(e.ext?' target="_blank" rel="noopener"':'')+'>'+E(e.bigText)+'</a><small>'+E(w)+(e.name?' · '+E(e.name):'')+'</small></li>'}).join('')+
   '<li><a href="/?go=cal">Full calendar</a></li></ul></nav>'};
 /* phones: a dropdown in the section menu */
-function sel(){const n=document.getElementById('nav');if(!n||n.querySelector('.ii27sel'))return!!n;
+function sel(){const n=document.getElementById('nav');if(n&&n.querySelector('.ii27sel'))return true;
+ /* wait until theme27.js has built the menu buttons: it skips building them if any .nb27 is already there */
+ if(!n||!n.querySelector('button.nb27'))return false;
  const s=document.createElement('select');s.className='nb27 ii27sel';s.setAttribute('aria-label','Island Info');s.style.order=49;
  s.innerHTML='<option value="">Island Info</option>'+T.map(t=>'<option value="/info/'+t[0]+'/">'+E(t[1])+'</option>').join('')+'<option value="/info/">All Island Info</option>';
  s.addEventListener('change',()=>{if(s.value)location.href=s.value});n.appendChild(s);return true}
-if(!sel()){const iv=setInterval(()=>{if(sel())clearInterval(iv)},300);setTimeout(()=>clearInterval(iv),20000)}
-document.addEventListener('DOMContentLoaded',sel);
+const iv=setInterval(()=>{if(sel())clearInterval(iv)},250);setTimeout(()=>clearInterval(iv),30000);
 const st=document.createElement('style');st.textContent=
 '#rails27.ii27 .c::before,#rails27.ii27 .c>*:first-child::before{content:none!important;display:none!important}'+
 '#rails27.ii27 .c{gap:0!important}'+
