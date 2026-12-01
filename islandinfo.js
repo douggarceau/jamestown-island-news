@@ -4,7 +4,13 @@
    theme27.js calls window.T27.rails(left, right, pool, esc) in place of drawing event boxes. */
 (function(){
 window.II_TOPICS=[
+ ['things-to-do-today','Things To Do Today'],
+ ['weather-forecast','Weather Forecast'],
+ ['emergency-contacts','Emergency Contacts'],
+ ['ferry-and-bridge-status','Ferry and Bridge Status'],
  ['town-council-and-town-hall','Town Council and Town Hall'],
+ ['meetings-this-week','Meetings This Week'],
+ ['town-services-a-to-z','Town Services A to Z'],
  ['library','Library'],
  ['churches-and-sunday-services','Churches and Sunday Services'],
  ['recreation-and-senior-centers','Recreation and Senior Centers'],
@@ -15,7 +21,8 @@ window.II_TOPICS=[
  ['storms-and-power-outages','Storms and Power Outages'],
  ['water-notices','Water Notices'],
  ['schools','Schools'],
- ['shops-and-restaurants-hours','Shops and Restaurants Hours'],
+ ['dining-guide','Dining Guide'],
+ ['shop-local','Shop Local'],
  ['markets-and-farm-stands','Markets and Farm Stands'],
  ['harbor-and-moorings','Harbor and Moorings'],
  ['beach-and-park-passes','Beach and Park Passes'],
@@ -29,7 +36,15 @@ window.II_TOPICS=[
  ['property-tax-and-town-deadlines','Property Tax and Town Deadlines'],
  ['fishing','Fishing'],
  ['public-restrooms','Public Restrooms'],
- ['wi-fi-and-cell-coverage','Wi-Fi and Cell Coverage']];
+ ['wi-fi-and-cell-coverage','Wi-Fi and Cell Coverage'],
+ ['kids-and-families','Kids and Families'],
+ ['arts-and-music','Arts and Music'],
+ ['outdoors','Outdoors'],
+ ['getting-here','Getting Here'],
+ ['live-webcams','Live Webcams'],
+ ['community-board','Community Board'],
+ ['volunteer-opportunities','Volunteer Opportunities'],
+ ['obituaries-and-memorials','Obituaries and Memorials']];
 const T=window.II_TOPICS;
 const E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mins=t=>{const m=String(t||'').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/i);return m?(+m[1]%12+(m[3].toLowerCase()==='p'?12:0))*60+(+(m[2]||0)):9999};

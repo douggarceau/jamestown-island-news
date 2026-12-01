@@ -29,10 +29,16 @@ TOWN = 'https://www.jamestownri.gov'
 
 # slug, title, one-line description, story regex (title, dek, search fields), official links [(label, url)]
 TOPICS = [
+    ('things-to-do-today', 'Things To Do Today', "What's on in Jamestown today and this week: events, music, library programs and outings.", 'things to do|this weekend|\\bconcerts?\\b|\\bfestival\\b|holiday stroll|tree lighting|open house|\\bstorytime\\b|live music', [('Jamestown Island News: Island calendar', '/?go=cal'), ('Jamestown Chamber of Commerce: Events', 'https://www.jamestownrichamber.com/events/'), ('Town of Jamestown: Calendar', 'https://www.jamestownri.gov/calendar')]),
+    ('weather-forecast', 'Weather Forecast', 'The five-day forecast for Jamestown with wind, plus the Narragansett Bay marine forecast.', '\\bforecast\\b|\\bweather\\b|wind (advisory|warning)|small craft|\\bgale\\b|heat advisory|\\bfreez\\w+|\\bsnow\\b|\\bfrost\\b', [('National Weather Service: Jamestown forecast', 'https://forecast.weather.gov/MapClick.php?lat=41.4968&lon=-71.3672'), ('National Weather Service: Narragansett Bay marine forecast', 'https://forecast.weather.gov/shmrn.php?mz=anz236'), ('National Weather Service: Boston/Norton office', 'https://www.weather.gov/box/')]),
+    ('emergency-contacts', 'Emergency Contacts', 'In an emergency, call 911. Everyday contacts for police, fire, the harbor, animal control and power outages.', 'emergency (contacts?|numbers?|management|alerts?|notices?)|\\b911\\b|harbormaster|animal control', [('Town of Jamestown: Police Department', 'https://www.jamestownri.gov/police'), ('Jamestown Fire Department', 'https://www.jamestownfd.com/'), ('Town of Jamestown: Harbor Office', 'https://www.jamestownri.gov/harbor'), ('Town of Jamestown: Animal Control', 'https://www.jamestownri.gov/town-departments/police/animal-control'), ('Rhode Island Energy: Outage Central', 'https://www.rienergy.com/ri-home/outage-central/'), ('Town of Jamestown: Staff Directory', 'https://www.jamestownri.gov/staffdirectory')]),
+    ('ferry-and-bridge-status', 'Ferry and Bridge Status', 'The Jamestown Newport Ferry season and schedule, and notices for the Newport Pell and Jamestown Verrazzano bridges.', '(?<!east )(?<!west )\\bferr(y|ies)\\b|newport pell|pell bridge|verrazzano|bridge (closures?|lanes?|tolls?|work)|\\bRITBA\\b', [('Jamestown Newport Ferry', 'https://cruiseri.com/jamestown-newport-ferry/hop-on-hop-off/'), ('RI Turnpike and Bridge Authority', 'https://www.ritba.org/'), ('RIDOT: Travel Advisories', 'https://www.dot.ri.gov/travel/traveladvisories.php'), ('RIDOT: Traffic Cameras, Newport County', 'https://www.dot.ri.gov/travel/cameras_ncounty.php')]),
     ('town-council-and-town-hall', 'Town Council and Town Hall',
      'Town Council meetings, votes and notices from Jamestown Town Hall, 93 Narragansett Avenue.',
      r'\btown council\b|\btown hall\b|town administrator|town clerk|town meeting|financial town meeting|planning commission|zoning board',
      [('Town of Jamestown: Town Council', 'https://www.jamestownri.gov/towncouncil'), ("Town of Jamestown: Town Clerk's Office", 'https://www.jamestownri.gov/clerk'), ('Town of Jamestown: Meeting Calendar', 'https://www.jamestownri.gov/calendar')]),
+    ('meetings-this-week', 'Meetings This Week', 'Jamestown town board and commission meetings, with agendas and how to watch.', '(town|council|committee|commission|board|zoning|planning)\\b[^.]{0,40}\\bmeets?\\b|(town|council|committee|commission|board|financial town) meetings?|\\bagendas?\\b|public hearing|work session', [('Town of Jamestown: Meeting Calendar', 'https://www.jamestownri.gov/calendar'), ('Town of Jamestown: Watch Live Streamed Town Meetings', 'https://www.jamestownri.gov/how-do-i/watch-live-streamed-town-meetings'), ('Town of Jamestown: Town Council', 'https://www.jamestownri.gov/towncouncil')]),
+    ('town-services-a-to-z', 'Town Services A to Z', 'Jamestown town services in one place: permits, transfer station sticker, beach pass, dog license, taxes and more.', '\\bpermits?\\b|transfer station sticker|\\bstickers?\\b|town clerk|dog licen[sc]es?|voter registration|\\bassessor\\b|building (permit|official)', [('Town of Jamestown: Permits', 'https://www.jamestownri.gov/permits'), ("Town of Jamestown: Town Clerk's Office", 'https://www.jamestownri.gov/clerk'), ('Town of Jamestown: Trash and Recycling (transfer station)', 'https://www.jamestownri.gov/trashandrecycling'), ('Town of Jamestown: Mackerel Cove Beach and Resident Pass', 'https://www.jamestownri.gov/mackerelcove'), ('Town of Jamestown: Dog License', 'https://www.jamestownri.gov/doglicense'), ('Town of Jamestown: Tax Collector', 'https://www.jamestownri.gov/taxcollector'), ('Town of Jamestown: Building and Code Enforcement', 'https://www.jamestownri.gov/buuildingzoning'), ('Town of Jamestown: Planning and Zoning', 'https://www.jamestownri.gov/planning'), ('Town of Jamestown: Staff Directory', 'https://www.jamestownri.gov/staffdirectory')]),
     ('library', 'Library',
      'Programs and news from the Jamestown Philomenian Library, 26 North Road.',
      r'\blibrary\b|philomenian', [('Jamestown Philomenian Library', 'https://jplri.org/'), ('Jamestown Philomenian Library: Hours', 'https://jplri.org/hours')]),
@@ -63,15 +69,14 @@ TOPICS = [
     ('schools', 'Schools',
      'News from the Jamestown schools.',
      r'(?<!after-)\bschools?\b|school committee|superintendent|\bPTO\b', [('Jamestown School Department', 'https://jamestownschools.org/')]),
-    ('shops-and-restaurants-hours', 'Shops and Restaurants Hours',
-     'Hours, openings and closings for Jamestown shops and restaurants.',
-     r'\brestaurants?\b|reopen\w*|winter hours|holiday hours|new hours|now open|grand opening|closed for the season|\bbakery\b|\bdiner\b|\bshops?\b|\bshopping\b', [('Jamestown Chamber of Commerce: Dining', 'https://www.jamestownrichamber.com/welcome/dining'), ('Jamestown Chamber of Commerce: Shopping', 'https://www.jamestownrichamber.com/welcome/shopping')]),
+    ('dining-guide', 'Dining Guide', "Jamestown's restaurants, cafes and bakeries, with current hours, openings and closings.", '\\brestaurants?\\b|\\bcaf[eé]s?\\b|\\bbakery\\b|\\bbakeries\\b|\\bdiner\\b|\\bpizza\\w*\\b|\\bbrunch\\b|takeout|winter hours|holiday hours|reopen\\w*|closed for the season|grand opening|now open', [('Jamestown Chamber of Commerce: Dining', 'https://www.jamestownrichamber.com/welcome/dining')]),
+    ('shop-local', 'Shop Local', 'Island stores and their hours, and shopping events on the island.', '\\bshops?\\b|\\bshopping\\b|\\bstores?\\b|\\bboutiques?\\b|small business saturday|shop local|holiday stroll', [('Jamestown Chamber of Commerce: Shopping', 'https://www.jamestownrichamber.com/welcome/shopping')]),
     ('markets-and-farm-stands', 'Markets and Farm Stands',
      'Farmers markets and farm stands in Jamestown.',
      r"farmers'? market|farm ?stands?|\bmarket\b|\bfarms?\b", [('Town of Jamestown: Recreation Center (Monday farmers market)', 'https://www.jamestownri.gov/parksandfacilities'), ('RI DEM: 2026 approved farmers markets (PDF)', 'https://dem.ri.gov/sites/g/files/xkgbur861/files/2026-05/sfmnp-farmers-markets.pdf')]),
     ('harbor-and-moorings', 'Harbor and Moorings',
      'Harbor, mooring and boat ramp news in Jamestown.',
-     r'\bharbou?r\b|moorings?|\bmarina\b|boat ramps?|dinghy|harbormaster', [('Town of Jamestown: Harbor Office', 'https://www.jamestownri.gov/harbor'), ('Town of Jamestown: Harbor Management Commission', 'https://www.jamestownri.gov/harborcommission')]),
+     r'\bharbou?r\b|moorings?|\bmarina\b|boat ramps?|dinghy|harbormaster', [('Town of Jamestown: Harbor Office', 'https://www.jamestownri.gov/harbor'), ('Town of Jamestown: Harbor Management Commission', 'https://www.jamestownri.gov/harborcommission'), ('National Weather Service: Narragansett Bay marine forecast', 'https://forecast.weather.gov/shmrn.php?mz=anz236')]),
     ('beach-and-park-passes', 'Beach and Park Passes',
      'Beach and park passes and stickers, Mackerel Cove and the parks on the island.',
      r'\bbeach(es)?\b|park pass|\bstickers?\b|mackerel cove|state park', [('Town of Jamestown: Mackerel Cove Beach and Resident Pass', 'https://www.jamestownri.gov/mackerelcove'), ('Town of Jamestown: Resident Recreation Pass', 'https://www.jamestownri.gov/recpass'), ('RI State Parks: Beavertail State Park', 'https://riparks.ri.gov/parks/beavertail-state-park'), ('RI State Parks: State Beach Parking', 'https://riparks.ri.gov/beaches/beach-parking-faqs')]),
@@ -108,12 +113,21 @@ TOPICS = [
     ('wi-fi-and-cell-coverage', 'Wi-Fi and Cell Coverage',
      'Public Wi-Fi spots and cell coverage on the island.',
      r'wi-?fi|cell (service|coverage|towers?)|broadband|\binternet\b|hot ?spots?', [('FCC: How to use the National Broadband Map', 'https://help.bdc.fcc.gov/hc/en-us/articles/10467446103579-How-to-Use-the-FCC-s-National-Broadband-Map')]),
+    ('kids-and-families', 'Kids and Families', 'Programs and events in Jamestown for children, teens and families.', '\\bkids?\\b|\\bchildren\\b|\\bchild\\b|(?<!single-)(?<!single )\\bfamil(y|ies)\\b|storytime|\\bteens?\\b|\\btweens?\\b|\\btoddlers?\\b|\\bbaby\\b|\\bsanta\\b|\\byouth\\b', [('Town of Jamestown: Parks and Recreation', 'https://www.jamestownri.gov/parksandrec'), ('Jamestown Philomenian Library', 'https://jplri.org/'), ('Jamestown Philomenian Library: Teens', 'https://jplri.org/teenspace'), ('Jamestown School Department', 'https://jamestownschools.org/')]),
+    ('arts-and-music', 'Arts and Music', 'Gallery shows, live music and performances in Jamestown.', '\\bgallery\\b|\\bgalleries\\b|\\bartists?\\b|\\bexhibit\\w*|\\bmusic\\b|\\bconcerts?\\b|\\bband\\b|\\btheat(er|re)\\b|\\bkirtan\\b|\\bsongwriters?\\b|\\bperformances?\\b', [('Jamestown Island News: Island calendar', '/?go=cal'), ('Jamestown Chamber of Commerce: Events', 'https://www.jamestownrichamber.com/events/')]),
+    ('outdoors', 'Outdoors', 'Trails, parks, beaches and birding on the island.', '\\btrails?\\b|\\bhik(e|es|ing)\\b|\\bbirding\\b|\\bbirds?\\b|nature preserve|beavertail|fort wetherill|\\bpreserve\\b|land trust|conservation commission|\\bsanctuary\\b', [('RI State Parks: Beavertail State Park', 'https://riparks.ri.gov/parks/beavertail-state-park'), ('RI State Parks: Fort Wetherill State Park', 'https://riparks.ri.gov/parks/fort-wetherill-state-park'), ('Visit Rhode Island: Conanicut Island Sanctuary', 'https://www.visitrhodeisland.com/listing/conanicut-island-sanctuary/8312/'), ('Town of Jamestown: Parks and Recreation', 'https://www.jamestownri.gov/parksandrec')]),
+    ('getting-here', 'Getting Here', 'Getting to and around Jamestown: the bridges, the ferry, RIPTA buses, parking and bikes.', '\\bRIPTA\\b|bus (routes?|service|stops?|schedules?)|bike (rentals?|share)|\\bbicycl\\w*|\\bbikes?\\b|getting (here|there|around)', [('RIPTA: Jamestown', 'https://www.ripta.com/Jamestown'), ('RIPTA: Route 64', 'https://www.ripta.com/routes/64'), ('Jamestown Newport Ferry', 'https://cruiseri.com/jamestown-newport-ferry/hop-on-hop-off/'), ('RI Turnpike and Bridge Authority', 'https://www.ritba.org/'), ('Town of Jamestown: Permits (beach and overnight parking)', 'https://www.jamestownri.gov/permits')]),
+    ('live-webcams', 'Live Webcams', 'Official live cameras near Jamestown, including the bridges and roads.', 'webcams?|live cam(era)?s?|traffic cameras?', [('RIDOT: Traffic Cameras, Newport County', 'https://www.dot.ri.gov/travel/cameras_ncounty.php'), ('RIDOT: Traffic Cameras, South County', 'https://www.dot.ri.gov/travel/cameras_scounty.php')]),
+    ('community-board', 'Community Board', 'Notices from island groups: yard sales, club meetings, sales and swaps.', 'yard sales?|tag sales?|garden club|rotary|lions club|historical society|book sale|bake sale|\\bswap\\b|potluck|community supper|\\bcircle\\b', [('Jamestown Chamber of Commerce: Chamber and Community Events', 'https://www.jamestownrichamber.com/chamber-community-events'), ('Town of Jamestown: Calendar', 'https://www.jamestownri.gov/calendar'), ('Jamestown Philomenian Library', 'https://jplri.org/')]),
+    ('volunteer-opportunities', 'Volunteer Opportunities', 'Ways to volunteer in Jamestown: the fire department, town boards, the library and island groups.', 'volunteer\\w*|food drive|coat drive|toy drive|\\bfriends of\\b', [('Jamestown Fire Department', 'https://www.jamestownfd.com/'), ("Town of Jamestown: Town Clerk's Office (boards and commissions)", 'https://www.jamestownri.gov/clerk'), ('Jamestown Philomenian Library', 'https://jplri.org/')]),
+    ('obituaries-and-memorials', 'Obituaries and Memorials', 'Service times and memorials for Jamestown residents, from notices published by funeral homes and families.', '\\bobituar\\w*|memorial service|celebration of life|\\bfuneral\\b|calling hours|in memoriam', []),
 ]
 
 # stories that are not about Jamestown, Rhode Island, or that owner rules keep off these pages
 OTHER_JAMESTOWN = re.compile(r'Jamestown,? (N\.?Y\.?|New York|N\.?D\.?|North Dakota|N\.?C\.?|North Carolina|Va\.?|Virginia|Tenn\.?|Tennessee|Calif\.?|California|Ky\.?|Kentucky|Ohio|Pa\.?|Pennsylvania|Kan\.?|Kansas|Ind\.?|Indiana|Colo\.?|Colorado|Mich\.?|Michigan|Mo\.?|Missouri)\b')
 ROUNDUP = re.compile(r'(Today|Tonight|This Week(end)?) on the Island\b', re.I)
 JPRESS = re.compile(r'jamestown press|jamestownpress', re.I)
+BANNED = re.compile(r'\barts? cent(er|re)\b', re.I)  # owner rule: never this phrase on the site
 ANIMAL = re.compile(r'\b(dog|cat|seal|bird|deer|whale|turtle|animal|pet|fox|coyote|swan|goose|osprey|horse|puppy|kitten|dolphin)s?\b', re.I)
 HURT = re.compile(r'\b(injur\w*|dead|death|killed|died|stranded|euthaniz\w*|carcass|hit by|struck by|wounded|rescued?)\b', re.I)
 
@@ -127,7 +141,7 @@ def story_ok(x):
     if not pp.story_ok(x):
         return False
     full = pp.story_text(x) + ' ' + search_text(x)
-    if OTHER_JAMESTOWN.search(full) or JPRESS.search(full):
+    if OTHER_JAMESTOWN.search(full) or JPRESS.search(full) or BANNED.search(full):
         return False
     srcs = ' '.join(str(s.get('url') or '') + ' ' + str(s.get('outlet') or '') for s in (x.get('sources') or []) if isinstance(s, dict))
     if JPRESS.search(srcs):
@@ -164,6 +178,19 @@ fetch('https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predict
 </script>'''
 
 
+FORECAST_BOX = '''<h2>Forecast</h2>
+<div id="fc"><p class="none">Loading the forecast from the National Weather Service...</p></div>
+<script>
+(function(){
+const box=document.getElementById('fc'),E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+fetch('https://api.weather.gov/points/41.4968,-71.3673').then(r=>r.json()).then(j=>fetch(j.properties.forecast)).then(r=>r.json()).then(j=>{
+ const p=((j&&j.properties&&j.properties.periods)||[]).slice(0,10);if(!p.length)throw 0;
+ box.innerHTML='<ul class="rows">'+p.map(x=>'<li><b>'+E(x.name)+'</b> '+E(x.temperature)+'&deg;'+E(x.temperatureUnit)+' <small>'+E(x.shortForecast)+' · Wind '+E(x.windDirection)+' '+E(x.windSpeed)+'</small></li>').join('')+'</ul><p class="about" style="font-size:14px">From the National Weather Service forecast for Jamestown.</p>'})
+ .catch(()=>{box.innerHTML='<p class="none">The forecast could not be loaded here. Use the National Weather Service links below.</p>'});
+})();
+</script>'''
+
+
 def topic_page(t, sts):
     slug, title, desc, _, links = t
     canon = f'{SITE}/info/{slug}/'
@@ -171,7 +198,7 @@ def topic_page(t, sts):
     pdesc = f'{desc} {NAME} stories newest first, with official links.'
     ld = {'@context': 'https://schema.org', '@type': 'WebPage', '@id': canon, 'url': canon, 'name': ptitle, 'description': pdesc,
           'isPartOf': {'@type': 'WebSite', 'name': NAME, 'url': SITE + '/'}}
-    extra = TIDES_BOX % {'station': '8453742'} if slug == 'tides-and-sunset-times' else ''
+    extra = TIDES_BOX % {'station': '8453742'} if slug == 'tides-and-sunset-times' else FORECAST_BOX if slug == 'weather-forecast' else ''
     lrows = ''.join(f'<li><a href="{esc(u)}" rel="noopener">{esc(lab)}</a></li>' for lab, u in links)
     l_html = f'<h2>Official links</h2><ul class="rows">{lrows}</ul>' if lrows else ''
     srows = [f'<li><a href="{pp.story_url(x["slug"])}"><b>{esc(x["title"])}</b></a><small>{pp.long_day(x["date"])}</small>'
@@ -187,7 +214,7 @@ def topic_page(t, sts):
 def hub_page(items):
     canon = f'{SITE}/info/'
     title = f'Island Info: practical information for Jamestown, RI | {NAME}'
-    desc = 'Town services, tides, passes, schools, harbor, trash and more for Jamestown, Rhode Island, each with official links and our stories.'
+    desc = 'Weather, ferry and bridge status, town services, meetings, tides, passes, dining, schools, harbor and more for Jamestown, Rhode Island, each with official links and our stories.'
     rows = ''.join(f'<li><a href="/info/{t[0]}/"><b>{esc(t[1])}</b></a><small>{esc(t[2])} · {n} {"story" if n == 1 else "stories"}</small></li>'
                    for t, n in items)
     ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'url': canon, 'description': desc,
@@ -226,6 +253,12 @@ def main():
         latest[t[0]] = sts[0]['date'] if sts else ''
     # newest story date per topic: islandinfo.js marks a topic "new" when it got a story today or yesterday
     pp.write_if_changed('data/info-latest.json', json.dumps(latest, indent=0, sort_keys=True) + '\n')
+    # Shops and Restaurants Hours became Dining Guide and Shop Local: keep the old address working
+    pp.write_if_changed('info/shops-and-restaurants-hours/index.html',
+                        f'<!doctype html><html lang="en"><head><meta charset="utf-8"><title>Dining Guide | {esc(NAME)}</title>'
+                        f'<link rel="canonical" href="{SITE}/info/dining-guide/"><meta name="robots" content="noindex">'
+                        f'<meta http-equiv="refresh" content="0; url=/info/dining-guide/"></head><body>'
+                        f'<p><a href="/info/dining-guide/">Dining Guide</a> · <a href="/info/shop-local/">Shop Local</a></p></body></html>\n')
     hub = f'{SITE}/info/'
     keep = {hub: pp.write_if_changed('info/index.html', hub_page(items)), **keep}
     add_to_sitemap(keep, today)
