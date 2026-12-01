@@ -119,15 +119,16 @@
  function loadSearch(){if(PG)return;PG=[];J('data/pages.json',36e5).then(d=>{PG=(d&&d.pages)||[]});J('data/archive.json',36e5).then(d=>{ARC=Array.isArray(d)?d.filter(x=>x&&x.slug&&!/^(tech|nat)-/.test(x.slug)):[]})}
  function search(){const q=document.getElementById('nbQ'),p=document.getElementById('srPop');if(!q||!p||q.dataset.r27)return;q.dataset.r27='1';
   ['focus','pointerdown','input'].forEach(e=>q.addEventListener(e,loadSearch));
-  q.addEventListener('input',()=>setTimeout(()=>{const t=q.value.trim().toLowerCase();if(t.length<2||p.hidden&&!p.innerHTML)return;const w=t.split(/\s+/);
+  const run=()=>{p.querySelectorAll('.r27').forEach(e=>e.remove());const t=q.value.trim().toLowerCase();if(t.length<2||p.hidden&&!p.innerHTML)return;const w=t.split(/\s+/);
    const sc=(h,b)=>{let n=0;for(const x of w){if(h.includes(x))n+=3;else if(b.includes(x))n+=1;else return 0}return n};
    const live=new Set((()=>{try{return STORIES.map(s=>s.slug)}catch(_){return[]}})());
    const pg=(PG||[]).map(x=>({x,n:sc((x.title+' '+(x.words||'')).toLowerCase(),(x.desc||'').toLowerCase())})).filter(o=>o.n).sort((a,b)=>b.n-a.n).slice(0,6)
-    .map(o=>'<a class="pg27" href="'+U(o.x.url)+'">'+X(o.x.title)+'<span>'+X(o.x.kind||'Page')+'</span></a>');
+    .map(o=>'<a class="pg27 r27" href="'+U(o.x.url)+'">'+X(o.x.title)+'<span>'+X(o.x.kind||'Page')+'</span></a>');
    const ar=(ARC||[]).filter(s=>!live.has(s.slug)).map(s=>({s,n:sc((s.title+' '+(s.dek||'')).toLowerCase(),(s.body||[]).join(' ').toLowerCase())})).filter(o=>o.n).sort((a,b)=>b.n-a.n||String(b.s.date).localeCompare(a.s.date)).slice(0,5)
-    .map(o=>'<a href="/s/'+encodeURIComponent(o.s.slug)+'/">'+X(o.s.title)+'<span>Earlier story · '+X(o.s.date||'')+'</span></a>');
+    .map(o=>'<a class="r27" href="/s/'+encodeURIComponent(o.s.slug)+'/">'+X(o.s.title)+'<span>Earlier story · '+X(o.s.date||'')+'</span></a>');
    if(!pg.length&&!ar.length)return;const none=p.querySelector('.none');if(none)none.remove();
-   p.insertAdjacentHTML('afterbegin',pg.join(''));p.insertAdjacentHTML('beforeend',ar.join(''));p.hidden=false},0))}
+   p.insertAdjacentHTML('afterbegin',pg.join(''));p.insertAdjacentHTML('beforeend',ar.join(''));p.hidden=false};
+  q.addEventListener('input',()=>{setTimeout(run,0);setTimeout(()=>{if(q.value.trim().length>1&&!p.querySelector('.r27'))run()},400)})}
 
  /* ---------- 5. section menu links ---------- */
  function menu(){const n=document.getElementById('nav');if(!n||!n.querySelector('.nb27')||n.querySelector('.lk27'))return;
