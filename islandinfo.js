@@ -50,7 +50,7 @@ const T=window.II_TOPICS;
 const CAT={'emergency-contacts':0,'town-council-and-town-hall':0,'meetings-this-week':0,'town-services-a-to-z':0,'fire-department':0,'water-notices':0,'trash-and-recycling':0,'schools':0,'library':0,'library-museum-passes':0,'property-tax-and-town-deadlines':0,'pets-and-dog-licenses':0,'pharmacy-and-urgent-care-hours':0,'public-restrooms':0,'wi-fi-and-cell-coverage':0,'community-board':0,'volunteer-opportunities':0,'obituaries-and-memorials':0,'weather-forecast':1,'ferry-and-bridge-status':1,'storms-and-power-outages':1,'roads-and-bridges':1,'tides-and-sunset-times':1,'harbor-and-moorings':1,'getting-here':1,'parking':1,'gas-prices':1,'live-webcams':1,'things-to-do-today':2,'dining-guide':2,'shop-local':2,'markets-and-farm-stands':2,'beach-and-park-passes':2,'recreation-and-senior-centers':2,'yacht-club-and-golf-course':2,'fort-getty-and-east-ferry':2,'fishing':2,'outdoors':2,'kids-and-families':2,'arts-and-music':2,'churches-and-sunday-services':2};
 const GRP=[['Blue','Town Hall, safety and services'],['Yellow','Weather, water and getting around'],['White','Things to do, food and shopping']];
 const TG=[0,1,2].map(g=>T.filter(t=>CAT[t[0]]===g));
-const KEY='<div class="ii27key" aria-label="Color key">'+GRP.map((g,i)=>'<span><i class="ii27k'+i+'"></i>'+g[1]+'</span>').join('')+'<span><i class="ii27kn"></i>Flashing red NEW: a story today or yesterday</span></div>';
+const KEY='<div class="ii27key" aria-label="Color key">'+GRP.map((g,i)=>'<span><i class="ii27k'+i+'"></i>'+g[1]+'</span>').join('')+'<span><i class="ii27kn"></i>Flashing red NEW: a story today or yesterday (the left edge keeps its color)</span></div>';
 const E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mins=t=>{const m=String(t||'').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/i);return m?(+m[1]%12+(m[3].toLowerCase()==='p'?12:0))*60+(+(m[2]||0)):9999};
 /* "new" marker: a topic that got a story today or yesterday (data/info-latest.json, written by
@@ -92,6 +92,7 @@ const st=document.createElement('style');st.textContent=
 '#rails27 .ii27 li.ii27c0{background:#1F4FA8!important}#rails27 .ii27 li.ii27c0 a{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important}'+
 '#rails27 .ii27 li.ii27c1{background:#F2C230!important}#rails27 .ii27 li.ii27c1 a{color:#0A1F3D!important;-webkit-text-fill-color:#0A1F3D!important}'+
 '#rails27 .ii27 li.ii27c2{background:#F4EFE6!important}#rails27 .ii27 li.ii27c2 a{color:#0A1F3D!important;-webkit-text-fill-color:#0A1F3D!important}'+
+'#rails27 .ii27 li.ii27c0{border-left:7px solid #1F4FA8!important}#rails27 .ii27 li.ii27c1{border-left:7px solid #F2C230!important}#rails27 .ii27 li.ii27c2{border-left:7px solid #F4EFE6!important}'+
 '#rails27 .ii27 li.ii27new{background:#C8102E!important;animation:ii27b 1s steps(1,end) infinite}#rails27 .ii27 li.ii27new a{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;font-weight:700!important}'+
 '#rails27 .ii27 li a{flex:1}#rails27 .ii27 a .ii27n{float:right;font:800 9.5px/1.5 var(--f-tx,system-ui)!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#fff!important;-webkit-text-fill-color:#fff!important;margin-left:6px}'+
 '#rails27 .ii27 .ii27key{display:grid;gap:4px;margin:8px 0 10px!important;padding:0 2px!important}'+
