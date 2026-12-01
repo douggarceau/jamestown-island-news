@@ -57,7 +57,7 @@ const ymd=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'
 function isNew(slug){const d=NEW[slug];if(!d)return false;if(PRE)return true;const y=ymd(new Date(Date.now()-864e5));return d>=y}
 function marks(){document.querySelectorAll('#rails27 .ii27 a[data-ii]').forEach(a=>{const on=isNew(a.dataset.ii),li=a.parentNode,b=a.querySelector('.ii27n');li.classList.toggle('ii27new',on);if(on&&!b)a.insertAdjacentHTML('beforeend','<span class="ii27n">New</span>');else if(!on&&b)b.remove()});
  document.querySelectorAll('#nav select.ii27sel option[data-ii]').forEach(o=>{const on=isNew(o.dataset.ii),c=ROW[+o.dataset.n%3];o.textContent=(on?'NEW: ':'')+o.dataset.t;o.style.background=on?'#C8102E':c[0];o.style.color=on?'#FFFFFF':c[1]})}
-fetch('data/info-latest.json').then(r=>r.ok?r.json():{}).then(j=>{NEW=j||{};marks()}).catch(()=>{});
+fetch('/data/info-latest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{NEW=j||{};marks()}).catch(()=>{});
 window.T27=window.T27||{};
 window.T27.rails=function(l,r,P){
  l.innerHTML='<nav class="ii27" aria-label="Island Info"><h2>Island Info</h2><ul>'+T.map((t,i)=>'<li class="ii27c'+(i%3)+'"><a href="/info/'+t[0]+'/" data-ii="'+t[0]+'">'+E(t[1])+'</a></li>').join('')+'<li><a href="/info/">All Island Info</a></li></ul></nav>';marks();
