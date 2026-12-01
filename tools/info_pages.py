@@ -18,6 +18,7 @@ self-help items; no stories about hurt animals; story lists newest first; Jamest
 never cite the Jamestown Press; US units.
 """
 import json, os, re
+from datetime import datetime, timedelta
 from datetime import datetime
 
 import place_pages as pp
@@ -244,14 +245,29 @@ def main():
     today = datetime.now(TZ).date().isoformat()
     S = [x for x in sorted(pp.stories(), key=lambda x: x['date'], reverse=True) if story_ok(x)]
     keep, items, latest = {}, [], {}
+    head_dates = {}
+    yesterday = (datetime.now(TZ).date() - timedelta(days=1)).isoformat()
     for t in TOPICS:
         rx = re.compile(t[3], re.I)
         # daily roundups ("Today on the Island: ...") list many places; they count only when the topic is in the headline
         sts = [x for x in S if rx.search(x['title'] if ROUNDUP.match(x['title']) else search_text(x))]
         keep[f'{SITE}/info/{t[0]}/'] = pp.write_if_changed(f'info/{t[0]}/index.html', topic_page(t, sts))
         items.append((t, len(sts)))
-        latest[t[0]] = sts[0]['date'] if sts else ''
-    # newest story date per topic: islandinfo.js marks a topic "new" when it got a story today or yesterday
+        # "new" uses headlines only: a topic's name has to be in a story's headline, not just its keywords
+        head_dates[t[0]] = [x['date'] for x in S if rx.search(x['title'])]
+    # "new" tiers for islandinfo.js: red = a headline match today (at most MAX_RED topics, the busiest ones);
+    # "Updated" = a headline match yesterday, or a red-eligible topic beyond the cap. Anything older clears.
+    MAX_RED = 5
+    today = datetime.now(TZ).date().isoformat()
+    cands = [k for k, h in head_dates.items() if today in h]
+    reds = set(sorted(cands, key=lambda k: -head_dates[k].count(today))[:MAX_RED])
+    for k, h in head_dates.items():
+        if k in reds:
+            latest[k] = today
+        elif today in h or yesterday in h:
+            latest[k] = yesterday
+        else:
+            latest[k] = ''
     pp.write_if_changed('data/info-latest.json', json.dumps(latest, indent=0, sort_keys=True) + '\n')
     # Shops and Restaurants Hours became Dining Guide and Shop Local: keep the old address working
     pp.write_if_changed('info/shops-and-restaurants-hours/index.html',
