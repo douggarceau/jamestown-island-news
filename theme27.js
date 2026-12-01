@@ -25,7 +25,8 @@ const ITEMS=[
  ['Explore',()=>nav('visit')]];
 function nav(v,mode,days){MODE=mode||null;try{STATE.genre='all';STATE.cq='';if(days)STATE.cdays=days;else STATE.cdays=14}catch(_){}
  try{go(v)}catch(e){const b=document.querySelector('#nav [data-go="'+v+'"]');if(b)b.click()}}
-if(C.items)ITEMS.splice(0,ITEMS.length,...C.items.map(([t,v])=>[t,()=>nav(v)]));
+/* site tabs (optional window.T27.items = [[label, view, mode, days], ...]) */
+if(C.items){ITEMS.splice(0,ITEMS.length,...C.items.map(([t,v,m,d])=>[t,()=>nav(v,m,d)]));C.items.forEach(([t,v])=>{TABV[t]=v})}
 let cur='Now';
 function mark(){const mb=document.querySelector('#nav .more27');if(mb)mb.classList.toggle('on27',/^(Music|Tech|Explore)$/.test(cur));document.querySelectorAll('#nav .nb27').forEach(b=>{if(b.textContent===cur)b.setAttribute('aria-current','page');else b.removeAttribute('aria-current')});
  const sec=cur==='News'?'news':cur==='Tech'?'tech':cur==='Music'?'music':cur==='Calendar'?'calendar':cur==='Explore'?'explore':'';

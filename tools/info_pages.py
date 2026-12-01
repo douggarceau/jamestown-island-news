@@ -216,13 +216,16 @@ def add_to_sitemap(changed, today):
 def main():
     today = datetime.now(TZ).date().isoformat()
     S = [x for x in sorted(pp.stories(), key=lambda x: x['date'], reverse=True) if story_ok(x)]
-    keep, items = {}, []
+    keep, items, latest = {}, [], {}
     for t in TOPICS:
         rx = re.compile(t[3], re.I)
         # daily roundups ("Today on the Island: ...") list many places; they count only when the topic is in the headline
         sts = [x for x in S if rx.search(x['title'] if ROUNDUP.match(x['title']) else search_text(x))]
         keep[f'{SITE}/info/{t[0]}/'] = pp.write_if_changed(f'info/{t[0]}/index.html', topic_page(t, sts))
         items.append((t, len(sts)))
+        latest[t[0]] = sts[0]['date'] if sts else ''
+    # newest story date per topic: islandinfo.js marks a topic "new" when it got a story today or yesterday
+    pp.write_if_changed('data/info-latest.json', json.dumps(latest, indent=0, sort_keys=True) + '\n')
     hub = f'{SITE}/info/'
     keep = {hub: pp.write_if_changed('info/index.html', hub_page(items)), **keep}
     add_to_sitemap(keep, today)

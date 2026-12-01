@@ -1,7 +1,7 @@
 {
  "name": "Jamestown Island News",
  "short_name": "Jamestown",
- "description": "Jamestown, Rhode Island news, people, food and the island calendar.",
+ "description": "Current, practical news for Jamestown, Rhode Island: town notices, services, harbor, weather and the island calendar.",
  "id": "/",
  "start_url": "/?source=app",
  "scope": "/",
