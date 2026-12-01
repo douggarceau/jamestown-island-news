@@ -13,6 +13,10 @@ d=json.load(open(P));E=d['events']
 # (placeholders like 'Not published / not captured' or 'See official event page').
 _n=len(E);E=[e for e in E if str(e.get('url') or e.get('source_url') or '').startswith(('http://','https://'))]
 if len(E)!=_n:print('dropped',_n-len(E),'listings with no source link')
+# No sports on the public calendar (owner rule), applied to whole series by title.
+SPORT=re.compile(r'(?i)\b(tennis|basketball|soccer|hockey|football|baseball|softball|volleyball|lacrosse|pickleball|wrestling|golf)\b|\bvs\.? ')
+_n=len(E);E=[e for e in E if not SPORT.search(e.get('artists') or '')]
+if len(E)!=_n:print('dropped',_n-len(E),'sports listings')
 GENERIC={'Jamestown Public Calendar','jamestownri.gov',''}
 VSTOP=r"\b(saint|st|the|church|catholic|episcopal|chapel|parish|of|at|hall|center|centre)\b"
 def vnorm(v):
