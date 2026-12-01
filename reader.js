@@ -37,7 +37,7 @@
 #today27 .x{color:#8A9DA1}
 #today27 .f{margin:6px 0 0;font-size:11px;color:#8A9DA1}
 @media(max-width:520px){#today27 li{grid-template-columns:1fr;gap:1px}}
-.d27{display:block;margin-top:3px;font:700 10px/1.2 var(--mono,monospace);letter-spacing:.08em;text-transform:uppercase;color:#8A9DA1}
+.d27.d27{display:block;margin-top:3px;font:700 10px/1.2 var(--mono,monospace);letter-spacing:.08em;text-transform:uppercase;color:#8A9DA1}
 .upd27{display:block;margin-top:4px;font:600 12px/1.3 var(--body,system-ui);color:#8A9DA1}
 #srPop a.pg27 span{color:#D4ECF5}
 :root #nav .nb27.lk27{order:45;text-decoration:none}
@@ -65,8 +65,8 @@
 
  /* ---------- 2. today on the island ---------- */
  function sun(dateStr){/* NOAA solar equations; returns [sunrise,sunset] Date */
-  const rad=Math.PI/180,d=new Date(dateStr+'T12:00:00Z'),jd=d.getTime()/864e5+2440587.5,n=jd-2451545+0.0008;
-  const Js=n-(-LON)/360,M=(357.5291+0.98560028*Js)%360,C=1.9148*Math.sin(M*rad)+0.02*Math.sin(2*M*rad)+0.0003*Math.sin(3*M*rad);
+  const rad=Math.PI/180,d=new Date(dateStr+'T12:00:00Z'),jd=d.getTime()/864e5+2440587.5,n=Math.round(jd-2451545+0.0008);
+  const Js=n-LON/360,M=(357.5291+0.98560028*Js)%360,C=1.9148*Math.sin(M*rad)+0.02*Math.sin(2*M*rad)+0.0003*Math.sin(3*M*rad);
   const lam=(M+C+180+102.9372)%360,Jt=2451545+Js+0.0053*Math.sin(M*rad)-0.0069*Math.sin(2*lam*rad);
   const dec=Math.asin(Math.sin(lam*rad)*Math.sin(23.4397*rad)),w=Math.acos((Math.sin(-0.833*rad)-Math.sin(LAT*rad)*Math.sin(dec))/(Math.cos(LAT*rad)*Math.cos(dec)))/rad;
   const t=j=>new Date((j-2440587.5)*864e5);return [t(Jt-w/360),t(Jt+w/360)]}
@@ -106,7 +106,7 @@
  const full=s=>new Date(s+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',weekday:'long',month:'long',day:'numeric',year:'numeric'});
  function stamps(){
   document.querySelectorAll('.cvside a[href^="?story="]:not([data-d27])').forEach(a=>{a.dataset.d27='1';const m=(a.getAttribute('href')||'').match(/story=([^&]+)/),s=m&&bySlug(decodeURIComponent(m[1]));
-   if(s&&s.date&&!a.querySelector('time')){const t=document.createElement('time');t.className='d27';t.dateTime=s.date;t.textContent=short(s.date);(a.lastElementChild||a).insertAdjacentElement('afterend',t)}});
+   if(s&&s.date&&!a.querySelector('time')){const t=document.createElement('time');t.className='d27';t.dateTime=s.date;t.textContent=short(s.date);(a.querySelector('b')||a).appendChild(t)}});
   const m=location.search.match(/[?&]story=([^&]+)/);if(!m)return;const s=bySlug(decodeURIComponent(m[1]));if(!s||!s.date)return;
   const art=document.querySelector('#main27 article');if(!art)return;const t=art.querySelector('.kick time, time');
   if(t&&!t.dataset.d27){t.dataset.d27='1';t.dateTime=s.date;t.textContent=full(s.date)}
@@ -135,7 +135,7 @@
 
  /* ---------- 6. corrections ---------- */
  function foot(){const f=document.querySelector('.ft27');if(!f||document.querySelector('.cor27'))return;
-  const p=document.createElement('p');p.className='cor27';p.innerHTML='We fix mistakes in the open. <a href="/corrections/">Corrections</a> &middot; Spotted an error? <a href="mailto:publisher@islandnewsmedia.com">publisher@islandnewsmedia.com</a>'+(PUSH?' &middot; <button type="button" id="push27">Urgent alerts on this device</button>':'');
+  const p=document.createElement('div');p.className='cor27';p.innerHTML='We fix mistakes in the open. <a href="/corrections/">Corrections</a> &middot; Spotted an error? <a href="mailto:publisher@islandnewsmedia.com">publisher@islandnewsmedia.com</a>'+(PUSH?' &middot; <button type="button" id="push27">Urgent alerts on this device</button>':'');
   f.insertAdjacentElement('afterend',p);const b=document.getElementById('push27');if(b)b.onclick=pushAsk}
 
  /* ---------- 7. push alerts (off until switched on) ---------- */
