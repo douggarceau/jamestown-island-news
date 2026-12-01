@@ -259,6 +259,10 @@ def main():
             os.remove(os.path.join(ROOT, 'img', 'share', f))
     sitemap(L)
     feed(L)
+    try:  # place pages (tools/place_pages.py) also add themselves to the sitemap just written
+        import place_pages; place_pages.main()
+    except Exception as ex:
+        print('place pages skipped:', ex)
     print(f'{len(L)} stories')
 
 
