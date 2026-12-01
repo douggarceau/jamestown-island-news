@@ -1,0 +1,32 @@
+{
+  "asof": "2026-12-01",
+  "about": "Sunday on the Island box (sunday.js). Regular Sunday times per church in 'sunday'. For a special Sunday, add \"dates\": {\"YYYY-MM-DD\": [\"times\"]} to a church; those times replace the regular ones that day. Every church is verified in Jamestown, RI 02835 from its own website.",
+  "churches": [
+    {
+      "name": "St. Mark Catholic Church",
+      "kind": "Mass",
+      "sunday": ["8:00 AM Mass", "10:30 AM Mass"],
+      "addr": "60 Narragansett Avenue",
+      "url": "https://stmarkjtn.org/",
+      "src": "stmarkjtn.org home page, read Dec 1, 2026 (Saturday Vigil 4 PM)"
+    },
+    {
+      "name": "St. Matthew's Episcopal Church",
+      "kind": "Service",
+      "sunday": ["8:00 AM", "10:00 AM with music"],
+      "addr": "87 Narragansett Avenue",
+      "url": "https://www.stmatthewsjamestown.org/",
+      "src": "stmatthewsjamestown.org worshiping page, read Dec 1, 2026 (Holy Eucharist Rite 2)"
+    },
+    {
+      "name": "Church at Four Corners",
+      "kind": "Service",
+      "sunday": ["9:30 AM"],
+      "addr": "99 Narragansett Avenue",
+      "note": "formerly Central Baptist Church",
+      "url": "https://www.churchatfourcorners.net/service-times/",
+      "src": "churchatfourcorners.net service times page, read Dec 1, 2026"
+    }
+  ],
+  "foot": "All in Jamestown, RI. Holiday times can change; check each church's own site."
+}
