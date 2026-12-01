@@ -228,7 +228,7 @@ function fitRails(){const box=document.getElementById('rails27'),w=document.quer
  const l=box.querySelector('.l'),r=box.querySelector('.r');l.style.width=r.style.width=cw+'px';l.style.left=Math.max(6,gl-cw)+'px';r.style.right=Math.max(6,gr-cw)+'px'}
 addEventListener('resize',()=>{clearTimeout(fitRails.t);fitRails.t=setTimeout(fitRails,120)});
 function rails27(){const w=document.querySelector('.wrap');if(!w)return;let box=document.getElementById('rails27');
- const P=pool2();if(!P.length)return;
+ const P=pool2();const IF=typeof C.rails==='function'?C.rails:null;/* a site can draw its own side columns (Jamestown: Island Info links) */if(!P.length&&!IF)return;
  const anchor=document.getElementById('hero27')||document.getElementById('main27')||document.getElementById('view');if(!anchor)return;
  const top=Math.max(0,Math.round(anchor.getBoundingClientRect().top-w.getBoundingClientRect().top));
  /* size from the content column, not the whole page: the rails themselves must not make the page taller */
@@ -236,6 +236,7 @@ function rails27(){const w=document.querySelector('.wrap');if(!w)return;let box=
  const sig=top+'|'+per+'|'+P.length;if(box&&R27sig===sig){fitRails();return}R27sig=sig;
  if(!box){box=document.createElement('div');box.id='rails27';box.setAttribute('aria-label','Events');box.innerHTML='<div class="c l"></div><div class="c r"></div>';w.appendChild(box)}
  box.style.top=top+'px';fitRails();
+ if(IF){box.classList.add('ii27');IF(box.querySelector('.l'),box.querySelector('.r'),P);return}
  const E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const card=e=>{const ev=e.ev||{};const d=ev.date?new Date(ev.date+'T12:00:00'):null;const when=[d?d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}):'',ev.time||e.when||''].filter(Boolean).join(' · ');
   const g='Event details →';

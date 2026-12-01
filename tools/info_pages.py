@@ -1,0 +1,233 @@
+#!/usr/bin/env python3
+"""Build the Island Info pages: one plain page per practical topic for residents and visitors.
+
+For every topic in TOPICS this writes:
+  info/<slug>/index.html   a one-line description, official source links, and the site's stories
+                           on that topic (STORIES in index.html + data/archive.json), newest first
+  info/index.html          a plain list of every topic
+and adds the pages to sitemap.xml (after share_pages.py has rewritten it).
+
+The side column on the front page (islandinfo.js) links to these pages; keep its topic list and
+this one in the same order with the same slugs.
+
+share_pages.py calls this at the end of every run, so the pages stay current with the stories.
+Run from anywhere: python3 tools/info_pages.py. Standard library only. No AI.
+
+Owner rules kept here: plain literal names; never the word "free"; no support-group, recovery or
+self-help items; no stories about hurt animals; story lists newest first; Jamestown, RI only;
+never cite the Jamestown Press; US units.
+"""
+import json, os, re
+from datetime import datetime
+
+import place_pages as pp
+
+SITE, ROOT, NAME, TZ = pp.SITE, pp.ROOT, pp.NAME, pp.TZ
+esc = pp.esc
+
+TOWN = 'https://www.jamestownri.gov'
+
+# slug, title, one-line description, story regex (title, dek, search fields), official links [(label, url)]
+TOPICS = [
+    ('town-council-and-town-hall', 'Town Council and Town Hall',
+     'Town Council meetings, votes and notices from Jamestown Town Hall, 93 Narragansett Avenue.',
+     r'\btown council\b|\btown hall\b|town administrator|town clerk|town meeting|financial town meeting|planning commission|zoning board',
+     []),
+    ('library', 'Library',
+     'Programs and news from the Jamestown Philomenian Library, 26 North Road.',
+     r'\blibrary\b|philomenian', []),
+    ('churches-and-sunday-services', 'Churches and Sunday Services',
+     "Service times and news from Jamestown's churches.",
+     r'\bchurch(es)?\b|\bchapel\b|episcopal|baptist|catholic|\bmass\b|sunday services?|quaker|(saint|st\.?) (matthew|mark)', []),
+    ('recreation-and-senior-centers', 'Recreation and Senior Centers',
+     'Programs at the Jamestown Recreation Center and the Jamestown Senior Center.',
+     r'recreation (center|department)|\brec center\b|senior (center|services)|teen center|parks and recreation', []),
+    ('yacht-club-and-golf-course', 'Yacht Club and Golf Course',
+     'News from Conanicut Yacht Club and the Jamestown Golf Course.',
+     r'yacht club|\bgolf\b', []),
+    ('fort-getty-and-east-ferry', 'Fort Getty and East Ferry',
+     'Fort Getty park and East Ferry: events, docks and notices.',
+     r'fort getty|east ferry', []),
+    ('trash-and-recycling', 'Trash and Recycling',
+     'Transfer station hours, curbside pickup and recycling notices in Jamestown.',
+     r'\btrash\b|recycl\w*|transfer station|garbage|curbside|bulky waste|leaf (pickup|collection)|\bcompost', []),
+    ('roads-and-bridges', 'Roads and Bridges',
+     'Road work, closures and notices for the Newport Pell and Jamestown Verrazzano bridges.',
+     r'road ?work|road closures?|\bdetours?\b|\bpaving\b|\bbridges?\b|verrazzano|\bRIDOT\b|\btolls?\b', []),
+    ('storms-and-power-outages', 'Storms and Power Outages',
+     'Storm warnings, power outages and emergency notices for Jamestown.',
+     r"\bstorms?\b|nor'?easter|(?<!Rhode Island )\bhurricanes?\b|blizzard|power outages?|\boutages?\b|\bflood(ing)?\b|\bsnow ?storm|emergency management", []),
+    ('water-notices', 'Water Notices',
+     'Jamestown water and sewer notices, including water use limits.',
+     r'water (notice|ban|restrictions?|main|department|quality|treatment|use|supply)|boil[- ]water|reservoir|\bsewer\b', []),
+    ('schools', 'Schools',
+     'News from the Jamestown schools.',
+     r'(?<!after-)\bschools?\b|school committee|superintendent|\bPTO\b', []),
+    ('shops-and-restaurants-hours', 'Shops and Restaurants Hours',
+     'Hours, openings and closings for Jamestown shops and restaurants.',
+     r'\brestaurants?\b|reopen\w*|winter hours|holiday hours|new hours|now open|grand opening|closed for the season|\bbakery\b|\bdiner\b|\bshops?\b|\bshopping\b', []),
+    ('markets-and-farm-stands', 'Markets and Farm Stands',
+     'Farmers markets and farm stands in Jamestown.',
+     r"farmers'? market|farm ?stands?|\bmarket\b|\bfarms?\b", []),
+    ('harbor-and-moorings', 'Harbor and Moorings',
+     'Harbor, mooring and boat ramp news in Jamestown.',
+     r'\bharbou?r\b|moorings?|\bmarina\b|boat ramps?|dinghy|harbormaster', []),
+    ('beach-and-park-passes', 'Beach and Park Passes',
+     'Beach and park passes and stickers, Mackerel Cove and the parks on the island.',
+     r'\bbeach(es)?\b|park pass|\bstickers?\b|mackerel cove|state park', []),
+    ('fire-department', 'Fire Department',
+     'News from the Jamestown Fire Department.',
+     r'fire department|fire station|firefighters?|fire chief|burn permit|\bfire\b', []),
+    ('tides-and-sunset-times', 'Tides and Sunset Times',
+     "Today's high and low tides and sunrise and sunset times for Jamestown.",
+     r'\btides?\b|sunset|sunrise', []),
+    ('parking', 'Parking',
+     'Parking rules, lots and notices in Jamestown.',
+     r'\bparking\b', []),
+    ('pharmacy-and-urgent-care-hours', 'Pharmacy and Urgent Care Hours',
+     'Pharmacy and urgent care hours for Jamestown.',
+     r'\bpharmac(y|ies)\b|urgent care|walk-in clinic|drug ?store|flu shots?', []),
+    ('gas-prices', 'Gas Prices',
+     'Where to check current gas prices near Jamestown.',
+     r'gas prices?|gasoline|gas stations?|heating oil|\bfuel prices?', []),
+    ('pets-and-dog-licenses', 'Pets and Dog Licenses',
+     'Dog licenses and pet rules in Jamestown.',
+     r'\bdogs?\b|\bpets?\b|\bleash\b|animal control|dog licen[sc]es?', []),
+    ('library-museum-passes', 'Library Museum Passes',
+     'Museum passes you can borrow from the Jamestown Philomenian Library.',
+     r'museum pass(es)?', []),
+    ('property-tax-and-town-deadlines', 'Property Tax and Town Deadlines',
+     'Property tax due dates and other Jamestown town deadlines.',
+     r'property tax|tax bills?|tax rate|\bassessor|revaluation|tax collector|\bdeadlines?\b|due date', []),
+    ('fishing', 'Fishing',
+     'Fishing around Jamestown, with Rhode Island saltwater license rules.',
+     r'\bfishing\b|fisherm[ae]n|\bstripers?\b|striped bass|shellfish\w*|quahog|clamming|\blobsters?\b', []),
+    ('public-restrooms', 'Public Restrooms',
+     'Public restrooms in Jamestown.',
+     r'restrooms?|\btoilets?\b|bathrooms?|comfort station', []),
+    ('wi-fi-and-cell-coverage', 'Wi-Fi and Cell Coverage',
+     'Public Wi-Fi spots and cell coverage on the island.',
+     r'wi-?fi|cell (service|coverage|towers?)|broadband|\binternet\b|hot ?spots?', []),
+]
+
+# stories that are not about Jamestown, Rhode Island, or that owner rules keep off these pages
+OTHER_JAMESTOWN = re.compile(r'Jamestown,? (N\.?Y\.?|New York|N\.?D\.?|North Dakota|N\.?C\.?|North Carolina|Va\.?|Virginia|Tenn\.?|Tennessee|Calif\.?|California|Ky\.?|Kentucky|Ohio|Pa\.?|Pennsylvania|Kan\.?|Kansas|Ind\.?|Indiana|Colo\.?|Colorado|Mich\.?|Michigan|Mo\.?|Missouri)\b')
+ROUNDUP = re.compile(r'(Today|Tonight|This Week(end)?) on the Island\b', re.I)
+JPRESS = re.compile(r'jamestown press|jamestownpress', re.I)
+ANIMAL = re.compile(r'\b(dog|cat|seal|bird|deer|whale|turtle|animal|pet|fox|coyote|swan|goose|osprey|horse|puppy|kitten|dolphin)s?\b', re.I)
+HURT = re.compile(r'\b(injur\w*|dead|death|killed|died|stranded|euthaniz\w*|carcass|hit by|struck by|wounded|rescued?)\b', re.I)
+
+
+def search_text(x):
+    parts = [x.get('title'), x.get('dek'), x.get('seo_title'), x.get('seo_desc')] + list(x.get('keywords') or [])
+    return ' '.join(str(p or '') for p in parts)
+
+
+def story_ok(x):
+    if not pp.story_ok(x):
+        return False
+    full = pp.story_text(x) + ' ' + search_text(x)
+    if OTHER_JAMESTOWN.search(full) or JPRESS.search(full):
+        return False
+    srcs = ' '.join(str(s.get('url') or '') + ' ' + str(s.get('outlet') or '') for s in (x.get('sources') or []) if isinstance(s, dict))
+    if JPRESS.search(srcs):
+        return False
+    if ANIMAL.search(full) and HURT.search(full):
+        return False
+    return True
+
+
+TIDES_BOX = '''<h2>Today in Jamestown</h2>
+<div id="tides"><p class="none">Loading today's tides from NOAA...</p></div>
+<script>
+(function(){
+const LAT=41.4968,LON=-71.3673,TZ='America/New_York',STATION='%(station)s';
+const box=document.getElementById('tides');
+const ymd=d=>d.toLocaleDateString('en-CA',{timeZone:TZ});
+const hm=d=>d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:TZ});
+/* sunrise and sunset from the NOAA solar position equations */
+function sun(dateStr,rise){const d=new Date(dateStr+'T12:00:00Z');const J=d/864e5+2440587.5;const n=Math.round(J-2451545.0009+LON/360);
+ const Js=2451545.0009-LON/360+n;const M=(357.5291+0.98560028*(Js-2451545))%%360,r=Math.PI/180;
+ const C=1.9148*Math.sin(M*r)+0.02*Math.sin(2*M*r)+0.0003*Math.sin(3*M*r);const L=(M+C+180+102.9372)%%360;
+ const Jt=Js+0.0053*Math.sin(M*r)-0.0069*Math.sin(2*L*r);const dec=Math.asin(Math.sin(L*r)*Math.sin(23.44*r));
+ const w=Math.acos((Math.sin(-0.833*r)-Math.sin(LAT*r)*Math.sin(dec))/(Math.cos(LAT*r)*Math.cos(dec)))/r;
+ return new Date(((rise?Jt-w/360:Jt+w/360)-2440587.5)*864e5)}
+const today=ymd(new Date());
+const sunRow='<li><b>Sunrise</b> '+hm(sun(today,true))+'</li><li><b>Sunset</b> '+hm(sun(today,false))+'</li>';
+const show=t=>{box.innerHTML='<ul class="rows">'+t+sunRow+'</ul><p class="about" style="font-size:14px">Tides are NOAA predictions for the Newport, RI station, across the bay from Jamestown. Sunrise and sunset are worked out for Jamestown with the NOAA solar equations. Times are Eastern.</p>'};
+const d=today.replace(/-/g,'');
+fetch('https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=jamestownislandnews&begin_date='+d+'&end_date='+d+'&datum=MLLW&station='+STATION+'&time_zone=lst_ldt&units=english&interval=hilo&format=json')
+ .then(r=>r.json()).then(j=>{const p=(j&&j.predictions)||[];if(!p.length)throw 0;
+  show(p.map(x=>{const t=new Date(x.t.replace(' ','T')+':00');return '<li><b>'+(x.type==='H'?'High tide':'Low tide')+'</b> '+t.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})+' <small>'+(+x.v).toFixed(1)+' feet</small></li>'}).join(''))})
+ .catch(()=>show('<li>Today\\'s tides could not be loaded here. Use the NOAA tide link below.</li>'));
+})();
+</script>'''
+
+
+def topic_page(t, sts):
+    slug, title, desc, _, links = t
+    canon = f'{SITE}/info/{slug}/'
+    ptitle = f'{title} in Jamestown, RI | {NAME}'
+    pdesc = f'{desc} {NAME} stories newest first, with official links.'
+    ld = {'@context': 'https://schema.org', '@type': 'WebPage', '@id': canon, 'url': canon, 'name': ptitle, 'description': pdesc,
+          'isPartOf': {'@type': 'WebSite', 'name': NAME, 'url': SITE + '/'}}
+    extra = TIDES_BOX % {'station': '8452660'} if slug == 'tides-and-sunset-times' else ''
+    lrows = ''.join(f'<li><a href="{esc(u)}" rel="noopener">{esc(lab)}</a></li>' for lab, u in links)
+    l_html = f'<h2>Official links</h2><ul class="rows">{lrows}</ul>' if lrows else ''
+    srows = [f'<li><a href="{pp.story_url(x["slug"])}"><b>{esc(x["title"])}</b></a><small>{pp.long_day(x["date"])}</small>'
+             + (f'<span class="d">{esc(x["dek"])}</span>' if x.get('dek') else '') + '</li>' for x in sts]
+    st_html = f'<ul class="rows">{"".join(srows)}</ul>' if srows else '<p class="none">No stories yet.</p>'
+    body = (f'<p class="crumbs"><a href="/">Jamestown Island News</a> · <a href="/info/">Island Info</a></p>'
+            f'<h1>{esc(title)}</h1><p class="about">{esc(desc)}</p>{extra}{l_html}'
+            f'<h2>Stories, newest first</h2>{st_html}'
+            f'<p class="more"><a href="/info/">All Island Info</a> · <a href="/?go=cal">All Jamestown events</a></p>')
+    return pp.shell(ptitle, pdesc, canon, ld, body)
+
+
+def hub_page(items):
+    canon = f'{SITE}/info/'
+    title = f'Island Info: practical information for Jamestown, RI | {NAME}'
+    desc = 'Town services, tides, passes, schools, harbor, trash and more for Jamestown, Rhode Island, each with official links and our stories.'
+    rows = ''.join(f'<li><a href="/info/{t[0]}/"><b>{esc(t[1])}</b></a><small>{esc(t[2])} · {n} {"story" if n == 1 else "stories"}</small></li>'
+                   for t, n in items)
+    ld = {'@context': 'https://schema.org', '@type': 'CollectionPage', 'name': title, 'url': canon, 'description': desc,
+          'hasPart': [{'@type': 'WebPage', 'url': f'{SITE}/info/{t[0]}/', 'name': t[1]} for t, _ in items]}
+    body = (f'<p class="crumbs"><a href="/">Jamestown Island News</a></p><h1>Island Info</h1>'
+            f'<p class="about">{esc(desc)}</p><h2>All topics</h2><ul class="rows">{rows}</ul>'
+            f'<p class="more"><a href="/?go=cal">All Jamestown events</a> · <a href="/places/">Places in Jamestown</a></p>')
+    return pp.shell(title, desc, canon, ld, body)
+
+
+def add_to_sitemap(changed, today):
+    p = os.path.join(ROOT, 'sitemap.xml')
+    if not os.path.exists(p):
+        return
+    s = open(p, encoding='utf-8').read()
+    old = dict(re.findall(r'<url><loc>(' + re.escape(SITE) + r'/info/[^<]*)</loc><lastmod>([^<]+)</lastmod>', s))
+    s = re.sub(r'<url><loc>' + re.escape(SITE) + r'/info/[^<]*</loc>.*?</url>\n?', '', s)
+    rows = []
+    for url in changed:
+        lm = today if changed[url] or url not in old else old[url]
+        rows.append(f'<url><loc>{url}</loc><lastmod>{lm}</lastmod><changefreq>daily</changefreq><priority>{"0.8" if url.endswith("/info/") else "0.6"}</priority></url>')
+    s = s.replace('</urlset>', '\n'.join(rows) + '\n</urlset>') if '</urlset>' in s else s
+    open(p, 'w', encoding='utf-8').write(s)
+
+
+def main():
+    today = datetime.now(TZ).date().isoformat()
+    S = [x for x in sorted(pp.stories(), key=lambda x: x['date'], reverse=True) if story_ok(x)]
+    keep, items = {}, []
+    for t in TOPICS:
+        rx = re.compile(t[3], re.I)
+        # daily roundups ("Today on the Island: ...") list many places; they count only when the topic is in the headline
+        sts = [x for x in S if rx.search(x['title'] if ROUNDUP.match(x['title']) else search_text(x))]
+        keep[f'{SITE}/info/{t[0]}/'] = pp.write_if_changed(f'info/{t[0]}/index.html', topic_page(t, sts))
+        items.append((t, len(sts)))
+    hub = f'{SITE}/info/'
+    keep = {hub: pp.write_if_changed('info/index.html', hub_page(items)), **keep}
+    add_to_sitemap(keep, today)
+    print(f'{len(TOPICS)} Island Info pages, {sum(keep.values())} changed')
+
+
+if __name__ == '__main__':
+    main()

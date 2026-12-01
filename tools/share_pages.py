@@ -326,6 +326,10 @@ def main():
         import place_pages; place_pages.main()
     except Exception as ex:
         print('place pages skipped:', ex)
+    try:  # Island Info topic pages (tools/info_pages.py), linked from the front page's side column
+        import info_pages; info_pages.main()
+    except Exception as ex:
+        print('info pages skipped:', ex)
     print(f'{len(L)} stories')
 
 
