@@ -220,7 +220,7 @@
 :root[data-t27]{--bg0:#07080A;--bg1:#0E1116;--bg2:#151922;--ln:#252B36;--tx0:#F5F6F8;--tx1:#C4CAD3;--tx2:#939BA8;--lk:#F5F6F8}
 :root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) body{background:var(--bg0)!important}
 /* masthead: flat white wordmark */
-:root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) .wm27 .n{background:none!important;-webkit-text-fill-color:#F5F6F8!important;color:#F5F6F8!important}
+:root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) .wm27 .n{background:none!important;-webkit-text-fill-color:var(--wm,#F5F6F8)!important;color:var(--wm,#F5F6F8)!important}
 :root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) .wm27 .r{background:var(--ln)!important}
 /* menu: current section = underline + bold, no fill */
 :root[data-t27]:not(#_):not(#t1):not(#t2):not(#t3):not(#t4):not(#t5):not(#t6) #nav .nb27[aria-current]{background:none!important;box-shadow:none!important;color:#fff!important;font-weight:700!important;text-decoration:underline;text-decoration-color:var(--a);text-decoration-thickness:2px;text-underline-offset:7px}
