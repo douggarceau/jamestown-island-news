@@ -43,7 +43,7 @@ ul.rows .d{display:block;color:#C9D6E3;font-size:15px;margin-top:3px}
 <div id="tides"><p class="none">Loading today's tides from NOAA...</p></div>
 <script>
 (function(){
-const LAT=41.4968,LON=-71.3673,TZ='America/New_York',STATION='8452660';
+const LAT=41.4968,LON=-71.3673,TZ='America/New_York',STATION='8453742';
 const box=document.getElementById('tides');
 const ymd=d=>d.toLocaleDateString('en-CA',{timeZone:TZ});
 const hm=d=>d.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit',timeZone:TZ});
@@ -56,12 +56,12 @@ function sun(dateStr,rise){const d=new Date(dateStr+'T12:00:00Z');const J=d/864e
  return new Date(((rise?Jt-w/360:Jt+w/360)-2440587.5)*864e5)}
 const today=ymd(new Date());
 const sunRow='<li><b>Sunrise</b> '+hm(sun(today,true))+'</li><li><b>Sunset</b> '+hm(sun(today,false))+'</li>';
-const show=t=>{box.innerHTML='<ul class="rows">'+t+sunRow+'</ul><p class="about" style="font-size:14px">Tides are NOAA predictions for the Newport, RI station, across the bay from Jamestown. Sunrise and sunset are worked out for Jamestown with the NOAA solar equations. Times are Eastern.</p>'};
+const show=t=>{box.innerHTML='<ul class="rows">'+t+sunRow+'</ul><p class="about" style="font-size:14px">Tides are NOAA predictions for the West Jamestown station. Sunrise and sunset are worked out for Jamestown with the NOAA solar equations. Times are Eastern.</p>'};
 const d=today.replace(/-/g,'');
 fetch('https://api.tidesandcurrents.noaa.gov/api/prod/datagetter?product=predictions&application=jamestownislandnews&begin_date='+d+'&end_date='+d+'&datum=MLLW&station='+STATION+'&time_zone=lst_ldt&units=english&interval=hilo&format=json')
  .then(r=>r.json()).then(j=>{const p=(j&&j.predictions)||[];if(!p.length)throw 0;
   show(p.map(x=>{const t=new Date(x.t.replace(' ','T')+':00');return '<li><b>'+(x.type==='H'?'High tide':'Low tide')+'</b> '+t.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})+' <small>'+(+x.v).toFixed(1)+' feet</small></li>'}).join(''))})
  .catch(()=>show('<li>Today\'s tides could not be loaded here. Use the NOAA tide link below.</li>'));
 })();
-</script><h2>Stories, newest first</h2><p class="none">No stories yet.</p><p class="more"><a href="/info/">All Island Info</a> · <a href="/?go=cal">All Jamestown events</a></p></main>
+</script><h2>Official links</h2><ul class="rows"><li><a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=8453742" rel="noopener">NOAA: Tide Predictions, West Jamestown</a></li><li><a href="https://tidesandcurrents.noaa.gov/noaatidepredictions.html?id=8452660" rel="noopener">NOAA: Tide Predictions, Newport</a></li></ul><h2>Stories, newest first</h2><p class="none">No stories yet.</p><p class="more"><a href="/info/">All Island Info</a> · <a href="/?go=cal">All Jamestown events</a></p></main>
 </body></html>
