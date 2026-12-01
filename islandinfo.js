@@ -46,6 +46,11 @@ window.II_TOPICS=[
  ['volunteer-opportunities','Volunteer Opportunities'],
  ['obituaries-and-memorials','Obituaries and Memorials']];
 const T=window.II_TOPICS;
+/* color meaning: each topic's row color says what kind of topic it is (key at the top of the list) */
+const CAT={'emergency-contacts':0,'town-council-and-town-hall':0,'meetings-this-week':0,'town-services-a-to-z':0,'fire-department':0,'water-notices':0,'trash-and-recycling':0,'schools':0,'library':0,'library-museum-passes':0,'property-tax-and-town-deadlines':0,'pets-and-dog-licenses':0,'pharmacy-and-urgent-care-hours':0,'public-restrooms':0,'wi-fi-and-cell-coverage':0,'community-board':0,'volunteer-opportunities':0,'obituaries-and-memorials':0,'weather-forecast':1,'ferry-and-bridge-status':1,'storms-and-power-outages':1,'roads-and-bridges':1,'tides-and-sunset-times':1,'harbor-and-moorings':1,'getting-here':1,'parking':1,'gas-prices':1,'live-webcams':1,'things-to-do-today':2,'dining-guide':2,'shop-local':2,'markets-and-farm-stands':2,'beach-and-park-passes':2,'recreation-and-senior-centers':2,'yacht-club-and-golf-course':2,'fort-getty-and-east-ferry':2,'fishing':2,'outdoors':2,'kids-and-families':2,'arts-and-music':2,'churches-and-sunday-services':2};
+const GRP=[['Blue','Town Hall, safety and services'],['Yellow','Weather, water and getting around'],['White','Things to do, food and shopping']];
+const TG=[0,1,2].map(g=>T.filter(t=>CAT[t[0]]===g));
+const KEY='<div class="ii27key" aria-label="Color key">'+GRP.map((g,i)=>'<span><i class="ii27k'+i+'"></i>'+g[1]+'</span>').join('')+'<span><i class="ii27kn"></i>Flashing red NEW: a story today or yesterday</span></div>';
 const E=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const mins=t=>{const m=String(t||'').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/i);return m?(+m[1]%12+(m[3].toLowerCase()==='p'?12:0))*60+(+(m[2]||0)):9999};
 /* "new" marker: a topic that got a story today or yesterday (data/info-latest.json, written by
@@ -60,7 +65,7 @@ function marks(){document.querySelectorAll('#rails27 .ii27 a[data-ii]').forEach(
 fetch('/data/info-latest.json',{cache:'no-cache'}).then(r=>r.ok?r.json():{}).then(j=>{NEW=j||{};marks()}).catch(()=>{});
 window.T27=window.T27||{};
 window.T27.rails=function(l,r,P){
- l.innerHTML='<nav class="ii27" aria-label="Island Info"><h2>Island Info</h2><ul>'+T.map((t,i)=>'<li class="ii27c'+(i%3)+'"><a href="/info/'+t[0]+'/" data-ii="'+t[0]+'">'+E(t[1])+'</a></li>').join('')+'<li><a href="/info/">All Island Info</a></li></ul></nav>';marks();
+ l.innerHTML='<nav class="ii27" aria-label="Island Info"><h2>Island Info</h2>'+KEY+'<ul>'+TG.map((G,g)=>G.map(t=>'<li class="ii27c'+g+'"><a href="/info/'+t[0]+'/" data-ii="'+t[0]+'">'+E(t[1])+'</a></li>').join('')).join('')+'<li><a href="/info/">All Island Info</a></li></ul></nav>';marks();
  const ev=(P||[]).filter(e=>e&&e.ev&&e.ev.date).slice().sort((a,b)=>(a.ev.date+String(mins(a.ev.time)).padStart(4,'0')).localeCompare(b.ev.date+String(mins(b.ev.time)).padStart(4,'0'))).slice(0,12);
  r.innerHTML='<nav class="ii27" aria-label="Upcoming Events"><h2>Upcoming Events</h2><ul>'+ev.map(e=>{const x=e.ev;const d=new Date(x.date+'T12:00:00');
   const w=[d.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric'}),x.time||''].filter(Boolean).join(' · ');
@@ -71,7 +76,7 @@ function sel(){const n=document.getElementById('nav');if(n&&n.querySelector('.ii
  /* wait until theme27.js has built the menu buttons: it skips building them if any .nb27 is already there */
  if(!n||!n.querySelector('button.nb27'))return false;
  const s=document.createElement('select');s.className='nb27 ii27sel';s.setAttribute('aria-label','Island Info');s.style.order=49;
- s.innerHTML='<option value="">Island Info</option>'+T.map((t,i)=>'<option value="/info/'+t[0]+'/" data-ii="'+t[0]+'" data-n="'+i+'" data-t="'+E(t[1])+'">'+E(t[1])+'</option>').join('')+'<option value="/info/">All Island Info</option>';
+ s.innerHTML='<option value="">Island Info</option><option value="" disabled>Red NEW = a story today or yesterday</option>'+TG.map((G,g)=>'<optgroup label="'+GRP[g][0]+': '+GRP[g][1]+'">'+G.map(t=>'<option value="/info/'+t[0]+'/" data-ii="'+t[0]+'" data-n="'+g+'" data-t="'+E(t[1])+'">'+E(t[1])+'</option>').join('')+'</optgroup>').join('')+'<option value="/info/">All Island Info</option>';
  s.addEventListener('change',()=>{if(s.value)location.href=s.value});n.appendChild(s);marks();return true}
 const iv=setInterval(()=>{if(sel())clearInterval(iv)},250);setTimeout(()=>clearInterval(iv),30000);
 const st=document.createElement('style');st.textContent=
@@ -89,7 +94,11 @@ const st=document.createElement('style');st.textContent=
 '#rails27 .ii27 li.ii27c2{background:#F4EFE6!important}#rails27 .ii27 li.ii27c2 a{color:#0A1F3D!important;-webkit-text-fill-color:#0A1F3D!important}'+
 '#rails27 .ii27 li.ii27new{background:#C8102E!important;animation:ii27b 1s steps(1,end) infinite}#rails27 .ii27 li.ii27new a{color:#FFFFFF!important;-webkit-text-fill-color:#FFFFFF!important;font-weight:700!important}'+
 '#rails27 .ii27 li a{flex:1}#rails27 .ii27 a .ii27n{float:right;font:800 9.5px/1.5 var(--f-tx,system-ui)!important;letter-spacing:.12em!important;text-transform:uppercase!important;color:#fff!important;-webkit-text-fill-color:#fff!important;margin-left:6px}'+
-'@keyframes ii27b{50%{background:#0A1F3D}}@media (prefers-reduced-motion:reduce){#rails27 .ii27 li.ii27new{animation:none}}'+
+'#rails27 .ii27 .ii27key{display:grid;gap:4px;margin:8px 0 10px!important;padding:0 2px!important}'+
+'#rails27 .ii27 .ii27key span{display:flex;align-items:center;gap:7px;font:500 11.5px/1.3 var(--f-tx,system-ui)!important;color:#D4ECF5!important}'+
+'#rails27 .ii27 .ii27key i{flex:0 0 14px;height:10px;border-radius:2px;border:1px solid rgba(212,236,245,.35)}'+
+'#rails27 .ii27 .ii27k0{background:#1F4FA8}#rails27 .ii27 .ii27k1{background:#F2C230}#rails27 .ii27 .ii27k2{background:#F4EFE6}#rails27 .ii27 .ii27kn{background:#C8102E;animation:ii27b 1s steps(1,end) infinite}'+
+'@keyframes ii27b{50%{background:#0A1F3D}}@media (prefers-reduced-motion:reduce){#rails27 .ii27 li.ii27new,#rails27 .ii27 .ii27kn{animation:none}}'+
 '#nav .ii27sel{display:none!important}'+
 '@media (max-width:760px){:root #nav select.ii27sel{display:inline-block!important;appearance:auto!important;-webkit-appearance:menulist!important;background:transparent!important;color:#fff!important;border:1px solid rgba(212,236,245,.35)!important;border-radius:8px!important;padding:7px 8px!important;font:600 13.5px/1 var(--f-tx,system-ui)!important;flex:0 0 auto!important;width:auto!important;max-width:140px!important;min-width:0!important;box-shadow:none!important;text-transform:none!important;letter-spacing:.01em!important}'+
 ':root #nav select.ii27sel option{color:#0A1428;background:#fff}}';
