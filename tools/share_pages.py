@@ -38,7 +38,9 @@ def stories():
         for x in arc if isinstance(arc, list) else []:
             if isinstance(x, dict) and x.get('slug') not in have and not retired(x.get('slug')):
                 arr.append(x); have.add(x.get('slug'))
-    return [x for x in arr if x.get('slug') and x.get('title') and re.fullmatch(r'[a-z0-9-]+', x['slug'])]
+    # national tech/film stories from the shared routine never run here: Jamestown stories only
+    return [x for x in arr if x.get('slug') and x.get('title') and re.fullmatch(r'[a-z0-9-]+', x['slug'])
+            and not re.match(r'(tech|nat)-', x['slug'])]
 
 
 def retired(slug):
