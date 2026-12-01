@@ -1832,6 +1832,7 @@ fetch('data/crime.json',{cache:'no-cache'}).then(r=>r.ok?r.json():null).then(d=>
  window.CRIMEITEMS=__mfirst(d.items.slice().sort((a,b)=>(b.date||'').localeCompare(a.date||'')));window.TOPCRIME=best||d.items[0];if(typeof STATE!=='undefined'&&STATE.view==='front'&&typeof render==='function')render()}).catch(()=>{});
 function plcLine(slug){const L=window.PLACES&&PLACES[slug];return L&&L.length?`<p class="pvl plc">Places in this story: ${L.map(p=>`<a href="/places/${esc(p[0])}/">${esc(p[1])}</a>`).join(' · ')}</p>`:''}
 fetch('data/places.json').then(r=>r.ok?r.json():{}).then(d=>{window.PLACES=d||{};const a=document.querySelector('#view article.reader'),c=a&&a.querySelector('.srcs');if(c&&!a.querySelector('.plc')&&typeof STATE!=='undefined'&&STATE.story)c.insertAdjacentHTML('afterend',plcLine(STATE.story))}).catch(()=>{});
+(()=>{let n=0;const t=setInterval(()=>{const f=document.querySelector('.ft27');if(f&&!f.querySelector('.plc27')){const a=document.createElement('a');a.className='plc27';a.href='/places/';a.textContent='Places in Jamestown';f.insertBefore(a,f.querySelector('.cp'))}if(f||++n>40)clearInterval(t)},250)})();
 function vReader(slug){
   const s=STORIES.find(x=>x.slug===slug)||(window.ALL_STORIES||[]).find(x=>x.slug===slug); if(!s) return vFront();
   const LOCK=false&&!!(PAY_LINK&&typeof FEATURES!=='undefined'&&FEATURES.has(s.slug)&&!window.SS_MEMBER);
