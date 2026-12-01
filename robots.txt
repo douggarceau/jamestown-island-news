@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://jamestownislandnews.com/sitemap.xml
+Sitemap: https://jamestownislandnews.com/news-sitemap.xml
