@@ -8,13 +8,13 @@
  const U=u=>{const t=String(u==null?'':u);return /^(javascript|data|vbscript):/i.test(t.replace(/[\s\x00-\x1f]/g,''))?'#':X(t)}; // links: never allow script URLs from outside data
  const uniq=a=>[...new Set(a.filter(Boolean))].sort((x,y)=>x.localeCompare(y));
  const NP=v=>!v||/^not (published|confirmed)/i.test(v);
- const src=(u,t)=>u?'<a class="gv-src" href="'+U(u)+'" target="_blank" rel="noopener">'+(t||'source')+'</a>':'';
+ const src=(u,t)=>/^https:/i.test(String(u||''))?'<a class="gv-src" href="'+U(u)+'" target="_blank" rel="noopener">'+(t||'source')+'</a>':'';
  const money=n=>n==null?'':'$'+Math.round(n).toLocaleString('en-US');
  const day=s=>{if(!s)return '';const t=new Date(s.length<=10?s+'T12:00:00':s);return isNaN(t)?s:t.toLocaleDateString('en-US',{weekday:'short',month:'short',day:'numeric',year:'numeric'})};
  const time=s=>{if(!s||String(s).length<=10)return 'Time not posted';const t=new Date(s);return isNaN(t)?'':t.toLocaleTimeString('en-US',{hour:'numeric',minute:'2-digit'})};
  const today=new Date().toLocaleDateString('en-CA',{timeZone:'America/New_York'});
  const TABS=[['contacts','People & contacts'],['meetings','Meetings'],['projects','Projects & decisions'],['money','Budget & taxes'],['bodies','Offices & boards'],['records','Records & services']];
- function load(){if(asked)return;asked=true;fetch('data/gov.json?v=20261112b').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;fill()}).catch(()=>{err=true;asked=false;fill()})}
+ function load(){if(asked)return;asked=true;fetch('data/gov.json?v=20261202h').then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(j=>{D=j;fill()}).catch(()=>{err=true;asked=false;fill()})}
  const has=(o,q)=>!q||JSON.stringify(o).toLowerCase().includes(q);
 
  function contacts(q){
@@ -32,7 +32,7 @@
   return [fut.length,'','<p class="gv-s">Dates come from the Town calendar, school calendar and posted agendas; nothing is assumed from a regular schedule. Read the latest posted agenda before attending.</p>'
    +'<h3>Coming up ('+fut.length+')</h3><div class="gv-scroll"><table class="gv-t"><tbody>'+(fut.map(row).join('')||'<tr><td>None found.</td></tr>')+'</tbody></table></div>'
    +(past.length?'<h3>Earlier this month</h3><div class="gv-scroll"><table class="gv-t"><tbody>'+past.map(row).join('')+'</tbody></table></div>':'')
-   +'<h3>Recent agendas, minutes and videos ('+recs.length+')</h3><ul class="gv-l">'+recs.slice(0,st.lim).map(r=>'<li><a href="'+U(r.source)+'" target="_blank" rel="noopener">'+X(r.title)+'</a> <span class="gv-s">'+X(((r.category_paths||[])[0]||[]).join(' › '))+'</span></li>').join('')+'</ul>'+(recs.length>st.lim?'<button type="button" id="gvMore">Show more</button>':'')]}
+   +'<h3>Recent agendas, minutes and videos ('+recs.length+')</h3><ul class="gv-l">'+recs.slice(0,st.lim).map(r=>'<li>'+(/^https:/i.test(r.source||'')?'<a href="'+U(r.source)+'" target="_blank" rel="noopener">'+X(r.title)+'</a>':X(r.title))+' <span class="gv-s">'+X(((r.category_paths||[])[0]||[]).join(' › '))+'</span></li>').join('')+'</ul>'+(recs.length>st.lim?'<button type="button" id="gvMore">Show more</button>':'')]}
 
  function projects(q){
   const rows=D.projects_and_decisions.filter(p=>has(p,q)).sort((a,b)=>(b.record_date||'').localeCompare(a.record_date||''));
