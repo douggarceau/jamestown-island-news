@@ -113,7 +113,7 @@
   const max=Math.max(30,...ws.map(x=>Math.max(x.s||0,x.g||0)))*1.1,H=170,bw=16,Wd=ws.length*bw+40,y=v=>H-20-(v/max)*(H-40);
   let svg='<svg class="wx-chart" viewBox="0 0 '+Wd+' '+H+'" role="img" aria-label="Wind speed and gusts, next '+ws.length+' hours">';
   [10,20,30,40,50].filter(v=>v<max).forEach(v=>{svg+='<line x1="34" x2="'+Wd+'" y1="'+y(v)+'" y2="'+y(v)+'" class="wx-gl'+(v===20?' wx-gl2':'')+'"/><text x="30" y="'+(y(v)+4)+'" class="wx-ax" text-anchor="end">'+(winMode==='kt'?v:Math.round(kt2mph(v)))+'</text>'});
-  let gp='';ws.forEach((x,i)=>{const cx=40+i*bw;const c=x.s>=25?'#E76F51':x.s>=15?'#E9C46A':'#7FB7D6';
+  let gp='';ws.forEach((x,i)=>{const cx=40+i*bw;const c=x.s>=25?'#E8000B':x.s>=15?'#FFD400':'#7FB7D6';
    if(x.s!=null)svg+='<rect x="'+(cx+2)+'" y="'+y(x.s)+'" width="'+(bw-4)+'" height="'+Math.max(1,H-20-y(x.s))+'" fill="'+c+'"><title>'+X(dayhm(x.t))+': '+Wboth(x.s)+(x.g?', gusts '+Wboth(x.g):'')+' from '+comp(x.d)+'</title></rect>';
    if(x.g!=null)gp+=(gp?' L':'M')+(cx+bw/2)+' '+y(x.g);
    const h=+tfmt(x.t,{hour:'numeric',hour12:false});
@@ -216,24 +216,24 @@
  const css=document.createElement('style');css.textContent=`
 #view #wxRoot{display:block!important}#wxRoot>*{max-width:100%}
 #wxRoot h2{margin:0 0 4px}#wxRoot h3{margin:16px 0 4px;padding-top:6px;border-top:1px solid #D4ECF533;scroll-margin-top:70px}#wxRoot h4{margin:10px 0 4px}
-#wxRoot .wx-s{color:#B9CAD6;font-size:.9em}#wxRoot a{color:#D4ECF5}
+#wxRoot .wx-s{color:#B9CAD6;font-size:.9em}#wxRoot a{color:#FFFFFF}
 #wxRoot .wx-jump{display:flex;flex-wrap:wrap;gap:4px 12px;margin:6px 0 2px;font-size:.9em}
 #wxRoot .wx-ok{color:#8FD694;margin:4px 0}
-#wxRoot .wx-flagline{margin:4px 0;font-weight:700;display:flex;flex-wrap:wrap;gap:2px 16px}#wxRoot .wx-flag{color:#E76F51;letter-spacing:-2px;margin-right:4px}
+#wxRoot .wx-flagline{margin:4px 0;font-weight:700;display:flex;flex-wrap:wrap;gap:2px 16px}#wxRoot .wx-flag{color:#E8000B;letter-spacing:-2px;margin-right:4px}
 #wxRoot ul.wx-al,#wxRoot ul.wx-l{margin:4px 0;padding-left:18px}#wxRoot ul.wx-al li,#wxRoot ul.wx-l li{margin:4px 0}
-#wxRoot ul.wx-al li.wx-r summary b{color:#E76F51}#wxRoot ul.wx-al li.wx-o summary b{color:#E9C46A}
+#wxRoot ul.wx-al li.wx-r summary b{color:#E8000B}#wxRoot ul.wx-al li.wx-o summary b{color:#FFD400}
 #wxRoot summary{cursor:pointer}#wxRoot .wx-pre{white-space:pre-wrap;font-size:.9em;margin:4px 0}#wxRoot pre.wx-pre{font-family:inherit}
 #wxRoot .wx-now{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px 14px;margin:4px 0}
-#wxRoot .wx-now>div{display:flex;flex-direction:column;border-left:2px solid #E9C46A;padding-left:8px}
+#wxRoot .wx-now>div{display:flex;flex-direction:column;border-left:2px solid #FFD400;padding-left:8px}
 #wxRoot .wx-k{font-size:.8em;text-transform:uppercase;letter-spacing:.03em;color:#B9CAD6}
-#wxRoot .wx-arr{display:inline-block;color:#E9C46A}
+#wxRoot .wx-arr{display:inline-block;color:#FFD400}
 #wxRoot .wx-scroll{overflow-x:auto}#wxRoot svg.wx-chart{display:block;min-width:560px;width:100%;height:auto}#wxRoot svg.wx-tidec{min-width:0;max-width:600px;margin-top:6px}
 #wxRoot .wx-gl{stroke:#D4ECF522}#wxRoot .wx-gl2{stroke:#D4ECF555}#wxRoot .wx-ax{fill:#B9CAD6;font-size:11px}
 #wxRoot .wx-gust{fill:none;stroke:#fff;stroke-width:1.5;stroke-dasharray:3 2}#wxRoot .wx-dir{fill:#D4ECF5}
-#wxRoot .wx-tide{fill:none;stroke:#7FB7D6;stroke-width:2}#wxRoot .wx-nowl{stroke:#E9C46A;stroke-width:1.5}
+#wxRoot .wx-tide{fill:none;stroke:#7FB7D6;stroke-width:2}#wxRoot .wx-nowl{stroke:#FFD400;stroke-width:1.5}
 #wxRoot .wx-btn,#wxRoot .wx-tabs button{all:unset;cursor:pointer;padding:2px 8px;border:1px solid #D4ECF566;border-radius:4px;font-size:.9em}
-#wxRoot .wx-btn:focus-visible,#wxRoot .wx-tabs button:focus-visible{outline:2px solid #E9C46A}
-#wxRoot .wx-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}#wxRoot .wx-tabs button.on{background:#E9C46A;color:#0A1428;border-color:#E9C46A}
+#wxRoot .wx-btn:focus-visible,#wxRoot .wx-tabs button:focus-visible{outline:2px solid #FFD400}
+#wxRoot .wx-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}#wxRoot .wx-tabs button.on{background:#FFD400;color:#0A1428;border-color:#FFD400}
 #wxRoot dl.wx-mz{margin:4px 0}#wxRoot dl.wx-mz dt{font-weight:700;margin-top:6px}#wxRoot dl.wx-mz dd{margin:0 0 0 0}
 #wxRoot table.wx-t{width:100%;border-collapse:collapse;margin:4px 0}
 #wxRoot .wx-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}

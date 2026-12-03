@@ -30,16 +30,16 @@
  const css=document.createElement('style');css.textContent=`
 #view #lkRoot{display:block!important}
 #lkRoot>*{width:auto;max-width:100%}
-#lkRoot .lk-note{margin:4px 0 8px;padding-left:8px;border-left:2px solid #B5123A;color:#D4ECF5}
+#lkRoot .lk-note{margin:4px 0 8px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 #lkRoot .lk-f{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0 10px}
 #view #lkRoot .lk-f select{width:auto!important;height:30px;padding:0 6px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
-#lkRoot h3{margin:12px 0 4px;color:#D4ECF5;font-size:1em;border-bottom:1px solid #D4ECF533;padding-bottom:3px}
+#lkRoot h3{margin:12px 0 4px;color:#FFFFFF;font-size:1em;border-bottom:1px solid #D4ECF533;padding-bottom:3px}
 #lkRoot ul.lk-l{list-style:none;margin:0;padding:0}
 #lkRoot ul.lk-l li{padding:6px 0;border-bottom:1px solid #D4ECF51f;line-height:1.4}
 #lkRoot ul.lk-l a{color:#fff;font-weight:600;text-decoration:none}
 #lkRoot ul.lk-l a:hover{text-decoration:underline}
 #lkRoot .lk-o{color:#B9CAD6;font-size:.88em;white-space:nowrap}
-#lkRoot #lkRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}`;document.head.appendChild(css);
+#lkRoot #lkRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}`;document.head.appendChild(css);
  /* menu button stays hidden until the page has at least 5 links from the last 7 days */
  fetch('data/links.json?'+Math.floor(Date.now()/9e5)).then(r=>r.ok?r.json():null).then(j=>{if(!j)return;const c=new Date(Date.now()-7*864e5).toISOString().slice(0,10);if((j.items||[]).filter(x=>(x.date||'')>=c).length>=5){const b=document.getElementById('nbLinks');if(b){b.hidden=false;b.style.display=''}}}).catch(()=>{});
  if(typeof STATE!=='undefined'&&STATE.view==='links'&&!document.getElementById('lkRoot')&&typeof render==='function')render();

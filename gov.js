@@ -80,18 +80,18 @@
 #view #gvRoot{display:block!important}
 #gvRoot>*{width:auto;max-width:100%}
 #gvRoot .gv-tabs{display:flex;flex-wrap:wrap;gap:4px;margin:6px 0}
-#gvRoot .gv-tabs button{all:unset;cursor:pointer;padding:3px 9px;border:1px solid #D4ECF544;border-radius:4px;color:#D4ECF5}
+#gvRoot .gv-tabs button{all:unset;cursor:pointer;padding:3px 9px;border:1px solid #D4ECF544;border-radius:4px;color:#FFFFFF}
 #gvRoot .gv-tabs button.on{background:#D4ECF5;color:#0A1428;font-weight:700}
 #gvRoot .gv-f{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:6px 0}
 #gvRoot #gvExtra{display:contents}
 #view #gvRoot .gv-f input[type=search]{width:auto!important;flex:1 1 220px!important;min-width:0;height:30px;padding:0 8px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
 #view #gvRoot .gv-f select{width:auto!important;flex:0 1 240px!important;height:30px;padding:0 6px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
-#gvRoot .gv-f button,#gvRoot #gvMore,#gvRoot #gvRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#D4ECF5}
+#gvRoot .gv-f button,#gvRoot #gvMore,#gvRoot #gvRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 #gvRoot #gvMore{display:block;margin:8px auto}
 #gvRoot .gv-s{color:#B9CAD6}
 #gvRoot .gv-n{font-style:italic}
-#gvRoot .gv-st{color:#E9C46A}
-#gvRoot .gv-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E9C46A;color:#D4ECF5}
+#gvRoot .gv-st{color:#FFD400}
+#gvRoot .gv-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
 #gvRoot .gv-scroll{overflow-x:auto}
 #gvRoot table.gv-t{width:100%;border-collapse:collapse}
 #gvRoot .gv-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}
@@ -106,6 +106,6 @@
 #gvRoot ul.gv-p li{margin:6px 0}
 #gvRoot ul.gv-cols{columns:2 260px}
 #gvRoot h3{margin:10px 0 4px}
-#gvRoot a{color:#D4ECF5}`;document.head.appendChild(css);
+#gvRoot a{color:#FFFFFF}`;document.head.appendChild(css);
  if(typeof STATE!=='undefined'&&STATE.view==='gov'&&!document.getElementById('gvRoot')&&typeof render==='function')render();
 })();

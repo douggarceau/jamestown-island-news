@@ -26,10 +26,10 @@
   return '<h2>Sunday on the Island</h2><p class="s27d">'+X(long(k))+'</p><p class="s27k">Services and Masses Today</p><ul>'+rows+'</ul>'+(D.foot?'<p class="s27f">'+X(D.foot)+'</p>':'');
  }
  const ID='#sun27';const P=ID.repeat(10);
- const CSS=P+'{display:block!important;margin:0 0 16px!important;padding:16px 18px 12px!important;background:#F5F1E6!important;border:2px solid #1B2F57!important;border-radius:10px!important;color:#1B2F57!important;box-shadow:none!important}'+
+ const CSS=P+'{display:block!important;margin:0 0 16px!important;padding:16px 18px 12px!important;background:#FFFFFF!important;border:2px solid #1B2F57!important;border-radius:10px!important;color:#1B2F57!important;box-shadow:none!important}'+
   P+' h2{margin:0!important;font-size:22px!important;line-height:1.15!important;color:#1B2F57!important;font-weight:800!important}'+
   P+' .s27d{margin:2px 0 0!important;font-size:15px!important;font-weight:700!important;color:#1B2F57!important}'+
-  P+' .s27k{margin:10px 0 4px!important;font-size:11px!important;letter-spacing:.12em!important;text-transform:uppercase!important;font-weight:800!important;color:#9E1B32!important}'+
+  P+' .s27k{margin:10px 0 4px!important;font-size:11px!important;letter-spacing:.12em!important;text-transform:uppercase!important;font-weight:800!important;color:#E8000B!important}'+
   P+' ul{list-style:none!important;margin:0!important;padding:0!important}'+
   P+' li{display:grid!important;grid-template-columns:180px 1fr!important;column-gap:14px!important;padding:8px 0!important;border-top:1px solid rgba(27,47,87,.18)!important;background:none!important}'+
   P+' li:first-child{border-top:0!important}'+
