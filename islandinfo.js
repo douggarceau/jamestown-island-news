@@ -57,7 +57,7 @@ const mins=t=>{const m=String(t||'').match(/(\d{1,2})(?::(\d{2}))?\s*([ap])\.?m/
    tools/info_pages.py on every build). It clears on its own after two days. */
 let NEW={};const PRE=/[?&]iinew=1/.test(location.search);
 /* row colors: the signal-flag colors in the strip under the masthead (blue, yellow, white); red is kept for NEW */
-const ROW=[['#0033CC','#FFFFFF'],['#FFD400','#0A1F3D'],['#F4EFE6','#0A1F3D']];
+const ROW=[['#0033CC','#FFFFFF'],['#FFD400','#0A1F3D'],['#FFFFFF','#0A1F3D']];
 const ymd=d=>new Intl.DateTimeFormat('en-CA',{timeZone:'America/New_York',year:'numeric',month:'2-digit',day:'2-digit'}).format(d);
 /* tiers: 2 = red NEW (a headline match today, capped by the build); 1 = small "Updated" tag (yesterday, or a topic past the cap); 0 = none */
 function lvl(slug){const d=NEW[slug];if(!d)return 0;if(PRE)return 2;const now=new Date();if(d>=ymd(now))return 2;if(d>=ymd(new Date(now-864e5)))return 1;return 0}
