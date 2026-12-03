@@ -224,7 +224,7 @@
 #wxRoot ul.wx-al li.wx-r summary b{color:#E8000B}#wxRoot ul.wx-al li.wx-o summary b{color:#FFD400}
 #wxRoot summary{cursor:pointer}#wxRoot .wx-pre{white-space:pre-wrap;font-size:.9em;margin:4px 0}#wxRoot pre.wx-pre{font-family:inherit}
 #wxRoot .wx-now{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:6px 14px;margin:4px 0}
-#wxRoot .wx-now>div{display:flex;flex-direction:column;border-left:2px solid #FFD400;padding-left:8px}
+#wxRoot .wx-now>div{display:flex;flex-direction:column;border-left:2px solid #E8000B;padding-left:8px}
 #wxRoot .wx-k{font-size:.8em;text-transform:uppercase;letter-spacing:.03em;color:#B9CAD6}
 #wxRoot .wx-arr{display:inline-block;color:#FFD400}
 #wxRoot .wx-scroll{overflow-x:auto}#wxRoot svg.wx-chart{display:block;min-width:560px;width:100%;height:auto}#wxRoot svg.wx-tidec{min-width:0;max-width:600px;margin-top:6px}
@@ -233,7 +233,7 @@
 #wxRoot .wx-tide{fill:none;stroke:#7FB7D6;stroke-width:2}#wxRoot .wx-nowl{stroke:#FFD400;stroke-width:1.5}
 #wxRoot .wx-btn,#wxRoot .wx-tabs button{all:unset;cursor:pointer;padding:2px 8px;border:1px solid #D4ECF566;border-radius:4px;font-size:.9em}
 #wxRoot .wx-btn:focus-visible,#wxRoot .wx-tabs button:focus-visible{outline:2px solid #FFD400}
-#wxRoot .wx-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}#wxRoot .wx-tabs button.on{background:#FFD400;color:#0A1428;border-color:#FFD400}
+#wxRoot .wx-tabs{display:flex;flex-wrap:wrap;gap:6px;margin:4px 0 6px}#wxRoot .wx-tabs button.on{background:#FFD400;color:#0A1428;border-color:#E8000B}
 #wxRoot dl.wx-mz{margin:4px 0}#wxRoot dl.wx-mz dt{font-weight:700;margin-top:6px}#wxRoot dl.wx-mz dd{margin:0 0 0 0}
 #wxRoot table.wx-t{width:100%;border-collapse:collapse;margin:4px 0}
 #wxRoot .wx-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}

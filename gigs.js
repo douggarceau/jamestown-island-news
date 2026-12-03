@@ -57,8 +57,8 @@
 .gg-tabs .gg-lab{align-self:center;color:#B9CAD6;font-weight:700;margin-right:2px}
 .gg-tabs button{all:unset;cursor:pointer;display:flex;flex-direction:column;padding:4px 10px;border:1px solid #D4ECF566;border-radius:5px;color:#FFFFFF;line-height:1.25}
 .gg-tabs button small{font-size:.8em;color:#B9CAD6}
-.gg-tabs button:hover,.gg-tabs button:focus-visible{border-color:#FFD400;outline:none}
-.gg-tabs button.on{background:#FFD400;border-color:#FFD400;color:#0A1428;cursor:default}
+.gg-tabs button:hover,.gg-tabs button:focus-visible{border-color:#E8000B;outline:none}
+.gg-tabs button.on{background:#FFD400;border-color:#E8000B;color:#0A1428;cursor:default}
 .gg-tabs button.on small{color:#0A1428}
 @media (max-width:640px){
  .gg-tabs{display:grid;grid-template-columns:1fr 1fr;gap:5px}.gg-tabs .gg-lab{grid-column:1/-1}
@@ -76,7 +76,7 @@
 #view #ggRoot .gg-f>select{width:auto!important;flex:0 1 230px!important;height:30px;padding:0 6px;border:1px solid #D4ECF544;border-radius:4px;background:#0A1428;color:#fff;margin:0!important}
 #ggRoot .gg-f button,#ggRoot #ggRetry{all:unset;cursor:pointer;padding:3px 8px;border:1px solid #D4ECF566;border-radius:4px;color:#FFFFFF}
 #ggRoot .gg-s{color:#B9CAD6}#ggRoot .gg-n{font-style:italic}#ggRoot .gg-g{color:#8FD694;font-weight:700}
-#ggRoot .gg-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
+#ggRoot .gg-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 #ggRoot .gg-scroll{overflow-x:auto}
 #ggRoot table.gg-t{width:100%;border-collapse:collapse}
 #ggRoot .gg-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}

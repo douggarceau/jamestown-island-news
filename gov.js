@@ -91,7 +91,7 @@
 #gvRoot .gv-s{color:#B9CAD6}
 #gvRoot .gv-n{font-style:italic}
 #gvRoot .gv-st{color:#FFD400}
-#gvRoot .gv-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #FFD400;color:#FFFFFF}
+#gvRoot .gv-note{margin:4px 0 6px;padding-left:8px;border-left:2px solid #E8000B;color:#FFFFFF}
 #gvRoot .gv-scroll{overflow-x:auto}
 #gvRoot table.gv-t{width:100%;border-collapse:collapse}
 #gvRoot .gv-t th{text-align:left;color:#B9CAD6;border-bottom:1px solid #D4ECF544;padding:3px 6px;font-weight:600}
