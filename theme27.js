@@ -230,7 +230,7 @@ function fitRails(){const box=document.getElementById('rails27'),w=document.quer
 addEventListener('resize',()=>{clearTimeout(fitRails.t);fitRails.t=setTimeout(fitRails,120)});
 function rails27(){const w=document.querySelector('.wrap');if(!w)return;let box=document.getElementById('rails27');
  const P=pool2();const IF=typeof C.rails==='function'?C.rails:null;/* a site can draw its own side columns (Jamestown: Island Info links) */if(!P.length&&!IF)return;
- const anchor=document.getElementById('hero27')||document.getElementById('main27')||document.getElementById('view');if(!anchor)return;
+ /* start the side columns level with the first box under the menu (the Today box), not the lead story below it */const anchor=document.getElementById('main27')||document.getElementById('hero27')||document.getElementById('view');if(!anchor)return;
  const top=Math.max(0,Math.round(anchor.getBoundingClientRect().top-w.getBoundingClientRect().top));
  /* size from the content column, not the whole page: the rails themselves must not make the page taller */
  const col=document.getElementById('main27')||document.getElementById('view');const H=Math.max(600,Math.round((col?col.getBoundingClientRect().bottom:w.getBoundingClientRect().bottom)-w.getBoundingClientRect().top)-top-40);const per=Math.max(1,Math.floor((H+12)/162));const n=Math.min(P.length,per*2);
