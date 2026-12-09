@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-08T13:29:48Z",
+ "updated": "2026-12-09T00:50:30Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-08T12:48:00Z",
+   "time": "2026-12-08T23:48:00Z",
    "wdir": 250,
-   "wspd_kt": 11.1,
-   "gst_kt": 14.0,
-   "pres_mb": 1020.0,
-   "atmp_f": 41,
-   "wtmp_f": 52
+   "wspd_kt": 8.9,
+   "gst_kt": 11.1,
+   "pres_mb": 1019.6,
+   "atmp_f": 46,
+   "wtmp_f": 51
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-08T12:48:00Z",
-   "wdir": 240,
+   "time": "2026-12-08T23:48:00Z",
+   "wdir": 220,
    "wspd_kt": 2.9,
-   "gst_kt": 6.0,
-   "pres_mb": 1020.0,
-   "atmp_f": 37
+   "gst_kt": 4.1,
+   "pres_mb": 1019.4,
+   "atmp_f": 41
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-08T12:48:00Z",
-   "wdir": 230,
-   "wspd_kt": 7.0,
-   "gst_kt": 8.0,
-   "pres_mb": 1019.7,
-   "atmp_f": 38,
+   "time": "2026-12-09T00:18:00Z",
+   "wdir": 220,
+   "wspd_kt": 8.9,
+   "gst_kt": 11.1,
+   "pres_mb": 1019.1,
+   "atmp_f": 43,
    "wtmp_f": 50
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-08T12:30:00Z",
-   "atmp_f": 40
+   "time": "2026-12-08T23:30:00Z",
+   "atmp_f": 44
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-08T13:00:00Z",
-   "wvht_ft": 5.6,
-   "dpd_s": 10.0,
-   "mwd": 164,
-   "atmp_f": 45,
-   "wtmp_f": 55
+   "time": "2026-12-09T00:00:00Z",
+   "wvht_ft": 3.6,
+   "dpd_s": 4.0,
+   "mwd": 265,
+   "atmp_f": 48,
+   "wtmp_f": 54
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-08T13:00:00Z",
-   "wdir": 280,
-   "wspd_kt": 19.0,
-   "gst_kt": 24.1,
-   "pres_mb": 1020.3
+   "time": "2026-12-09T00:00:00Z",
+   "wdir": 260,
+   "wspd_kt": 15.9,
+   "gst_kt": 18.1,
+   "pres_mb": 1019.8
   }
  ],
  "uscg": [
@@ -255,6 +255,17 @@
    "desc": "General/Marine Construction (Excluding Bridges)/Dredging From: 2026-11-13 To: 2026-12-31 Location: 41-46-08.580N/071-23-10.140W 41-46-04.584N/071-23-09.924W 41-46-03.576N/071-23-14.892W 41-46-08.508N/071-23-15.720W 41-46-08.580N/071-23-10.140W Mariners are advised that OSM Marine will conduct Maintenance dredging inside marina basin of the Rhode Island Yacht Club with disposal of the material into the Providence River CAD cell. from November 18 through December 31, 2026. There will be 8 – 10 dumps over the course of the project. The primary work site is located near 41° 48’ 33.28′”N, 71°23’ 47.83′”W, with a lay barge positioned near Buoy 19 at approximately 41°01.3′ N, 73°07.1′ W. Vessels may contact project equipment on VHF-FM Channels 13 and 16. Mariners are urged to proceed at their slowest safe speed to minimize wake and use caution when passing."
   },
   {
+   "title": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
+   "group": "LAA/RNA",
+   "type": "Safety Zone",
+   "waterway": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
+   "begin": "2026-12-09",
+   "end": "2026-12-17",
+   "updated": "2026-12-08",
+   "nm": 18.2,
+   "desc": "General/LAA/RNA/Safety Zone From: 2026-12-09 To: 2026-12-17 A 500-meter Safety Zone may be enforced around Ørsted Northeast Program operations from 8:00am, December 09, 2026, to 8:00am, December 16, 2026, Mariners are to avoid transiting within 500-meters of the following positions: Sunrise Wind Lease Area 487 Offshore Converter Station (OCS): AU08: 40-59-36.262N, 071-07-16.954W. Sunrise Wind Lease Area 487 Wind Turbine Generator (WTG) AV09: 40-58-36.944N, 71-05-55.245W, AT12: 41-00-41.732N, 71-02-01.390W, AS13: 41-01-43.145N, 71-00-43.977W, AW11: 40-57-40.262N, 071-03-15.036W, Northeast Program SCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip. LEVIATHAN is stationed at AU08 for offshore converter station commissioning. NDEAVOR is installing"
+  },
+  {
    "title": "Providence River - Seekonk River/General/Bridges/Construction",
    "group": "Bridges",
    "type": "Construction",
@@ -346,7 +357,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612090100;;669558\nFZUS51 KBOX 081203\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n702 AM EST Tue Dec 8 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-090100-\nNarragansett Bay-\n702 AM EST Tue Dec 8 2026\n\n.TODAY...W winds 10 to 15 kt with gusts up to 20 kt. Waves 2 to\n3 ft. \n.TONIGHT...W winds 5 to 10 kt, increasing to 10 to 15 kt after\nmidnight. Gusts up to 20 kt. Waves around 2 ft. \n.WED...W winds 10 to 15 kt with gusts up to 20 kt, diminishing to\n5 to 10 kt in the afternoon. Waves around 2 ft. \n.WED NIGHT...NW winds around 5 kt. Waves around 2 ft in the\nevening, then 1 foot or less. \n.THU...E winds around 5 kt. Waves 1 foot or less. \n.THU NIGHT...NE winds 5 to 10 kt, becoming N 15 to 20 kt after\nmidnight. Waves 2 to 3 ft. A chance of rain in the evening, then\nrain likely after midnight. \n.FRI...N winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to\n3 ft. Rain likely. \n.FRI NIGHT THROUGH SAT NIGHT...W winds 15 to 20 kt with gusts up\nto 25 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612091300;;696875\nFZUS51 KBOX 090003\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n703 PM EST Tue Dec 8 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-091300-\nNarragansett Bay-\n703 PM EST Tue Dec 8 2026\n\n.TONIGHT...W winds 5 to 10 kt, increasing to 10 to 15 kt after\nmidnight. Waves around 2 ft. \n.WED...W winds 10 to 15 kt, diminishing to 5 to 10 kt in the\nafternoon. Waves around 2 ft. \n.WED NIGHT...NW winds around 5 kt. Waves around 2 ft in the\nevening, then 1 foot or less. \n.THU...NE winds around 5 kt, increasing to 5 to 10 kt in the\nafternoon. Waves 1 foot or less. \n.THU NIGHT AND FRI...NW winds 15 to 20 kt with gusts up to 25 kt.\nWaves 2 to 3 ft. Rain likely through the day. A chance of rain in\nthe afternoon. \n.FRI NIGHT...NW winds 15 to 20 kt with gusts up to 25 kt. Waves\n2 to 3 ft. \n.SAT THROUGH SUN NIGHT...S winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
