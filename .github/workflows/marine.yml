@@ -1,18 +1,10 @@
-name: Weather & Marine data
-# Hourly: NOAA buoy and shore-station reports, Coast Guard notices near Jamestown and the
-# Narragansett Bay coastal waters forecast text, saved to data/marine.json for the Weather & Marine tab.
-# (Forecasts, alerts, tides and live wind load straight from NOAA in the reader's browser.)
+name: Distribution suspended
 on:
-  schedule:
-    - cron: "20 * * * *"
   workflow_dispatch: {}
-permissions:
-  contents: write
-concurrency:
-  group: marine
-  cancel-in-progress: false
+permissions: {}
 jobs:
   marine:
+    if: ${{ false }}
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
@@ -31,3 +23,4 @@ jobs:
           git commit -m "Weather & Marine data (automatic)"
           for i in 1 2 3; do (git pull --rebase -q || { git rebase --abort; false; }) && git push && exit 0; sleep 10; done
           exit 1
+
