@@ -96,9 +96,8 @@
   const k=ymd(new Date()),day=new Date(k+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',weekday:'long',month:'long',day:'numeric'});
   const h='<h2>Today on the Island</h2><p class="d">'+X(day)+'</p><ul>'+rows().map(r=>'<li><b>'+r[0]+'</b><span>'+r[1]+'</span></li>').join('')+'</ul><p class="f">Weather and tides from NOAA. Hours from each office&rsquo;s own site; holidays may differ.</p>';
   if(b.dataset.h!==h){b.dataset.h=h;b.innerHTML=h}
-  const sunB=document.getElementById('sun27'),ref=sunB&&sunB.parentNode===host?sunB.nextSibling:host.firstElementChild;
-  if(b.parentNode!==host||(sunB&&sunB.parentNode===host?b.previousElementSibling!==sunB:host.firstElementChild!==b))host.insertBefore(b,ref)}
-
+  const ref=document.getElementById('coverSlot')||document.getElementById('hero27');
+  if(ref&&ref.parentNode===host&&b.previousElementSibling!==ref)ref.after(b)}
  /* ---------- 3. date stamps ---------- */
  const all=()=>{let L=[];try{L=(window.ALL_STORIES||STORIES||[]).slice()}catch(_){}return L.concat(ARC||[])};
  const bySlug=s=>all().find(x=>x&&x.slug===s);
