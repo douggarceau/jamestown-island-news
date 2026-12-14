@@ -199,6 +199,10 @@ def shell(title, desc, canon, jsonld, body):
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{canon}">
 <meta property="og:image" content="{SITE}/img/og-share-dec26.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="{SITE}/img/og-share-dec26.jpg">
 <meta name="theme-color" content="#0A1428">
 <link rel="icon" type="image/png" href="/app/favicon-v2.png">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
