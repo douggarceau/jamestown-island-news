@@ -115,11 +115,11 @@
    const h=art.querySelector('h1');if(h)h.insertAdjacentElement('beforebegin',u)}}
 
  /* ---------- 4. search: pages and archived stories ---------- */
- let PG=null,ARC=null;
- function loadSearch(){if(PG)return;PG=[];J('data/pages.json',36e5).then(d=>{PG=(d&&d.pages)||[]});J('data/archive.json',36e5).then(d=>{ARC=Array.isArray(d)?d.filter(x=>x&&x.slug&&!/^(tech|nat)-/.test(x.slug)):[]})}
+ let PG=null,ARC=null,refreshReader=()=>{};
+ function loadSearch(){if(PG)return;PG=[];J('data/pages.json',36e5).then(d=>{PG=(d&&d.pages)||[];refreshReader()});J('data/archive.json',36e5).then(d=>{ARC=Array.isArray(d)?d.filter(x=>x&&x.slug&&!/^(tech|nat)-/.test(x.slug)):[];refreshReader()})}
  function search(){const q=document.getElementById('nbQ'),p=document.getElementById('srPop');if(!q||!p||q.dataset.r27)return;q.dataset.r27='1';
   ['focus','pointerdown','input'].forEach(e=>q.addEventListener(e,loadSearch));
-  const run=()=>{p.querySelectorAll('.r27').forEach(e=>e.remove());const t=q.value.trim().toLowerCase();if(t.length<2||p.hidden&&!p.innerHTML)return;const w=t.split(/\s+/);
+  const run=()=>{p.querySelectorAll('.r27').forEach(e=>e.remove());const t=q.value.trim().toLowerCase();if(t.length<2||p.hidden)return;const w=t.split(/\s+/);
    const sc=(h,b)=>{let n=0;for(const x of w){if(h.includes(x))n+=3;else if(b.includes(x))n+=1;else return 0}return n};
    const live=new Set((()=>{try{return STORIES.map(s=>s.slug)}catch(_){return[]}})());
    const pg=(PG||[]).map(x=>({x,n:sc((x.title+' '+(x.words||'')).toLowerCase(),(x.desc||'').toLowerCase())})).filter(o=>o.n).sort((a,b)=>b.n-a.n).slice(0,6)
@@ -128,7 +128,7 @@
     .map(o=>'<a class="r27" href="/s/'+encodeURIComponent(o.s.slug)+'/">'+X(o.s.title)+'<span>Earlier story · '+X(o.s.date||'')+'</span></a>');
    if(!pg.length&&!ar.length)return;const none=p.querySelector('.none');if(none)none.remove();
    p.insertAdjacentHTML('afterbegin',pg.join(''));p.insertAdjacentHTML('beforeend',ar.join(''));p.hidden=false};
-  q.addEventListener('input',()=>{setTimeout(run,0);setTimeout(()=>{if(q.value.trim().length>1&&!p.querySelector('.r27'))run()},400)})}
+  refreshReader=()=>{if(document.activeElement===q&&!p.hidden&&!p.querySelector('a.on'))run()};q.addEventListener('resultsupdated',run);q.addEventListener('input',()=>setTimeout(refreshReader,0))}
 
  /* ---------- 5. section menu links ---------- */
  function menu(){const n=document.getElementById('nav');if(!n||!n.querySelector('.nb27')||n.querySelector('.lk27'))return;
