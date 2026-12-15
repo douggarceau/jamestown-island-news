@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-15T08:33:59Z",
+ "updated": "2026-12-15T09:31:55Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-15T07:54:00Z",
-   "wdir": 190,
-   "wspd_kt": 24.1,
-   "gst_kt": 29.0,
-   "pres_mb": 1002.6,
-   "atmp_f": 59,
+   "time": "2026-12-15T08:48:00Z",
+   "wdir": 200,
+   "wspd_kt": 18.1,
+   "gst_kt": 26.0,
+   "pres_mb": 1002.8,
+   "atmp_f": 60,
    "wtmp_f": 52
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-15T07:48:00Z",
-   "wdir": 190,
-   "wspd_kt": 24.1,
-   "gst_kt": 29.9,
-   "pres_mb": 1002.0,
-   "atmp_f": 60
+   "time": "2026-12-15T08:48:00Z",
+   "wdir": 210,
+   "wspd_kt": 14.0,
+   "gst_kt": 21.0,
+   "pres_mb": 1001.9,
+   "atmp_f": 62
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-15T07:48:00Z",
-   "wdir": 180,
-   "wspd_kt": 34.0,
-   "gst_kt": 39.1,
-   "pres_mb": 1002.1,
-   "atmp_f": 56,
+   "time": "2026-12-15T08:48:00Z",
+   "wdir": 200,
+   "wspd_kt": 20.0,
+   "gst_kt": 25.1,
+   "pres_mb": 1001.8,
+   "atmp_f": 59,
    "wtmp_f": 51
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-15T07:30:00Z",
+   "time": "2026-12-15T08:30:00Z",
    "atmp_f": 59
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-15T08:00:00Z",
-   "wvht_ft": 18.0,
-   "dpd_s": 11.0,
-   "mwd": 178,
-   "atmp_f": 60,
+   "time": "2026-12-15T09:00:00Z",
+   "wvht_ft": 20.3,
+   "dpd_s": 13.0,
+   "mwd": 174,
+   "atmp_f": 59,
    "wtmp_f": 54
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-15T08:00:00Z",
-   "wdir": 190,
-   "wspd_kt": 27.0,
-   "gst_kt": 29.0,
-   "pres_mb": 1003.6
+   "time": "2026-12-15T09:00:00Z",
+   "wdir": 210,
+   "wspd_kt": 29.0,
+   "gst_kt": 31.1,
+   "pres_mb": 1003.2
   }
  ],
  "uscg": [
@@ -357,7 +357,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612151900;;050165\nFZUS51 KBOX 150605\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n104 AM EST Tue Dec 15 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-151900-\nNarragansett Bay-\n104 AM EST Tue Dec 15 2026\n\n...STORM WARNING IN EFFECT UNTIL 5 AM EST EARLY THIS MORNING...\n\n.REST OF TONIGHT...S winds 20 to 25 kt with gusts up to 45 kt.\nWaves around 4 ft, except 8 to 11 ft at the bay entrance. Patchy\nfog. Rain. Vsby 1 NM or less. \n.TUE...SW winds 10 to 15 kt, becoming S 5 to 10 kt in the\nafternoon. Gusts up to 25 kt. Waves 2 to 4 ft, except 7 to 10 ft\nat the bay entrance. Patchy fog. Rain likely, mainly in the\nmorning. Vsby 1 NM or less. \n.TUE NIGHT...S winds 10 to 15 kt, increasing to 15 to 20 kt after\nmidnight. Gusts up to 25 kt. Waves 2 to 4 ft, except 5 to 8 ft at\nthe bay entrance. Patchy fog. A chance of rain in the evening,\nthen rain after midnight. Vsby 1 NM or less, increasing to 1 to\n3 NM after midnight. \n.WED...W winds 10 to 15 kt, increasing to 15 to 20 kt in the\nafternoon. Gusts up to 30 kt. Waves 2 to 4 ft, except 4 to 6 ft\nat the bay entrance. \n.WED NIGHT...W winds 20 to 25 kt, diminishing to 15 to 20 kt\nafter midnight. Gusts up to 30 kt. Waves 2 to 3 ft, except 4 to\n6 ft at the bay entrance. \n.THU...W winds 10 to 15 kt with gusts up to 20 kt, becoming SW\n5 to 10 kt in the afternoon. Waves 2 to 3 ft. \n.THU NIGHT...SW winds 5 to 10 kt, becoming NW after midnight.\nWaves 2 to 3 ft. A chance of rain after midnight. \n.FRI...NW winds 5 to 10 kt. Waves 2 to 3 ft. A chance of rain. \n.FRI NIGHT...NW winds 5 to 10 kt. Waves 2 to 3 ft. A chance of\nrain. \n.SAT AND SAT NIGHT...NW winds 5 to 10 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612152200;;059564\nFZUS51 KBOX 150904\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n403 AM EST Tue Dec 15 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-152200-\nNarragansett Bay-\n404 AM EST Tue Dec 15 2026\n\n...GALE WARNING IN EFFECT UNTIL 7 AM EST THIS MORNING...\n...GALE WATCH IN EFFECT FROM WEDNESDAY MORNING THROUGH THURSDAY\nMORNING...\n\n.TODAY...SW winds 10 to 15 kt, becoming S 5 to 10 kt this\nafternoon. Gusts up to 25 kt. Waves 2 to 4 ft, except 7 to 10 ft\nat the bay entrance. Patchy fog. Rain likely, mainly this\nmorning. Vsby 1 NM or less. \n.TONIGHT...S winds 10 to 15 kt, increasing to 15 to 20 kt after\nmidnight. Gusts up to 25 kt. Waves 2 to 4 ft, except 5 to 8 ft at\nthe bay entrance. Patchy fog. A chance of rain in the evening,\nthen rain after midnight. Vsby 1 NM or less, increasing to 1 to\n3 NM after midnight. \n.WED...SW winds 15 to 20 kt, becoming W 20 to 25 kt in the\nafternoon. Gusts up to 30 kt. Waves 2 to 4 ft, except 5 to 7 ft\nat the bay entrance. A chance of rain in the morning. \n.WED NIGHT...W winds 25 to 30 kt, diminishing to 20 to 25 kt\nafter midnight. Waves 2 to 4 ft, except 4 to 6 ft at the bay\nentrance. \n.THU...W winds 10 to 15 kt with gusts up to 20 kt, diminishing to\n5 to 10 kt in the afternoon. Waves 2 to 3 ft.\n.THU NIGHT...SW winds around 5 kt, becoming NW around 5 kt after\nmidnight. Waves 2 to 3 ft. \n.FRI...N winds 5 to 10 kt. Waves 2 to 3 ft. A chance of rain. \n.FRI NIGHT THROUGH SAT NIGHT...N winds 5 to 10 kt. Waves 2 to\n3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
