@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-15T15:29:34Z",
+ "updated": "2026-12-15T16:32:00Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-15T14:30:00Z",
-   "wdir": 200,
+   "time": "2026-12-15T15:54:00Z",
+   "wdir": 210,
    "wspd_kt": 8.0,
    "gst_kt": 9.9,
-   "pres_mb": 1003.0,
-   "atmp_f": 55,
+   "pres_mb": 1002.5,
+   "atmp_f": 56,
    "wtmp_f": 53
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-15T14:30:00Z",
-   "wdir": 190,
-   "wspd_kt": 9.9,
-   "gst_kt": 11.1,
-   "pres_mb": 1002.6,
-   "atmp_f": 60
+   "time": "2026-12-15T15:54:00Z",
+   "wdir": 160,
+   "wspd_kt": 8.0,
+   "gst_kt": 9.9,
+   "pres_mb": 1002.1,
+   "atmp_f": 57
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-15T14:30:00Z",
-   "wdir": 180,
-   "wspd_kt": 14.0,
-   "gst_kt": 15.0,
-   "pres_mb": 1002.4,
-   "atmp_f": 55,
+   "time": "2026-12-15T15:54:00Z",
+   "wdir": 170,
+   "wspd_kt": 9.9,
+   "gst_kt": 11.1,
+   "pres_mb": 1001.8,
+   "atmp_f": 53,
    "wtmp_f": 51
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-15T14:30:00Z",
+   "time": "2026-12-15T15:54:00Z",
    "atmp_f": 56
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-15T15:00:00Z",
-   "wvht_ft": 18.0,
+   "time": "2026-12-15T16:00:00Z",
+   "wvht_ft": 20.3,
    "dpd_s": 13.0,
-   "mwd": 174,
-   "atmp_f": 56,
+   "mwd": 170,
+   "atmp_f": 57,
    "wtmp_f": 54
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-15T15:00:00Z",
+   "time": "2026-12-15T16:00:00Z",
    "wdir": 210,
-   "wspd_kt": 20.0,
-   "gst_kt": 21.0,
-   "pres_mb": 1003.3
+   "wspd_kt": 14.0,
+   "gst_kt": 15.0,
+   "pres_mb": 1002.9
   }
  ],
  "uscg": [
@@ -253,6 +253,17 @@
    "updated": "2026-12-08",
    "nm": 18.2,
    "desc": "General/LAA/RNA/Safety Zone From: 2026-12-09 To: 2026-12-17 A 500-meter Safety Zone may be enforced around Ørsted Northeast Program operations from 8:00am, December 09, 2026, to 8:00am, December 16, 2026, Mariners are to avoid transiting within 500-meters of the following positions: Sunrise Wind Lease Area 487 Offshore Converter Station (OCS): AU08: 40-59-36.262N, 071-07-16.954W. Sunrise Wind Lease Area 487 Wind Turbine Generator (WTG) AV09: 40-58-36.944N, 71-05-55.245W, AT12: 41-00-41.732N, 71-02-01.390W, AS13: 41-01-43.145N, 71-00-43.977W, AW11: 40-57-40.262N, 071-03-15.036W, Northeast Program SCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip. LEVIATHAN is stationed at AU08 for offshore converter station commissioning. NDEAVOR is installing"
+  },
+  {
+   "title": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
+   "group": "LAA/RNA",
+   "type": "Safety Zone",
+   "waterway": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
+   "begin": "2026-12-16",
+   "end": "2026-12-24",
+   "updated": "2026-12-15",
+   "nm": 18.2,
+   "desc": "General/LAA/RNA/Safety Zone From: 2026-12-16 To: 2026-12-24 A 500-meter Safety Zone may be enforced around Ørsted Northeast Program operations from 8:00am, December 16, 2026, to 8:00am, December 23, 2026, Mariners are to avoid transiting within 500-meters of the following positions: Sunrise Wind Lease Area 487 Offshore Converter Station (OCS): AU08: 40-59-36.262N, 071-07-16.954W. Sunrise Wind Lease Area 487 Wind Turbine Generator (WTG) AV09: 40-58-36.944N, 71-05-55.245W, AT12: 41-00-41.732N, 71-02-01.390W, AS13: 41-01-43.145N, 71-00-43.977W, AS14: 41-01-44.201N, 70-59-24.872 W Northeast Program SCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip. LEVIATHAN is stationed at AU08 for offshore converter station commissioning. NDEAVOR has completed "
   },
   {
    "title": "Providence River - Seekonk River/General/Bridges/Construction",
