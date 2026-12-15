@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-15T11:28:53Z",
+ "updated": "2026-12-15T12:37:02Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-15T10:48:00Z",
+   "time": "2026-12-15T11:48:00Z",
    "wdir": 210,
-   "wspd_kt": 12.1,
+   "wspd_kt": 14.0,
    "gst_kt": 15.0,
-   "pres_mb": 1003.4,
+   "pres_mb": 1003.0,
    "atmp_f": 57,
    "wtmp_f": 53
   },
@@ -18,52 +18,52 @@
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-15T10:48:00Z",
+   "time": "2026-12-15T11:48:00Z",
    "wdir": 200,
-   "wspd_kt": 11.1,
-   "gst_kt": 14.0,
+   "wspd_kt": 8.9,
+   "gst_kt": 13.0,
    "pres_mb": 1002.5,
-   "atmp_f": 62
+   "atmp_f": 61
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-15T10:48:00Z",
+   "time": "2026-12-15T11:48:00Z",
    "wdir": 180,
-   "wspd_kt": 15.9,
+   "wspd_kt": 14.0,
    "gst_kt": 18.1,
-   "pres_mb": 1002.2,
-   "atmp_f": 61,
+   "pres_mb": 1002.3,
+   "atmp_f": 56,
    "wtmp_f": 51
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-15T10:30:00Z",
-   "atmp_f": 60
+   "time": "2026-12-15T11:30:00Z",
+   "atmp_f": 56
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-15T11:00:00Z",
-   "wvht_ft": 19.4,
+   "time": "2026-12-15T12:00:00Z",
+   "wvht_ft": 20.3,
    "dpd_s": 13.0,
-   "mwd": 182,
-   "atmp_f": 58,
+   "mwd": 176,
+   "atmp_f": 57,
    "wtmp_f": 54
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-15T11:00:00Z",
+   "time": "2026-12-15T12:00:00Z",
    "wdir": 210,
-   "wspd_kt": 22.0,
-   "gst_kt": 24.1,
-   "pres_mb": 1003.8
+   "wspd_kt": 15.9,
+   "gst_kt": 17.1,
+   "pres_mb": 1003.7
   }
  ],
  "uscg": [
@@ -211,17 +211,6 @@
    "desc": "General/Hazards To Navigation/Shoaling Reported From: 2024-09-12 To: 2039-11-07 RI-NARRAGANSETT BAT (CHART 13221)-MOUNT HOPE BAY-KICKAMUIT RIVER Shoaling has been reported in the Kickamuit River in the vicinity of Kickamuit River Buoy 2. Mariners are advised to proceed with caution while transiting the area."
   },
   {
-   "title": "Providence River Approach - Providence River/General/Marine Events/Regatta (Race)",
-   "group": "Marine Events",
-   "type": "Regatta (Race)",
-   "waterway": "Providence River",
-   "begin": "2026-06-08",
-   "end": "2026-12-15",
-   "updated": "",
-   "nm": 13.1,
-   "desc": "RI – PROVIDENCE RIVER – RIYC 2026 GASPEE REGATTA – RACE/REGATTA Mariners are advised that the RIYC 2026 Gaspee Regatta is scheduled to be held in multiple areas to include Providence River, Rhode Island Yacht Club, Rumstick Neck Reach, Rumstick Point. The event will take place on Sunday June 14, 2026 from 1:00 p.m. to 4:00 p.m. Expect up to 15 sailing vessels, 25-42 ft in length. Mariners are advised to transit the area with extreme caution. Mariners may contact the person in charge by phone at (401) 474-4769."
-  },
-  {
    "title": "Tiverton Channel - Mount Hope Bay/General/Bridges/Repairs, Painting, Or Fender Replacement",
    "group": "Bridges",
    "type": "Repairs, Painting, Or Fender Replacement",
@@ -357,7 +346,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612152200;;059564\nFZUS51 KBOX 150904\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n403 AM EST Tue Dec 15 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-152200-\nNarragansett Bay-\n404 AM EST Tue Dec 15 2026\n\n...GALE WARNING IN EFFECT UNTIL 7 AM EST THIS MORNING...\n...GALE WATCH IN EFFECT FROM WEDNESDAY MORNING THROUGH THURSDAY\nMORNING...\n\n.TODAY...SW winds 10 to 15 kt, becoming S 5 to 10 kt this\nafternoon. Gusts up to 25 kt. Waves 2 to 4 ft, except 7 to 10 ft\nat the bay entrance. Patchy fog. Rain likely, mainly this\nmorning. Vsby 1 NM or less. \n.TONIGHT...S winds 10 to 15 kt, increasing to 15 to 20 kt after\nmidnight. Gusts up to 25 kt. Waves 2 to 4 ft, except 5 to 8 ft at\nthe bay entrance. Patchy fog. A chance of rain in the evening,\nthen rain after midnight. Vsby 1 NM or less, increasing to 1 to\n3 NM after midnight. \n.WED...SW winds 15 to 20 kt, becoming W 20 to 25 kt in the\nafternoon. Gusts up to 30 kt. Waves 2 to 4 ft, except 5 to 7 ft\nat the bay entrance. A chance of rain in the morning. \n.WED NIGHT...W winds 25 to 30 kt, diminishing to 20 to 25 kt\nafter midnight. Waves 2 to 4 ft, except 4 to 6 ft at the bay\nentrance. \n.THU...W winds 10 to 15 kt with gusts up to 20 kt, diminishing to\n5 to 10 kt in the afternoon. Waves 2 to 3 ft.\n.THU NIGHT...SW winds around 5 kt, becoming NW around 5 kt after\nmidnight. Waves 2 to 3 ft. \n.FRI...N winds 5 to 10 kt. Waves 2 to 3 ft. A chance of rain. \n.FRI NIGHT THROUGH SAT NIGHT...N winds 5 to 10 kt. Waves 2 to\n3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612160100;;067722\nFZUS51 KBOX 151204\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n703 AM EST Tue Dec 15 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-160100-\nNarragansett Bay-\n703 AM EST Tue Dec 15 2026\n\n...GALE WATCH IN EFFECT FROM WEDNESDAY MORNING THROUGH THURSDAY\nMORNING...\n\n.TODAY...SW winds 10 to 15 kt, becoming S 5 to 10 kt this\nafternoon. Gusts up to 25 kt. Waves 2 to 4 ft, except 7 to 10 ft\nat the bay entrance. Patchy fog. Rain likely, mainly this\nmorning. Vsby 1 NM or less. \n.TONIGHT...S winds 10 to 15 kt, increasing to 15 to 20 kt after\nmidnight. Gusts up to 25 kt. Waves 2 to 4 ft, except 5 to 8 ft at\nthe bay entrance. Patchy fog. A chance of rain in the evening,\nthen rain after midnight. Vsby 1 NM or less, increasing to 1 to\n3 NM after midnight. \n.WED...SW winds 15 to 20 kt, becoming W 20 to 25 kt in the\nafternoon. Gusts up to 30 kt. Waves 2 to 4 ft, except 5 to 7 ft\nat the bay entrance. A chance of rain in the morning. \n.WED NIGHT...W winds 25 to 30 kt, diminishing to 20 to 25 kt\nafter midnight. Waves 2 to 4 ft, except 4 to 6 ft at the bay\nentrance. \n.THU...W winds 10 to 15 kt with gusts up to 20 kt, diminishing to\n5 to 10 kt in the afternoon. Waves 2 to 3 ft.\n.THU NIGHT...SW winds around 5 kt, becoming NW around 5 kt after\nmidnight. Waves 2 to 3 ft. \n.FRI...N winds 5 to 10 kt. Waves 2 to 3 ft. A chance of rain. \n.FRI NIGHT THROUGH SAT NIGHT...N winds 5 to 10 kt. Waves 2 to\n3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
