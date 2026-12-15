@@ -40,6 +40,7 @@
 window.__mfirst=function(a){if(!Array.isArray(a))return a;var m=function(x){return x&&x.pin?2:x&&/murder/i.test([x.headline,x.title,x.dek,x.blurb].join(' '))?1:0};return a.sort(function(x,y){return m(y)-m(x)})};
 (function(){var f=window.fetch;window.fetch=function(u){return f.apply(this,arguments).then(function(r){try{var s=String(u&&u.url||u);if(/data\/[^?]*\.json/.test(s)){var j=r.json.bind(r);r.json=function(){return j().then(function(d){if(Array.isArray(d))__mfirst(d);else if(d){if(Array.isArray(d.items))__mfirst(d.items);if(Array.isArray(d.stories))__mfirst(d.stories)}return d})}}}catch(e){}return r})}})();
 </script>
+<link rel="stylesheet" href="/network-type.css?v=20261214a">
 <style>[hidden]{display:none!important}body{margin:0}
 
 .scn{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px;margin:0 0 16px}
