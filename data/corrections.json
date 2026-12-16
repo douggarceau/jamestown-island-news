@@ -1,4 +1,10 @@
 {
   "note": "Corrections log, newest first. Each item: date (YYYY-MM-DD), story (slug or empty), what (what was wrong and what it says now).",
-  "items": []
+  "items": [
+    {
+      "date": "2026-12-16",
+      "story": "gale-watch-narragansett-bay-jamestown-dec-16-17-2026",
+      "what": "The Dec. 16 report used Tuesday’s forecast and buoy reading as current. The National Weather Service issued a gale warning for Narragansett Bay through Thursday morning. The offshore buoy measured about 11.5 feet at 5 a.m. Wednesday."
+    }
+  ]
 }
