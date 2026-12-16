@@ -32,8 +32,23 @@ def toks(e):
 def core(s):
     s=s.lower();s=re.sub(r"\b(20\d\d|day \d|opening reception|reception|gallery viewing|viewing|exhibition|afternoon|hours|gathering|with [a-z .'’]+)\b",'',s)
     return re.sub(r'[^a-z]','',s)
+# These parish calendars and home pages describe the same weekly or monthly
+# gathering differently. One omits its start time. Leave other TBA events alone.
+def parish_event(e):
+    venue=vnorm(e.get('venue'))
+    title=re.sub('[^a-z]','',e['artists'].lower())
+    if venue=='matthews' and title in {'biblestudy','biblestudyfollowingmorningprayeratsaintmatthewsepiscopalchurch'}:
+        return 'matthews-study'
+    if venue=='mark' and title in {'saintmarkparishcoffee','weekdaycoffeehouratstmark'}:
+        return 'mark-coffee'
 def same(a,b):
-    if a['date']!=b['date'] or (a.get('time') or '')!=(b.get('time') or '') or not a.get('time'):return False
+    if a['date']!=b['date']:return False
+    t,u=a.get('time'),b.get('time')
+    if t and u and t!=u:return False
+    series=parish_event(a)
+    if series and series==parish_event(b):
+        return t==u or (series=='matthews-study' and (t or u)=='11:00 AM')
+    if not t or not u:return False
     va,vb=vk(a),vk(b)
     if va and vb and va!=vb and not (va in vnorm(b.get('venue')) or vb in vnorm(a.get('venue'))):return False
     A,B=toks(a),toks(b)
@@ -50,7 +65,7 @@ for e in E:
     hit=next((k for k in out if same(k,e)),None)
     if not hit:out.append(e);continue
     keep,drop=(hit,e)
-    if (hit.get('src') in GENERIC) and (e.get('src') not in GENERIC):
+    if (not hit.get('time') and e.get('time')) or (hit.get('src') in GENERIC and e.get('src') not in GENERIC):
         out[out.index(hit)]=e;keep,drop=e,hit
     if drop.get('genre')=='worship' or keep.get('genre')=='worship':keep['genre']='worship'
     for f,v in drop.items():

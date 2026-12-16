@@ -102,16 +102,29 @@ def esc(v):
     return html.escape(str(v or ''), quote=True)
 
 
+def published_archive():
+    """Include only local stories with a public, non-retired share page."""
+    with open(os.path.join(ROOT, 'data', 'archive.json'), encoding='utf-8') as f:
+        archive = json.load(f)
+    for x in archive:
+        slug = x.get('slug') if isinstance(x, dict) else None
+        if not isinstance(slug, str) or not re.fullmatch(r'[a-z0-9-]+', slug) or re.match(r'(tech|nat)-', slug):
+            continue
+        path = os.path.join(ROOT, 's', slug, 'index.html')
+        if not os.path.isfile(path):
+            continue
+        with open(path, encoding='utf-8') as f:
+            if 'noindex' not in f.read().lower():
+                yield x
+
+
 def stories():
     s = open(os.path.join(ROOT, 'index.html'), encoding='utf-8').read()
     i = s.index('const STORIES=') + len('const STORIES=')
     L, _ = json.JSONDecoder().raw_decode(s[i:])
-    try:
-        A = json.load(open(os.path.join(ROOT, 'data', 'archive.json'), encoding='utf-8'))
-    except Exception:
-        A = []
+    A = list(published_archive())
     seen, out = set(), []
-    for x in L + (A if isinstance(A, list) else []):
+    for x in L + A:
         if not isinstance(x, dict) or not re.fullmatch(r'[a-z0-9-]+', str(x.get('slug') or '')) or not x.get('title'):
             continue
         if x['slug'] in seen or x.get('topic') == 'crime' or re.match(r'(tech|nat)-', x['slug']) or x['slug'] == 'get-the-app':

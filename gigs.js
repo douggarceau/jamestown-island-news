@@ -26,7 +26,7 @@
   C.value=st.cat;root.querySelector('#ggEasy').value=st.easy;
   const q=st.q.trim().toLowerCase(),has=o=>!q||JSON.stringify(o).toLowerCase().includes(q);
   const jobs=D.jobs.filter(j=>live(j)&&(!st.cat||j.category===st.cat)&&(!st.easy||j.priority!=='standard')&&has(j)).sort((a,b)=>((a.priority==='standard')-(b.priority==='standard'))||a.category.localeCompare(b.category)||a.employer.localeCompare(b.employer));
-  root.querySelector('#ggCount').textContent=jobs.length+' advertised job'+(jobs.length===1?'':'s')+(D.listing_check?' · closed listings removed daily, last check '+D.listing_check.date:'');
+  root.querySelector('#ggCount').textContent=jobs.length+' advertised job'+(jobs.length===1?'':'s')+(D.listing_check?' · Last check '+D.listing_check.date+(D.listing_check.unverified?' · The check could not verify '+D.listing_check.unverified+' listings across the full list. Confirm availability with the employer.':''):'');
   let h='<div class="gg-scroll"><table class="gg-t"><thead><tr><th>Job</th><th>Pay · hours</th><th>What it takes</th><th>How to apply</th></tr></thead><tbody>'
    +(jobs.map(j=>{const p=PRI[j.priority]||PRI.standard;const url=j.application_url||j.source_url;
     return '<tr><td><a href="'+U(url)+'" target="_blank" rel="noopener"><b>'+X(j.title)+'</b></a><br><span class="gg-s">'+X(j.employer)+' · '+X(j.category)+'</span>'+(p[0]?'<br><span class="'+p[1]+'">'+p[0]+'</span>':'')+(j.location_scope&&!/Jamestown worksite/i.test(j.location_scope)?'<br><span class="gg-s">'+X(j.location_scope)+'</span>':'')+'</td>'

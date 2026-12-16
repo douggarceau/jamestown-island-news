@@ -229,7 +229,7 @@ def main():
     n += PP.write_if_changed('this-week/index.html', week_page(now))
     n += PP.write_if_changed('visitor-guide/index.html', guide_page(now))
     n += PP.write_if_changed('corrections/index.html', corrections_page())
-    PP.write_if_changed('data/pages.json', json.dumps({'pages': page_index()}, ensure_ascii=False, separators=(',', ':')) + '\n')
+    PP.write_if_changed('data/pages.json', json.dumps({'pages': page_index(), 'archiveSlugs': sorted({x['slug'] for x in PP.published_archive()})}, ensure_ascii=False, separators=(',', ':')) + '\n')
     add_to_sitemap([f'{SITE}/this-week/', f'{SITE}/visitor-guide/', f'{SITE}/corrections/'], now.date().isoformat())
     print(f'reader pages: {n} changed')
 

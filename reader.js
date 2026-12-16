@@ -106,7 +106,7 @@
  function stamps(){
   document.querySelectorAll('.cvside a[href^="?story="]:not([data-d27])').forEach(a=>{a.dataset.d27='1';const m=(a.getAttribute('href')||'').match(/story=([^&]+)/),s=m&&bySlug(decodeURIComponent(m[1]));
    if(s&&s.date&&!a.querySelector('time')){const t=document.createElement('time');t.className='d27';t.dateTime=s.date;t.textContent=short(s.date);(a.querySelector('b')||a).appendChild(t)}});
-  const m=location.search.match(/[?&]story=([^&]+)/);if(!m)return;const s=bySlug(decodeURIComponent(m[1]));if(!s||!s.date)return;
+  const m=location.search.match(/[?&]story=([^&]+)/)||location.pathname.match(/^\/s\/([^/]+)/);if(!m)return;const s=bySlug(decodeURIComponent(m[1]));if(!s||!s.date)return;
   const art=document.querySelector('#main27 article');if(!art)return;const t=art.querySelector('.kick time, time');
   if(t&&!t.dataset.d27){t.dataset.d27='1';t.dateTime=s.date;t.textContent=full(s.date)}
   if(s.updated&&!art.querySelector('.upd27')){const u=document.createElement('span');u.className='upd27';const d=new Date(s.updated);
@@ -115,7 +115,10 @@
 
  /* ---------- 4. search: pages and archived stories ---------- */
  let PG=null,ARC=null,refreshReader=()=>{};
- function loadSearch(){if(PG)return;PG=[];J('data/pages.json',36e5).then(d=>{PG=(d&&d.pages)||[];refreshReader()});J('data/archive.json',36e5).then(d=>{ARC=Array.isArray(d)?d.filter(x=>x&&x.slug&&!/^(tech|nat)-/.test(x.slug)):[];refreshReader()})}
+ function loadSearch(){
+  if(PG===null){PG=[];loadJamestownPages().then(d=>{PG=d.pages||[];refreshReader()}).catch(()=>{PG=null})}
+  if(ARC===null){ARC=[];loadJamestownArchive().then(d=>{ARC=d;refreshReader()}).catch(()=>{ARC=null})}
+ }
  function search(){const q=document.getElementById('nbQ'),p=document.getElementById('srPop');if(!q||!p||q.dataset.r27)return;q.dataset.r27='1';
   ['focus','pointerdown','input'].forEach(e=>q.addEventListener(e,loadSearch));
   const run=()=>{p.querySelectorAll('.r27').forEach(e=>e.remove());const t=q.value.trim().toLowerCase();if(t.length<2||p.hidden)return;const w=t.split(/\s+/);
