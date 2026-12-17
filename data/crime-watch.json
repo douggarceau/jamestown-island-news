@@ -1,0 +1,147 @@
+{
+ "asof": "2026-12-17",
+ "dept": "JPD",
+ "stories": [
+  {
+   "id": "jt-1019-detective-dui",
+   "date": "2026-10-19",
+   "kind": "Arrest",
+   "area": "North Main Road",
+   "dept": "JPD",
+   "headline": "Jamestown police charge a state police detective with DUI on North Main Road",
+   "body": [
+    "Jamestown police stopped an SUV driving slowly on two flat tires on North Main Road late on Oct. 15, and its driver, a Rhode Island State Police detective, told officers he had hit something in the road, NBC 10 reported. Police reported signs of intoxication, and he refused a chemical test.",
+    "He was charged with suspicion of driving under the influence and refusal to submit to a chemical test and faces additional Traffic Tribunal counts. He was released and was due in Newport District Court on Oct. 23. The State Police called it an open personnel matter."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/rhode-island-state-trooper-charges-dui-refusal-submit-chemical-test-north-main-road-jamestown-october-15-2026"
+    ]
+   ]
+  },
+  {
+   "id": "jt-1006-1985-cold-case",
+   "date": "2026-10-06",
+   "kind": "Murder charge",
+   "area": "Newport (1985 case)",
+   "dept": "POLICE",
+   "headline": "Smithfield man charged with murder in 1985 killing of a Jamestown woman",
+   "body": [
+    "William Morton, 61, of Smithfield, was charged on Oct. 6 with first-degree murder in the 1985 killing of a 22-year-old Jamestown woman who was found on Anthony Street in Newport on May 19, 1985, NBC 10 reported. The Attorney General's Cold Case Unit and Newport police announced the charge.",
+    "Investigators reopened the case in 2023 and used DNA to identify relatives of a suspect. In August they collected a water bottle Morton had discarded, and its DNA matched evidence from the case, according to the report. He was held without bail."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/attorney-general-neronha-to-announce-update-on-cold-case-investigation-oct-6-2026"
+    ]
+   ]
+  },
+  {
+   "id": "jt-0922-route138-drugs",
+   "date": "2026-09-22",
+   "kind": "Drug arrest",
+   "area": "Route 138",
+   "dept": "RISP",
+   "headline": "Massachusetts woman charged with possessing fentanyl and crack cocaine after Route 138 stop",
+   "body": [
+    "Rhode Island State Police stopped and arrested a 40-year-old Attleboro, Mass., woman on Route 138 in Jamestown shortly after 12:10 a.m., Patch reported Sept. 22, citing a State Police release. She was charged with possessing fentanyl and crack cocaine.",
+    "She was processed at the Wickford Barracks and held for arraignment in Second District Court as a bail violator."
+   ],
+   "sources": [
+    [
+     "Patch",
+     "https://patch.com/rhode-island/jamestown/ma-woman-charged-possessing-fentanyl-crack-jamestown-cops"
+    ]
+   ]
+  },
+  {
+   "id": "jt-0922-reckless-warrant",
+   "date": "2026-09-22",
+   "kind": "Arrest",
+   "area": "Howland Avenue",
+   "dept": "RISP",
+   "headline": "Jamestown man arrested at home on reckless driving warrant",
+   "body": [
+    "Rhode Island State Police arrested a 52-year-old Jamestown man at his Howland Avenue home on a warrant charging reckless driving, Patch reported Sept. 22, citing a State Police release.",
+    "He was processed at the Wickford Barracks, arraigned by a justice of the peace and released with a court date."
+   ],
+   "sources": [
+    [
+     "Patch",
+     "https://patch.com/rhode-island/jamestown/jamestown-man-wanted-reckless-driving-charge-nabbed-cops"
+    ]
+   ]
+  },
+  {
+   "id": "jt-0616-route138-hit-run",
+   "date": "2026-06-16",
+   "kind": "DUI arrest",
+   "area": "Route 138",
+   "dept": "RISP",
+   "headline": "North Kingstown man charged with DUI after hit-and-run crash on Route 138",
+   "body": [
+    "A 43-year-old North Kingstown man was arrested on Route 138 in Jamestown around 6:30 p.m. on June 13 and charged with driving under the influence, refusing a chemical test, leaving the scene of a crash that damaged a vehicle and reckless driving, Patch reported, citing a State Police release.",
+    "He was processed at the Wickford Barracks and turned over to the ACI as a probation violator."
+   ],
+   "sources": [
+    [
+     "Patch",
+     "https://patch.com/rhode-island/jamestown/north-kingstown-man-charged-dui-after-hit-run-crash-cops"
+    ]
+   ]
+  },
+  {
+   "id": "jt-0615-east-ferry-boat",
+   "date": "2026-06-15",
+   "kind": "Boating arrest",
+   "area": "East Ferry",
+   "dept": "JPD",
+   "headline": "Boat operator charged after crash in East Ferry mooring field throws a passenger overboard",
+   "body": [
+    "Jamestown police arrested a 47-year-old Saunderstown man late on June 12 after the 20-foot boat he was operating struck an unoccupied moored vessel in the East Ferry mooring field and a passenger was thrown overboard, according to a Jamestown Police Department release reported by Patch. The passenger was pulled back aboard.",
+    "Police, fire, the state Department of Environmental Management and the Coast Guard searched the water to make sure no one else was missing. The operator was charged with operating a watercraft under the influence, refusing a chemical test and failing to obey a lawful order. The passenger declined medical treatment."
+   ],
+   "sources": [
+    [
+     "Patch",
+     "https://patch.com/rhode-island/jamestown/saunderstown-man-arrested-after-boat-crash-sent-passenger-overboard-cops"
+    ]
+   ]
+  }
+ ],
+ "headlines": [
+  {
+   "date": "2026-06-08",
+   "headline": "Providence woman arrested on Route 138 on a failure-to-appear warrant",
+   "url": "https://patch.com/rhode-island/jamestown/wanted-providence-woman-jailed-cops",
+   "area": "Route 138",
+   "source": "Patch",
+   "kind": "arrest"
+  }
+ ],
+ "statements": [
+  {
+   "date": "2026-06-15",
+   "area": "East Ferry",
+   "headline": "Jamestown Police Department release on the East Ferry boat crash",
+   "url": "https://patch.com/rhode-island/jamestown/saunderstown-man-arrested-after-boat-crash-sent-passenger-overboard-cops",
+   "who": "Jamestown Police Department",
+   "source": "Patch",
+   "summary": "Police, fire, DEM and the Coast Guard searched the mooring field; the operator was charged with boating under the influence."
+  }
+ ],
+ "radio": [
+  [
+   "Jamestown Fire",
+   "https://www.broadcastify.com/listen/feed/27494",
+   "Broadcastify (no public Jamestown police feed is listed)"
+  ],
+  [
+   "Newport County feeds",
+   "https://broadcastify.com/listen/ctid/2310",
+   "Broadcastify"
+  ]
+ ]
+}
