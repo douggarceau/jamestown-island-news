@@ -148,7 +148,7 @@ class Links:
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False).replace('</', '<' + chr(92) + '/')}</script>
 {head}<link rel="stylesheet" href="/network-type.css?v=20261214a"><link rel="stylesheet" href="/network-reading.css?v=20261214a">
 <style>body{{margin:0;padding:24px 16px;box-sizing:border-box}}main{{margin:0 auto;max-width:820px}}main li{{margin:0 0 10px}}</style>
-</head><body><main><p class="byline"><a href="{self.path}">{E(self.name)}</a></p><h1>All Stories</h1>
+<link rel="stylesheet" href="/inside27.css?v=ea65507f3d46"></head><body class="inside27"><header class="mast inside27-head"><a class="wm27" href="/" aria-label="Jamestown Island News home"><span class="k">Jamestown</span><span class="n">ISLAND NEWS</span><span class="r" aria-hidden="true"></span></a></header><nav class="inside27-nav" aria-label="Sections"><a href="/">Front Page</a><a href="/s/" aria-current="page">Stories</a><a href="/?section=calendar">Calendar</a><a href="/?go=crime">Crime Watch</a></nav><main><h1>All Stories</h1>
 {chr(10).join(out)}
 </main></body></html>
 '''
