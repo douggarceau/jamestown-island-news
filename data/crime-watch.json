@@ -18,7 +18,8 @@
      "NBC 10 WJAR",
      "https://turnto10.com/news/local/rhode-island-state-trooper-charges-dui-refusal-submit-chemical-test-north-main-road-jamestown-october-15-2026"
     ]
-   ]
+   ],
+   "top": "official"
   },
   {
    "id": "jt-1006-1985-cold-case",
@@ -28,7 +29,7 @@
    "dept": "POLICE",
    "headline": "Smithfield man charged with murder in 1985 killing of a Jamestown woman",
    "body": [
-    "William Morton, 61, of Smithfield, was charged on Oct. 6 with first-degree murder in the 1985 killing of a 22-year-old Jamestown woman who was found on Anthony Street in Newport on May 19, 1985, NBC 10 reported. The Attorney General's Cold Case Unit and Newport police announced the charge.",
+    "William Morton, 61, of Smithfield, was charged on Oct. 6 with first-degree murder in the 1985 killing of a 22-year-old Jamestown woman who was found dead in Newport on May 19, 1985, NBC 10 reported. The Attorney General's Cold Case Unit and Newport police announced the charge.",
     "Investigators reopened the case in 2023 and used DNA to identify relatives of a suspect. In August they collected a water bottle Morton had discarded, and its DNA matched evidence from the case, according to the report. He was held without bail."
    ],
    "sources": [
@@ -81,5 +82,27 @@
    "Broadcastify"
   ]
  ],
- "note": "Serious crime only, mixed in: verified Jamestown incidents and official Jamestown Police and Fire announcements. No minor items or padding."
+ "note": "Serious crime only, mixed in: verified Jamestown incidents and official Jamestown Police and Fire announcements. No minor items or padding.",
+ "openCases": [
+  {
+   "id": "jt-1985-cold-case",
+   "title": "1985 killing of a Jamestown woman",
+   "area": "Newport (1985 case)",
+   "opened": "2026-10-06",
+   "storyIds": [
+    "jt-1006-1985-cold-case"
+   ],
+   "status": "open: suspect charged with first-degree murder, held without bail",
+   "watch": [
+    "court dates and rulings",
+    "indictment",
+    "Attorney General statements",
+    "plea or trial"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/news/local/attorney-general-neronha-to-announce-update-on-cold-case-investigation-oct-6-2026"
+   ]
+  }
+ ]
 }
