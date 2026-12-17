@@ -39,60 +39,6 @@
    ]
   },
   {
-   "id": "jt-0922-route138-drugs",
-   "date": "2026-09-22",
-   "kind": "Drug arrest",
-   "area": "Route 138",
-   "dept": "RISP",
-   "headline": "Massachusetts woman charged with possessing fentanyl and crack cocaine after Route 138 stop",
-   "body": [
-    "Rhode Island State Police stopped and arrested a 40-year-old Attleboro, Mass., woman on Route 138 in Jamestown shortly after 12:10 a.m., Patch reported Sept. 22, citing a State Police release. She was charged with possessing fentanyl and crack cocaine.",
-    "She was processed at the Wickford Barracks and held for arraignment in Second District Court as a bail violator."
-   ],
-   "sources": [
-    [
-     "Patch",
-     "https://patch.com/rhode-island/jamestown/ma-woman-charged-possessing-fentanyl-crack-jamestown-cops"
-    ]
-   ]
-  },
-  {
-   "id": "jt-0922-reckless-warrant",
-   "date": "2026-09-22",
-   "kind": "Arrest",
-   "area": "Howland Avenue",
-   "dept": "RISP",
-   "headline": "Jamestown man arrested at home on reckless driving warrant",
-   "body": [
-    "Rhode Island State Police arrested a 52-year-old Jamestown man at his Howland Avenue home on a warrant charging reckless driving, Patch reported Sept. 22, citing a State Police release.",
-    "He was processed at the Wickford Barracks, arraigned by a justice of the peace and released with a court date."
-   ],
-   "sources": [
-    [
-     "Patch",
-     "https://patch.com/rhode-island/jamestown/jamestown-man-wanted-reckless-driving-charge-nabbed-cops"
-    ]
-   ]
-  },
-  {
-   "id": "jt-0616-route138-hit-run",
-   "date": "2026-06-16",
-   "kind": "DUI arrest",
-   "area": "Route 138",
-   "dept": "RISP",
-   "headline": "North Kingstown man charged with DUI after hit-and-run crash on Route 138",
-   "body": [
-    "A 43-year-old North Kingstown man was arrested on Route 138 in Jamestown around 6:30 p.m. on June 13 and charged with driving under the influence, refusing a chemical test, leaving the scene of a crash that damaged a vehicle and reckless driving, Patch reported, citing a State Police release.",
-    "He was processed at the Wickford Barracks and turned over to the ACI as a probation violator."
-   ],
-   "sources": [
-    [
-     "Patch",
-     "https://patch.com/rhode-island/jamestown/north-kingstown-man-charged-dui-after-hit-run-crash-cops"
-    ]
-   ]
-  },
-  {
    "id": "jt-0615-east-ferry-boat",
    "date": "2026-06-15",
    "kind": "Boating arrest",
@@ -111,16 +57,7 @@
    ]
   }
  ],
- "headlines": [
-  {
-   "date": "2026-06-08",
-   "headline": "Providence woman arrested on Route 138 on a failure-to-appear warrant",
-   "url": "https://patch.com/rhode-island/jamestown/wanted-providence-woman-jailed-cops",
-   "area": "Route 138",
-   "source": "Patch",
-   "kind": "arrest"
-  }
- ],
+ "headlines": [],
  "statements": [
   {
    "date": "2026-06-15",
@@ -143,5 +80,6 @@
    "https://broadcastify.com/listen/ctid/2310",
    "Broadcastify"
   ]
- ]
+ ],
+ "note": "Serious crime only, mixed in: verified Jamestown incidents and official Jamestown Police and Fire announcements. No minor items or padding."
 }
