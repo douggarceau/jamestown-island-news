@@ -64,6 +64,30 @@
    }
   },
   {
+   "id": "jt-pol-1217-rural-health",
+   "date": "2026-12-17",
+   "kind": "Town Council",
+   "council": true,
+   "headline": "Mello asks Town Council to hold an $82,210 rural health planning contract",
+   "body": [
+    "Town Administrator Ed Mello asked the Town Council at its Dec. 7 meeting to table an $82,210 contract with Horsley Witten Group to manage Jamestown's plan for the federal Rural Health Care Transformation Program, the Jamestown Press reported Dec. 17. The contract was on the consent agenda. Mello said he wants at least one alternative considered and wants to give Fire Chief Howie Tighe time to look at the work. Tighe is also an assistant chief in Portsmouth, where he has been putting the program in place.",
+    "Rhode Island received $160 million in the first round of grants and has distributed $155,000 to each of 18 rural communities, including Jamestown, to develop a strategy, according to the Press. The town's plan must explain how services would be paid for after the federal money ends. “There will be no federal dollars guaranteed in year six,” Mello said.",
+    "“This is a tremendous opportunity that we need to get right,” Mello told the council. He said he might have more information at the council's Dec. 21 meeting."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/town-looking-to-transform-healthcare/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-rural-health.svg",
+    "alt": "Graphic: Rural health plan contract on hold, Jamestown Town Council",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
    "id": "jt-pol-1210-knowles-court",
    "date": "2026-12-10",
    "kind": "Town Council",
@@ -162,6 +186,50 @@
     "credit": "Jamestown Island News",
     "graphic": true
    }
+  },
+  {
+   "id": "jt-pol-1217-superintendent",
+   "date": "2026-12-17",
+   "kind": "School Committee",
+   "headline": "Seventeen apply to be Jamestown's next school superintendent",
+   "body": [
+    "Seventeen candidates have applied for the superintendent's job shared by the Jamestown and Narragansett school districts, the Jamestown Press reported Dec. 17. Interim superintendent Kathy Sipala updated the School Committee on Dec. 10 and asked members to rank their top five candidates for interviews. The two districts are to compare their choices at a joint meeting in early January.",
+    "“You could have a decision on a new superintendent early in February,” Sipala said. The School Committee has also elected Drew Allsopp chair, succeeding Kristine Lapierre, and Christian Cowan vice chair, according to the Press."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/17-apply-for-superintendent-post/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-superintendent.svg",
+    "alt": "Graphic: 17 apply for superintendent, Jamestown School Committee",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1217-beavertail-fence",
+   "date": "2026-12-17",
+   "kind": "State action",
+   "headline": "State fenced part of Beavertail without notifying the town, administrator says",
+   "body": [
+    "The Rhode Island Department of Environmental Management installed about 500 feet of chain-link fence at Beavertail Point in November to protect the rocky shoreline from erosion, the Jamestown Press reported Dec. 17. The state runs the park under an agreement with the Town of Jamestown and the Beavertail Lighthouse Museum Association. Town Administrator Ed Mello said he was not contacted beforehand.",
+    "Museum association president Nancy Beye said the group was “as surprised as everyone else” and that the fence was not discussed when the municipal advisory committee for the park met in October. She said she understands that the erosion has to be addressed. Department spokesman Evan LaCross said, “We have planted more than 40 native plants and installed protective fencing to safeguard sensitive areas and for public safety.” He said the fence is temporary while the state studies long-term solutions."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/beavertail-barricaded/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-beavertail-fence.svg",
+    "alt": "Graphic: State fences part of Beavertail Point, Beavertail State Park",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -235,6 +303,48 @@
    "next": "January 2027 meetings",
    "sources": [
     "https://www.jamestownpress.com/articles/quinn-led-council-sworn-into-office/"
+   ]
+  },
+  {
+   "id": "jt-rural-health",
+   "title": "Rural Health Care Transformation Program plan",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "jt-pol-1217-rural-health"
+   ],
+   "status": "open",
+   "watch": "Council action on the Horsley Witten Group contract or an alternative; the plan and its funding after the federal grants",
+   "next": "Possible update at the Dec. 21, 2026 council meeting",
+   "sources": [
+    "https://www.jamestownpress.com/articles/town-looking-to-transform-healthcare/"
+   ]
+  },
+  {
+   "id": "jt-superintendent-search",
+   "title": "Shared superintendent search",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "jt-pol-1217-superintendent"
+   ],
+   "status": "open",
+   "watch": "Interview list; joint meeting with Narragansett; appointment vote",
+   "next": "Joint meeting in early January 2027; decision possible early February",
+   "sources": [
+    "https://www.jamestownpress.com/articles/17-apply-for-superintendent-post/"
+   ]
+  },
+  {
+   "id": "jt-beavertail-fence",
+   "title": "Beavertail erosion fence",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "jt-pol-1217-beavertail-fence"
+   ],
+   "status": "open",
+   "watch": "State's long-term erosion plan; advisory committee meetings; any Town Council discussion",
+   "next": "No date announced",
+   "sources": [
+    "https://www.jamestownpress.com/articles/beavertail-barricaded/"
    ]
   }
  ]
