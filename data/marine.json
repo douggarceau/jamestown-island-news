@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-17T18:25:46Z",
+ "updated": "2026-12-17T19:24:52Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-17T17:48:00Z",
-   "wdir": 280,
-   "wspd_kt": 1.9,
-   "gst_kt": 4.1,
-   "pres_mb": 1023.4,
-   "atmp_f": 42,
-   "wtmp_f": 49
+   "time": "2026-12-17T18:30:00Z",
+   "wdir": 60,
+   "wspd_kt": 1.0,
+   "gst_kt": 2.9,
+   "pres_mb": 1023.0,
+   "atmp_f": 44,
+   "wtmp_f": 50
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-17T17:48:00Z",
-   "wdir": 230,
-   "wspd_kt": 2.9,
-   "gst_kt": 5.1,
-   "pres_mb": 1023.2,
-   "atmp_f": 43
+   "time": "2026-12-17T18:48:00Z",
+   "wdir": 80,
+   "wspd_kt": 5.1,
+   "gst_kt": 6.0,
+   "pres_mb": 1022.4,
+   "atmp_f": 45
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-17T17:48:00Z",
-   "wdir": 350,
-   "wspd_kt": 5.1,
-   "gst_kt": 6.0,
-   "pres_mb": 1022.9,
-   "atmp_f": 41,
+   "time": "2026-12-17T18:30:00Z",
+   "wdir": 300,
+   "wspd_kt": 2.9,
+   "gst_kt": 4.1,
+   "pres_mb": 1022.7,
+   "atmp_f": 43,
    "wtmp_f": 49
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-17T17:30:00Z",
-   "atmp_f": 42
+   "time": "2026-12-17T18:30:00Z",
+   "atmp_f": 44
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-17T18:00:00Z",
-   "wvht_ft": 5.9,
+   "time": "2026-12-17T19:00:00Z",
+   "wvht_ft": 5.2,
    "dpd_s": 10.0,
-   "mwd": 173,
-   "atmp_f": 43,
+   "mwd": 183,
+   "atmp_f": 44,
    "wtmp_f": 54
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-17T18:00:00Z",
-   "wdir": 280,
-   "wspd_kt": 7.0,
-   "gst_kt": 8.9,
-   "pres_mb": 1023.7
+   "time": "2026-12-17T19:00:00Z",
+   "wdir": 290,
+   "wspd_kt": 5.1,
+   "gst_kt": 6.0,
+   "pres_mb": 1023.2
   }
  ],
  "uscg": [
@@ -330,6 +330,17 @@
    "updated": "2026-10-21",
    "nm": 21.7,
    "desc": "General/Marine Construction (Excluding Bridges)/Dredging From: 2026-10-21 To: 2027-07-09 DW White Construction Inc. will conduct intermittent disposal of material into CAD Cell 3 in the Acushnet River, at approximate position 41°37'27.37\"N, 070°54'52.10\"W, from October 23, 2026, through July 8, 2027. Operations will occur Monday through Friday, 6:00 a.m. to 11:00 p.m. Equipment on scene may include the push boats SHEELAGH M and ERIN ASHLEY; spud barges KS1502 and POSEIDON SECTIONAL; barges LITTLE JEFF and 61B; and a Caterpillar 390 excavator. Work at Shuster Wharf will be conducted without a silt curtain to avoid impeding channel navigation. Work within CAD Cell 3 will occur inside a silt curtain. Mariners are requested to use caution, maintain a safe speed and distance, and contact project vessels on VHF-FM Channels 13, 16, or 71 for passing arrangements."
+  },
+  {
+   "title": "New Bedford Channel - New Bedford Harbor Channel/General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+   "group": "Marine Construction (Excluding Bridges)",
+   "type": "Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes",
+   "waterway": "New Bedford Harbor Channel",
+   "begin": "2026-12-17",
+   "end": "2027-12-04",
+   "updated": "2026-12-17",
+   "nm": 21.7,
+   "desc": "General/Marine Construction (Excluding Bridges)/Facilities, Barriers, Manmade Reefs, Riprap, Jetties/Dikes From: 2027-01-04 To: 2027-12-04 Location: 41-38-07.476N/070-55-12.504W Coastal Marine Construction LLC will conduct sheet pile driving, pile drilling, fender pile installation, and demolition operations at New Bedford State Pier North Wharf, New Bedford, Massachusetts, from January 4 through December 3, 2027, Monday through Friday, from 7:00 a.m. to 5:30 p.m. Operations will be conducted near 41°38′07.131″N, 070°55′12.391″W, using crane barges, material barges, push boats, and scows. Vessels may contact the project on VHF Channels 13 and 16. Mariners should provide 45 minutes’ notice for passing arrangements to avoid impeding navigation."
   },
   {
    "title": "New Bedford Channel - New Bedford Harbor Channel/General/Hazards To Navigation/Wrecks",
