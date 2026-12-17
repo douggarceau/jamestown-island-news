@@ -1,0 +1,241 @@
+{
+ "asof": "2026-12-17",
+ "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
+ "stories": [
+  {
+   "id": "jt-pol-1019-detective-dui",
+   "date": "2026-10-19",
+   "kind": "Officer charged",
+   "top": true,
+   "headline": "Jamestown police charge a state police detective with DUI on North Main Road",
+   "body": [
+    "Jamestown police charged a Rhode Island State Police detective with driving under the influence and refusal to submit to a chemical test after stopping his SUV on North Main Road late on Oct. 15, NBC 10 reported. Police said the SUV was moving slowly on two flat tires, that the driver told officers he had hit something in the road and that officers saw signs of intoxication.",
+    "He was released and was due in Newport District Court on Oct. 23, and he faces additional counts in the Traffic Tribunal. The State Police called it an open personnel matter. He is presumed innocent unless proven guilty in a court of law."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR",
+     "https://turnto10.com/news/local/rhode-island-state-trooper-charges-dui-refusal-submit-chemical-test-north-main-road-jamestown-october-15-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-detective-charged.svg",
+    "alt": "Graphic: Officer charged on North Main Road, Jamestown Police Department",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1217-town-notices",
+   "date": "2026-12-17",
+   "kind": "Town Hall notice",
+   "office": "Town Council",
+   "official": true,
+   "council": true,
+   "headline": "Town Council meets Dec. 21 as the Board of Water and Sewer Commissioners; Planning Commission hearing set for Jan. 6",
+   "body": [
+    "The Jamestown Town Council meets Monday, Dec. 21, at 6:30 p.m. at Town Hall, also sitting as the Board of Water and Sewer Commissioners, according to the town meeting listing in the Dec. 17 Jamestown Press. The Zoning Board of Review meets Tuesday, Dec. 22, at 7 p.m. at Town Hall.",
+    "The Planning Commission has scheduled a public hearing for Jan. 6, 2027, at 6:30 p.m. at Town Hall, 93 Narragansett Ave., on application PL-26-21 from Jamestown Rentals LLC for 144 Narragansett Ave. (Plat 8, Lot 756), in the R-20 zone and the Jamestown Village Special Development District, according to a legal notice. The application seeks development plan approval and a height variance for an accessory structure.",
+    "The town posts agendas on its website and on the state's Open Meetings portal before each meeting."
+   ],
+   "sources": [
+    [
+     "Jamestown Press: Meetings, Dec. 17",
+     "https://www.jamestownpress.com/articles/meetings-364/"
+    ],
+    [
+     "Jamestown Press: Legal notices, Dec. 17",
+     "https://www.jamestownpress.com/articles/legal-notices-536/"
+    ],
+    [
+     "Town of Jamestown calendar",
+     "https://www.jamestownri.gov/calendar"
+    ],
+    [
+     "Rhode Island Open Meetings: Jamestown Town Council",
+     "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?EntityID=1658"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-town-notices.svg",
+    "alt": "Graphic: Town Council meets Dec. 21, Jamestown Town Hall · 6:30 p.m.",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1210-knowles-court",
+   "date": "2026-12-10",
+   "kind": "Town Council",
+   "council": true,
+   "headline": "Town Council asks for the full Knowles Court affordable housing plan",
+   "body": [
+    "At its Dec. 7 meeting, the Jamestown Town Council asked to see the complete plan for affordable housing at the former ambulance barn at 11 Knowles Court, the Jamestown Press reported. The proposal would turn the building into 10 one- and two-bedroom affordable apartments. The previous council passed a resolution calling the site “a tremendous opportunity to provide necessary affordable housing” and spent $14,500 on an architect to study feasibility. Voters approved a $3 million affordable housing bond on Nov. 3, 1,857 to 1,292.",
+    "Town Administrator Ed Mello said the next step is a pre-development application to the Planning Commission for conceptual master plan review, which the town must hire outside counsel and consultants to prepare. He said he is “working to develop that team” and recommended a follow-up presentation of the “entire package.”",
+    "Council President Marisa Quinn called the project “a major initiative” and said a follow-up would be “worthwhile.” Asked by Councilman Richard Smith whether the parcel is “locked in” as affordable housing, Mello said the new council has discretion and “could look at other options.”"
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/council-wants-full-knowles-court-plan/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-knowles-court.svg",
+    "alt": "Graphic: Knowles Court housing plan, Jamestown Town Council",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1203-council-sworn-in",
+   "date": "2026-12-03",
+   "kind": "Town Council",
+   "council": true,
+   "follows": [
+    "jt-pol-1112-election-results"
+   ],
+   "headline": "New Town Council sworn in; Marisa Quinn elected council president",
+   "body": [
+    "Town Clerk Roberta Fagan swore in the new Jamestown Town Council on Monday, Nov. 30: Democrats Marisa Quinn, Nick Insana, Kirstin Reveron and Richard Smith, and independent Bob Bailey, the Jamestown Press reported. Bruce McIntyre was sworn in as town moderator, and Sharon Rallis and Christian Cowan were sworn in to three-year terms on the School Committee.",
+    "Smith nominated Quinn, the top vote-getter on Nov. 3, for council president, and Reveron nominated Insana for vice president. Both were elected unanimously. “I'm really looking forward to serving with this amazing council,” Quinn said."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/quinn-led-council-sworn-into-office/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-council-sworn-in.svg",
+    "alt": "Graphic: New Town Council sworn in, Jamestown Town Hall",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1125-beye-farewell",
+   "date": "2026-11-25",
+   "kind": "Town Council",
+   "council": true,
+   "headline": "Outgoing council president Nancy Beye offers advice to the incoming council",
+   "body": [
+    "At her final meeting as Jamestown Town Council president on Nov. 16, Nancy Beye addressed the incoming councilors in the audience, the Jamestown Press reported. She called serving on the council “an honor and responsibility” and said councilors' “responsibility is to the entire community and not just to those who attend meetings.”",
+    "“You need to develop a thick skin and believe me, there will be times when you need it,” Beye said. On social media, she said, “Sometimes the best response is no response at all.” She urged the new council to trust and respect town staff."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/outgoing-council-president-beye-offers-advice-to-incoming-group/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-beye-farewell.svg",
+    "alt": "Graphic: Nancy Beye's final meeting, Jamestown Town Council",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1112-election-results",
+   "date": "2026-11-12",
+   "kind": "Town Council",
+   "council": true,
+   "headline": "Mary Glackin out as the vote count sets Jamestown's new Town Council",
+   "body": [
+    "Incumbent Councilor Mary Glackin, a Democrat, finished sixth in the Nov. 3 Town Council race, 37 votes behind fifth place, the Jamestown Press reported Nov. 12 from unofficial results. Marisa Quinn led with 2,226 votes, followed by Nick Insana with 2,126, Richard Smith with 2,020, independent Bob Bailey with 1,835 and Kirstin Reveron with 1,825.",
+    "Turnout was 65 percent, 3,310 of 5,105 registered voters, the highest in Rhode Island, according to the Press. About 54 percent of ballots were cast early."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/glackin-odd-man-out-for-council/"
+    ],
+    [
+     "Jamestown Press: final tallies",
+     "https://www.jamestownpress.com/articles/quinn-led-council-sworn-into-office/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-election-results.svg",
+    "alt": "Graphic: Town Council election results, Jamestown · Nov. 3, 2026",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  }
+ ],
+ "openStories": [
+  {
+   "id": "jt-knowles-court",
+   "title": "Knowles Court affordable housing",
+   "opened": "2026-12-10",
+   "storyIds": [
+    "jt-pol-1210-knowles-court"
+   ],
+   "status": "open",
+   "watch": "Town Council follow-up presentation of the full plan; consultant and counsel hires; pre-development application to the Planning Commission; use of the $3 million bond",
+   "next": "Follow-up presentation to the council",
+   "sources": [
+    "https://www.jamestownpress.com/articles/council-wants-full-knowles-court-plan/",
+    "https://www.jamestownri.gov/calendar"
+   ]
+  },
+  {
+   "id": "jt-council-dec-21",
+   "title": "Town Council and Water and Sewer Commissioners, Dec. 21",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "jt-pol-1217-town-notices"
+   ],
+   "status": "open",
+   "watch": "Agenda, votes and minutes from the Dec. 21 meeting",
+   "next": "Meeting Dec. 21, 2026, 6:30 p.m.",
+   "sources": [
+    "https://www.jamestownpress.com/articles/meetings-364/",
+    "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?EntityID=1658"
+   ]
+  },
+  {
+   "id": "jt-planning-pl-26-21",
+   "title": "Planning Commission hearing PL-26-21, 144 Narragansett Ave.",
+   "opened": "2026-12-17",
+   "storyIds": [
+    "jt-pol-1217-town-notices"
+   ],
+   "status": "open",
+   "watch": "Hearing outcome; development plan decision; height variance",
+   "next": "Hearing Jan. 6, 2027, 6:30 p.m.",
+   "sources": [
+    "https://www.jamestownpress.com/articles/legal-notices-536/"
+   ]
+  },
+  {
+   "id": "jt-detective-dui-case",
+   "title": "State police detective DUI case",
+   "opened": "2026-10-19",
+   "storyIds": [
+    "jt-pol-1019-detective-dui"
+   ],
+   "status": "open",
+   "watch": "Newport District Court and Traffic Tribunal outcomes; State Police personnel decision",
+   "next": "Check court record after the Oct. 23 appearance",
+   "sources": [
+    "https://turnto10.com/news/local/rhode-island-state-trooper-charges-dui-refusal-submit-chemical-test-north-main-road-jamestown-october-15-2026"
+   ]
+  },
+  {
+   "id": "jt-new-council-agenda",
+   "title": "New Town Council's first decisions",
+   "opened": "2026-12-03",
+   "storyIds": [
+    "jt-pol-1203-council-sworn-in"
+   ],
+   "status": "open",
+   "watch": "Council goals workshop; appointments to boards and commissions; Fort Getty planning; water supply study; budget calendar for the Financial Town Meeting",
+   "next": "January 2027 meetings",
+   "sources": [
+    "https://www.jamestownpress.com/articles/quinn-led-council-sworn-into-office/"
+   ]
+  }
+ ]
+}
