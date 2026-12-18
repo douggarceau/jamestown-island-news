@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-18T11:25:09Z",
+ "updated": "2026-12-18T12:29:10Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-18T10:48:00Z",
-   "wdir": 30,
+   "time": "2026-12-18T11:30:00Z",
+   "wdir": 330,
    "wspd_kt": 1.9,
-   "gst_kt": 1.9,
-   "pres_mb": 1015.8,
+   "gst_kt": 5.1,
+   "pres_mb": 1016.0,
    "atmp_f": 39,
-   "wtmp_f": 51
+   "wtmp_f": 50
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-18T10:48:00Z",
+   "time": "2026-12-18T11:30:00Z",
    "wdir": 280,
-   "wspd_kt": 6.0,
-   "gst_kt": 7.0,
-   "pres_mb": 1015.8,
+   "wspd_kt": 4.1,
+   "gst_kt": 5.1,
+   "pres_mb": 1015.9,
    "atmp_f": 32
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-18T10:48:00Z",
+   "time": "2026-12-18T11:30:00Z",
    "wdir": 300,
    "wspd_kt": 6.0,
    "gst_kt": 7.0,
-   "pres_mb": 1015.8,
-   "atmp_f": 35,
+   "pres_mb": 1015.7,
+   "atmp_f": 34,
    "wtmp_f": 46
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-18T10:30:00Z",
-   "atmp_f": 37
+   "time": "2026-12-18T11:30:00Z",
+   "atmp_f": 36
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-18T11:00:00Z",
+   "time": "2026-12-18T12:00:00Z",
    "wvht_ft": 3.9,
    "dpd_s": 9.0,
-   "mwd": 159,
+   "mwd": 158,
    "atmp_f": 44,
    "wtmp_f": 54
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-18T11:00:00Z",
-   "wdir": 360,
-   "wspd_kt": 5.1,
-   "gst_kt": 6.0,
-   "pres_mb": 1016.0
+   "time": "2026-12-18T12:00:00Z",
+   "wdir": 320,
+   "wspd_kt": 6.0,
+   "gst_kt": 7.0,
+   "pres_mb": 1016.3
   }
  ],
  "uscg": [
@@ -357,7 +357,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612182200;;230780\nFZUS51 KBOX 180902\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n402 AM EST Fri Dec 18 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-182200-\nNarragansett Bay-\n402 AM EST Fri Dec 18 2026\n\n.TODAY...W winds around 5 kt, becoming SW this afternoon. Waves\n2 to 3 ft. \n.TONIGHT...W winds 5 to 10 kt. Waves 2 to 3 ft. \n.SAT...NW winds 5 to 10 kt. Waves 2 to 3 ft. \n.SAT NIGHT...N winds 5 to 10 kt. Waves around 2 ft.\n.SUN AND SUN NIGHT...W winds 10 to 15 kt with gusts up to 20 kt.\nWaves 2 to 3 ft. \n.MON THROUGH TUE NIGHT...S winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612190100;;238082\nFZUS51 KBOX 181203\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n702 AM EST Fri Dec 18 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-190100-\nNarragansett Bay-\n702 AM EST Fri Dec 18 2026\n\n.TODAY...W winds around 5 kt, becoming SW this afternoon. Waves\n2 to 3 ft. \n.TONIGHT...W winds 5 to 10 kt. Waves 2 to 3 ft. \n.SAT...NW winds 5 to 10 kt. Waves 2 to 3 ft. \n.SAT NIGHT...N winds 5 to 10 kt. Waves around 2 ft.\n.SUN AND SUN NIGHT...W winds 10 to 15 kt with gusts up to 20 kt.\nWaves 2 to 3 ft. \n.MON THROUGH TUE NIGHT...S winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
