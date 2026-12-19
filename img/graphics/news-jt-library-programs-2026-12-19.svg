@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="675" viewBox="0 0 1200 675" role="img" aria-label="Graphic: Library programs, Dec. 21 to 28, Jamestown Philomenian Library">
+<title>Library programs, Dec. 21-28</title>
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#003A6E"/><stop offset="1" stop-color="#002D57"/></linearGradient></defs>
+<rect width="1200" height="675" fill="url(#g)"/>
+<g fill="none" stroke="#FFFFFF" stroke-opacity=".07" stroke-width="2"><rect x="880" y="150" width="240" height="380"/><rect x="920" y="190" width="240" height="380"/><rect x="960" y="230" width="240" height="380"/></g>
+<rect x="80" y="96" width="64" height="4" fill="#E8000B"/>
+<text x="80" y="140" fill="#C9D8E8" font-family="Helvetica,Arial,sans-serif" font-size="22" font-weight="600" letter-spacing="5">JAMESTOWN ISLAND NEWS · NEWS</text>
+<text x="76" y="247" fill="#FFFFFF" font-family="Georgia,'Times New Roman',serif" font-size="96" font-weight="700">Library</text>
+<text x="76" y="354" fill="#FFFFFF" font-family="Georgia,'Times New Roman',serif" font-size="96" font-weight="700">programs</text>
+<rect x="80" y="424" width="520" height="2" fill="#FFFFFF" fill-opacity=".35"/>
+<text x="80" y="482" fill="#E4EDF6" font-family="Helvetica,Arial,sans-serif" font-size="34" font-weight="600">Dec. 21–28</text>
+<text x="80" y="530" fill="#C9D8E8" font-family="Helvetica,Arial,sans-serif" font-size="28">Jamestown Philomenian Library</text>
+</svg>
