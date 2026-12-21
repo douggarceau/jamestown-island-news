@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-21T11:24:58Z",
+ "updated": "2026-12-21T12:29:53Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-21T10:48:00Z",
-   "wdir": 240,
-   "wspd_kt": 6.0,
-   "gst_kt": 8.9,
-   "pres_mb": 1005.6,
-   "atmp_f": 44,
+   "time": "2026-12-21T11:48:00Z",
+   "wdir": 230,
+   "wspd_kt": 9.9,
+   "gst_kt": 12.1,
+   "pres_mb": 1004.7,
+   "atmp_f": 47,
    "wtmp_f": 47
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-21T10:48:00Z",
-   "wdir": 190,
-   "wspd_kt": 8.9,
-   "gst_kt": 12.1,
-   "pres_mb": 1005.3,
-   "atmp_f": 41
+   "time": "2026-12-21T11:48:00Z",
+   "wdir": 170,
+   "wspd_kt": 12.1,
+   "gst_kt": 15.0,
+   "pres_mb": 1004.7,
+   "atmp_f": 43
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-21T10:48:00Z",
-   "wdir": 190,
-   "wspd_kt": 13.0,
+   "time": "2026-12-21T11:48:00Z",
+   "wdir": 270,
+   "wspd_kt": 14.0,
    "gst_kt": 18.1,
-   "pres_mb": 1005.1,
-   "atmp_f": 40,
+   "pres_mb": 1004.6,
+   "atmp_f": 42,
    "wtmp_f": 49
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-21T10:30:00Z",
-   "atmp_f": 41
+   "time": "2026-12-21T11:30:00Z",
+   "atmp_f": 43
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-21T11:00:00Z",
-   "wvht_ft": 4.6,
+   "time": "2026-12-21T12:00:00Z",
+   "wvht_ft": 5.9,
    "dpd_s": 6.0,
-   "mwd": 248,
-   "atmp_f": 51,
+   "mwd": 245,
+   "atmp_f": 53,
    "wtmp_f": 53
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-21T11:00:00Z",
-   "wdir": 230,
-   "wspd_kt": 18.1,
-   "gst_kt": 19.0,
-   "pres_mb": 1006.2
+   "time": "2026-12-21T12:00:00Z",
+   "wdir": 220,
+   "wspd_kt": 25.1,
+   "gst_kt": 27.0,
+   "pres_mb": 1004.9
   }
  ],
  "uscg": [
@@ -266,17 +266,6 @@
    "desc": "RHODE ISLAND- WASHINGTON BRIDGE (RIDOT BRIDGE NO. 700) – SEEKONK RIVER- General Construction – Rhode Island Department of Transportation (RIDOT) is replacing the westbound span of the I-195 Washington Bridge. From May 18, 2026, to June 29, 2029, there will be ongoing bridge construction operations Monday-Friday from 7:00 a.m.-5:30 p.m. Construction equipment and barges will be positioned outside of the navigation channel. For the next three months, there will be no reduction to the bridge horizontal or vertical clearances and no closures to the navigation channel. Mariners are advised to exercise caution and reduce wake when transiting the area. Mariners with questions or concerns can contact the contractor via marine radio VHF-FM Ch 16 or call Andy Kerr, General Superintendent at (860) 912-7299."
   },
   {
-   "title": "Sector Southeastern New England, Submerged Lands Act (SLA) - Buzzards Bay Main Channel/General/Marine Events/Regatta (Race)",
-   "group": "Marine Events",
-   "type": "Regatta (Race)",
-   "waterway": "Buzzards Bay Main Channel",
-   "begin": "2026-06-15",
-   "end": "2026-12-21",
-   "updated": "",
-   "nm": 19.7,
-   "desc": "RI – BUZZARDS BAY, VINEYARD SOUND – HORATIO BREWSTER PERSUIT RACE – RACE/REGATTA Mariners are advised that the Horatio Brewster Persuit Race is scheduled to be held from Padanaram Harbor, MA to Menemsha, MA. The event will take place on Saturday June 20, 2026, from 9:00 a.m. to 4:00 p.m. Expect up to 10 sailing vessels, 20-40 ft in length. Mariners are advised to transit the area with extreme caution. Mariners may contact the person in charge by phone at (508) 843-4426."
-  },
-  {
    "title": "Main Channel - Canapitsit Channel/General/Hazards To Navigation/Shoaling Reported",
    "group": "Hazards To Navigation",
    "type": "Shoaling Reported",
@@ -357,7 +346,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612212200;;401135\nFZUS51 KBOX 210903\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n403 AM EST Mon Dec 21 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-212200-\nNarragansett Bay-\n403 AM EST Mon Dec 21 2026\n\n...SMALL CRAFT ADVISORY IN EFFECT UNTIL 4 PM EST THIS AFTERNOON...\n\n.TODAY...W winds 15 to 20 kt with gusts up to 35 kt. Waves 2 to\n4 ft. A slight chance of rain this morning. \n.TONIGHT...W winds 10 to 15 kt with gusts up to 25 kt. Waves 2 to\n3 ft. \n.TUE...NW winds 5 to 10 kt, diminishing to around 5 kt in the\nafternoon. Waves around 2 ft. \n.TUE NIGHT...SE winds around 5 kt, increasing to 5 to 10 kt after\nmidnight. Waves 1 foot or less, then around 2 ft after midnight. \n.WED...SE winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. \n.WED NIGHT...SE winds 15 to 20 kt, increasing to 20 to 25 kt\nafter midnight. Gusts up to 30 kt. Waves 2 to 4 ft. At the bay\nentrance, waves 3 to 5 ft, building to 5 to 7 ft after midnight.\nRain likely after midnight. \n.THU...S winds 25 to 30 kt with gusts up to 45 kt. Waves 3 to\n4 ft, except 7 to 10 ft at the bay entrance. Rain.\n.THU NIGHT AND FRI...S winds 30 to 35 kt with gusts up to 45 kt,\nbecoming W 15 to 20 kt with gusts up to 25 kt. Waves 2 to 4 ft,\nexcept 7 to 10 ft at the bay entrance. Rain.\n.FRI NIGHT...W winds 15 to 20 kt with gusts up to 25 kt. Waves\n2 to 4 ft, except 5 to 8 ft at the bay entrance.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612220100;;408541\nFZUS51 KBOX 211203\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n703 AM EST Mon Dec 21 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-220100-\nNarragansett Bay-\n703 AM EST Mon Dec 21 2026\n\n...SMALL CRAFT ADVISORY IN EFFECT UNTIL 4 PM EST THIS AFTERNOON...\n\n.TODAY...W winds 15 to 20 kt with gusts up to 35 kt. Waves 2 to\n4 ft. A slight chance of rain this morning. \n.TONIGHT...W winds 10 to 15 kt with gusts up to 25 kt. Waves 2 to\n3 ft. \n.TUE...NW winds 5 to 10 kt, diminishing to around 5 kt in the\nafternoon. Waves around 2 ft. \n.TUE NIGHT...SE winds around 5 kt, increasing to 5 to 10 kt after\nmidnight. Waves 1 foot or less, then around 2 ft after midnight. \n.WED...SE winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. \n.WED NIGHT...SE winds 15 to 20 kt, increasing to 20 to 25 kt\nafter midnight. Gusts up to 30 kt. Waves 2 to 4 ft. At the bay\nentrance, waves 3 to 5 ft, building to 5 to 7 ft after midnight.\nRain likely after midnight. \n.THU...S winds 25 to 30 kt with gusts up to 45 kt. Waves 3 to\n4 ft, except 7 to 10 ft at the bay entrance. Rain.\n.THU NIGHT AND FRI...S winds 30 to 35 kt with gusts up to 45 kt,\nbecoming W 15 to 20 kt with gusts up to 25 kt. Waves 2 to 4 ft,\nexcept 7 to 10 ft at the bay entrance. Rain.\n.FRI NIGHT...W winds 15 to 20 kt with gusts up to 25 kt. Waves\n2 to 4 ft, except 5 to 8 ft at the bay entrance.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
