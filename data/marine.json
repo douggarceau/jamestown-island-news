@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-21T23:25:05Z",
+ "updated": "2026-12-22T00:39:56Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-21T22:48:00Z",
-   "wdir": 280,
+   "time": "2026-12-21T23:30:00Z",
+   "wdir": 270,
    "wspd_kt": 11.1,
    "gst_kt": 15.9,
-   "pres_mb": 1010.3,
-   "atmp_f": 46,
+   "pres_mb": 1011.4,
+   "atmp_f": 45,
    "wtmp_f": 48
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-21T22:48:00Z",
-   "wdir": 240,
-   "wspd_kt": 6.0,
-   "gst_kt": 8.9,
-   "pres_mb": 1010.2,
+   "time": "2026-12-21T23:30:00Z",
+   "wdir": 270,
+   "wspd_kt": 5.1,
+   "gst_kt": 9.9,
+   "pres_mb": 1011.3,
    "atmp_f": 43
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-21T22:48:00Z",
-   "wdir": 300,
-   "wspd_kt": 4.1,
-   "gst_kt": 5.1,
-   "pres_mb": 1010.1,
-   "atmp_f": 44,
-   "wtmp_f": 49
+   "time": "2026-12-21T23:30:00Z",
+   "wdir": 320,
+   "wspd_kt": 5.1,
+   "gst_kt": 8.0,
+   "pres_mb": 1011.3,
+   "atmp_f": 43,
+   "wtmp_f": 48
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-21T22:30:00Z",
+   "time": "2026-12-21T23:30:00Z",
    "atmp_f": 44
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-21T23:00:00Z",
-   "wvht_ft": 8.5,
-   "dpd_s": 8.0,
-   "mwd": 222,
-   "atmp_f": 50,
+   "time": "2026-12-22T00:00:00Z",
+   "wvht_ft": 7.5,
+   "dpd_s": 7.0,
+   "mwd": 225,
+   "atmp_f": 49,
    "wtmp_f": 54
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-21T23:00:00Z",
-   "wdir": 300,
-   "wspd_kt": 14.0,
-   "gst_kt": 15.9,
-   "pres_mb": 1011.3
+   "time": "2026-12-22T00:00:00Z",
+   "wdir": 280,
+   "wspd_kt": 24.1,
+   "gst_kt": 25.1,
+   "pres_mb": 1012.1
   }
  ],
  "uscg": [
@@ -266,6 +266,17 @@
    "desc": "RHODE ISLAND- WASHINGTON BRIDGE (RIDOT BRIDGE NO. 700) – SEEKONK RIVER- General Construction – Rhode Island Department of Transportation (RIDOT) is replacing the westbound span of the I-195 Washington Bridge. From May 18, 2026, to June 29, 2029, there will be ongoing bridge construction operations Monday-Friday from 7:00 a.m.-5:30 p.m. Construction equipment and barges will be positioned outside of the navigation channel. For the next three months, there will be no reduction to the bridge horizontal or vertical clearances and no closures to the navigation channel. Mariners are advised to exercise caution and reduce wake when transiting the area. Mariners with questions or concerns can contact the contractor via marine radio VHF-FM Ch 16 or call Andy Kerr, General Superintendent at (860) 912-7299."
   },
   {
+   "title": "Providence River Approach - Providence River/General/Marine Events/Fireworks",
+   "group": "Marine Events",
+   "type": "Fireworks",
+   "waterway": "Providence River",
+   "begin": "2026-12-28",
+   "end": "2027-01-02",
+   "updated": "",
+   "nm": 19.4,
+   "desc": "RI – PROVIDENCE RIVER – CITY OF PROVIDENCE FIREWORKS DISPLAY – FIREWORKS Mariners are advised that the City of Providence Fireworks Display is scheduled to be held from a barge off Providence River Walk in the vicinity of Providence River, Providence, RI. The event will take place on Thursday December 31, 2026 from 8:30 p.m. to 9:00 p.m. Mariners are required to maintain a minimum distance of 300 yards from the fireworks launch site. Mariners may contact the person in charge by phone at (603) 235-4656. (Rain Date: January 1)"
+  },
+  {
    "title": "Main Channel - Canapitsit Channel/General/Hazards To Navigation/Shoaling Reported",
    "group": "Hazards To Navigation",
    "type": "Shoaling Reported",
@@ -341,12 +352,23 @@
    "updated": "2026-07-28",
    "nm": 22.0,
    "desc": "An uncharted wreck has been identified during recent survey work with the following details: length: @13m, Width:@10m Height off seafloor:@4.9m Least Depth:@4.9m in position 41-38-37.41N, 070-55-08.07W"
+  },
+  {
+   "title": "New Bedford Channel - New Bedford Harbor Channel/General/Marine Events/Fireworks",
+   "group": "Marine Events",
+   "type": "Fireworks",
+   "waterway": "New Bedford Harbor Channel",
+   "begin": "2026-12-28",
+   "end": "2027-01-02",
+   "updated": "",
+   "nm": 22.0,
+   "desc": "MA – NEW BEDFORD HARBOR – CITY OF NEW BEDFORD NYE – FIREWORKS Mariners are advised that the City of New Bedford NYE is scheduled to be held from a barge in the vicinity of New Bedford Habor, New Bedford, MA. The event will take place on Thursday December 31, 2026 from 8:00 p.m. to 9:00 p.m. Mariners are required to maintain a minimum distance of 300 yards from the fireworks launch site. Mariners may contact the person in charge by phone at (978) 340-3237. (Rain Date: January 1)"
   }
  ],
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612221000;;430618\nFZUS51 KBOX 212103\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n403 PM EST Mon Dec 21 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-221000-\nNarragansett Bay-\n403 PM EST Mon Dec 21 2026\n\n...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 PM EST THIS EVENING...\n\n.TONIGHT...W winds 10 to 15 kt with gusts up to 25 kt. Waves 2 to\n3 ft. \n.TUE...NW winds 5 to 10 kt, diminishing to around 5 kt in the\nafternoon. Waves around 2 ft. \n.TUE NIGHT...E winds around 5 kt, becoming SE after midnight.\nWaves 1 foot or less. \n.WED...SE winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. \n.WED NIGHT...SE winds 15 to 20 kt, increasing to 25 to 30 kt\nafter midnight. Waves 2 to 4 ft. A chance of rain after midnight.\n.THU AND THU NIGHT...SW winds 25 to 35 kt with gusts up to 50 kt.\nWaves 2 to 4 ft, except 7 to 10 ft at the bay entrance. Rain.\n.FRI...W winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to\n4 ft, except 6 to 9 ft at the bay entrance. Rain with a chance of\nsnow. \n.FRI NIGHT THROUGH SAT NIGHT...SW winds 15 to 20 kt with gusts up\nto 25 kt. Waves 2 to 4 ft, except 5 to 7 ft at the bay entrance. \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612221300;;438103\nFZUS51 KBOX 220003\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n703 PM EST Mon Dec 21 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-221300-\nNarragansett Bay-\n703 PM EST Mon Dec 21 2026\n\n...SMALL CRAFT ADVISORY IN EFFECT UNTIL 3 AM EST TUESDAY...\n\n.TONIGHT...W winds 10 to 15 kt with gusts up to 30 kt. Waves 2 to\n3 ft. \n.TUE...NW winds 5 to 10 kt. Gusts up to 20 kt in the morning.\nWaves around 2 ft. \n.TUE NIGHT...E winds around 5 kt, becoming SE after midnight.\nWaves 1 foot or less. \n.WED...SE winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. \n.WED NIGHT...SE winds 15 to 20 kt, increasing to 25 to 30 kt\nafter midnight. Waves 2 to 4 ft. A chance of rain after midnight.\n.THU AND THU NIGHT...SW winds 25 to 35 kt with gusts up to 50 kt.\nWaves 2 to 4 ft, except 7 to 10 ft at the bay entrance. Rain.\n.FRI...W winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to\n4 ft, except 6 to 9 ft at the bay entrance. Rain with a chance of\nsnow. \n.FRI NIGHT THROUGH SAT NIGHT...SW winds 15 to 20 kt with gusts up\nto 25 kt. Waves 2 to 4 ft, except 5 to 7 ft at the bay entrance. \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
