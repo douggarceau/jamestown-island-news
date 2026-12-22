@@ -9,7 +9,10 @@ var C=window.POL27C||{};var D=null,loading=null;
 function E(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function today(){try{return new Intl.DateTimeFormat('sv-SE',{timeZone:C.tz||'America/New_York'}).format(new Date())}catch(e){return new Date().toISOString().slice(0,10)}}
 function fd(d){try{return new Date(d+'T12:00:00Z').toLocaleDateString('en-US',{timeZone:'UTC',month:'short',day:'numeric',year:'numeric'})}catch(e){return d}}
-function rank(s){return s.top?0:s.official?1:s.council?2:3}
+/* C.topDays: a scandal or arrest leads only that many days (or until its "topUntil"), then runs in date order */
+function isTop(s){if(!s.top)return false;if(s.topUntil)return s.topUntil>=today();if(!C.topDays)return true;return recent(s,C.topDays)}
+function recent(s,n){var d=new Date(s.date+'T12:00:00Z');d.setUTCDate(d.getUTCDate()+n);return d.toISOString().slice(0,10)>=today()}
+function rank(s){return isTop(s)?0:s.official?1:s.council?2:3}
 function order(L){return L.slice().sort(function(a,b){return rank(a)-rank(b)||b.date.localeCompare(a.date)})}
 function load(){if(D)return Promise.resolve(D);if(loading)return loading;
   var j=function(u){return fetch(u,{cache:'no-store'}).then(function(r){return r.ok?r.json():null}).catch(function(){return null})};
@@ -31,7 +34,7 @@ function story(s){
     ((s.follows&&s.follows.length)?'<p class="pol27-src">Earlier coverage: '+s.follows.map(function(id){var e=byId(id);return e?'<a href="#pol27" data-pol27-to="pol27-'+E(id)+'">'+E(e.headline)+' ('+E(fd(e.date))+')</a>':''}).filter(Boolean).join(' · ')+'</p>':'')+(window.CMT27?CMT27.block('pol-'+s.id):'')+'</article>'}
 function paint(){var el=document.getElementById('pol27S');if(!el||!D)return;el.innerHTML=D.stories.map(story).join('')||'<p class="pol27-empty">No politics stories listed yet.</p>'}
 var vP=function(){setTimeout(function(){load().then(paint)},0);
-  return '<div class="pol27" id="pol27"><h2 class="room">Politics</h2><div id="pol27S">'+(D?D.stories.map(story).join(''):'<p class="pol27-empty">Loading…</p>')+'</div></div>'};
+  return '<div class="pol27" id="pol27"><h2 class="room">'+E(C.label||'Politics')+'</h2><div id="pol27S">'+(D?D.stories.map(story).join(''):'<p class="pol27-empty">Loading…</p>')+'</div></div>'};
 window.vPolitics=vP;
 function goStory(id,view){try{go(view)}catch(e){}var n=0,iv=setInterval(function(){var t=document.getElementById(id);if(t||++n>40){clearInterval(iv);if(t)t.scrollIntoView({behavior:'smooth',block:'start'})}},100)}
 document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('[data-pol27-to],[data-pol27-go]');if(!a)return;e.preventDefault();e.stopPropagation();
@@ -39,7 +42,7 @@ document.addEventListener('click',function(e){var a=e.target.closest&&e.target.c
   if(t&&a.hasAttribute('data-pol27-to'))t.scrollIntoView({behavior:'smooth',block:'start'});else goStory(id,a.getAttribute('data-pol27-view')||'politics')},true);
 /* Politics tab in the top row, after News */
 function tab(){var n=document.getElementById('nav');if(!n||!n.querySelector('.nb27'))return false;var c=n.querySelector('.pol27t');
-  if(!c){c=document.createElement('button');c.type='button';c.className='nb27 pol27t';c.dataset.k='politics';c.textContent='Politics';
+  if(!c){c=document.createElement('button');c.type='button';c.className='nb27 pol27t';c.dataset.k='politics';c.textContent=C.label||'Politics';
     c.onclick=function(){n.classList.remove('open27');try{go('politics')}catch(e){}};
     var ref=n.querySelector('.nb27[data-k="'+(C.after||'news')+'"]');if(ref&&ref.nextSibling)n.insertBefore(c,ref.nextSibling);else n.appendChild(c)}
   var v='';try{v=STATE.view}catch(e){}if(v==='politics'){c.setAttribute('aria-current','page');n.querySelectorAll('.nb27[aria-current]:not(.pol27t)').forEach(function(x){x.removeAttribute('aria-current')})}else c.removeAttribute('aria-current');return true}
@@ -54,10 +57,10 @@ if(C.jt){
     D.stmts.forEach(function(x){if(/jamestown (police|fire)/i.test((x.who||'')+' '+(x.headline||'')))off.push({date:x.date,h:x.headline,html:link({url:x.url,tag:/fire/i.test(x.who+' '+x.headline)?'Jamestown Fire':'Jamestown Police',h:x.headline,date:x.date,src:x.source})})});
     off.sort(function(a,b){return b.date.localeCompare(a.date)});
     var pol=D.stories.filter(function(s){return !s.official}).slice(0,4);
-    var seen={};pol.forEach(function(s){seen[s.headline]=1});var cw=D.cw.filter(function(s){return !seen[s.headline]}).slice(0,3);
+    var seen={};pol.forEach(function(s){seen[s.headline]=1});var cw=D.cw.filter(function(s){return !seen[s.headline]&&(!C.topDays||recent(s,C.topDays))}).slice(0,3);
     return '<section class="pol27-jt" aria-label="Jamestown official announcements, politics and Crime Watch">'+
       '<div class="pol27-jtc"><h3 class="pol27-h">Official Announcements</h3>'+(off.length?off.slice(0,6).map(function(o){return o.html}).join(''):'<p class="pol27-empty">No official announcements listed.</p>')+'</div>'+
-      '<div class="pol27-jtc"><h3 class="pol27-h">Politics</h3>'+pol.map(function(s){return row({to:'pol27-'+s.id,view:'politics',tag:s.kind||'Politics',h:s.headline,date:s.date})}).join('')+'</div>'+
+      '<div class="pol27-jtc"><h3 class="pol27-h">'+E(C.label||'Politics')+'</h3>'+pol.map(function(s){return row({to:'pol27-'+s.id,view:'politics',tag:s.kind||'Politics',h:s.headline,date:s.date})}).join('')+'</div>'+
       (cw.length?'<div class="pol27-jtc"><h3 class="pol27-h">Crime Watch</h3>'+cw.map(function(s){return '<button type="button" class="pol27-row" data-cw27-go="cw27-'+E(s.id)+'"><span class="pol27-tag">'+E(s.kind||'Crime')+'</span><span><b>'+E(s.headline)+'</b><small>'+E(fd(s.date))+'</small></span></button>'}).join('')+'</div>':'')+
       '</section>'};
   var wrap=function(name,view){var f=window[name];if(typeof f!=='function')return;var g=function(){var h=f.apply(this,arguments);if(!D){load().then(function(){try{if(STATE.view===view)render()}catch(e){}});return h}return block()+h};
@@ -65,7 +68,7 @@ if(C.jt){
   wrap('vStories','stories');
   /* The News view is redrawn by the theme after render, so place the block at its top when missing. */
   /* Front page: the block goes above the theme's top-story hero. */
-  setInterval(function(){var v='';try{v=STATE.view}catch(e){}if(v!=='front'||!D)return;var m=document.getElementById('main27')||document.getElementById('coverSlot');if(!m)return;
+  if(C.front!==false)setInterval(function(){var v='';try{v=STATE.view}catch(e){}if(v!=='front'||!D)return;var m=document.getElementById('main27')||document.getElementById('coverSlot');if(!m)return;
     var hero=document.getElementById('hero27');var have=m.querySelector('.pol27-jt');var want=hero&&hero.parentNode===m?hero:m.firstElementChild;
     if(have&&have.nextElementSibling===want)return;if(have)have.remove();var d=document.createElement('div');d.innerHTML=block();var el=d.firstElementChild;if(!el)return;
     if(want)m.insertBefore(el,want);else m.appendChild(el)},300);

@@ -76,7 +76,7 @@ function tab(){var n=document.getElementById('nav');if(!n)return false;var news=
   return true}
 setInterval(tab,300);document.addEventListener('DOMContentLoaded',tab);
 /* Front page: a small Entertainment News block after the News block */
-function front(){var v='';try{v=STATE.view}catch(e){}if(v!=='front')return;var cs=document.getElementById('coverSlot')||document;
+function front(){var v='';try{v=STATE.view}catch(e){}if(v!=='front'||C.front===false)return;var cs=document.getElementById('coverSlot')||document;
   var hs=[].slice.call(cs.querySelectorAll('.sea-h'));var h=hs.filter(function(x){var b=x.querySelector('b');return b&&/news/i.test(b.textContent)&&!x.classList.contains('ent27h')})[0];if(!h)return;
   var g=h.nextElementSibling;if(!g||!g.classList.contains('sea-g'))return;var nx=g.nextElementSibling;if(nx&&nx.classList.contains('ent27h'))return;
   var L=list().slice(0,C.front||6);if(!L.length)return;var col=(window.T27&&T27.sec&&T27.sec.music)||'#FF8A00';

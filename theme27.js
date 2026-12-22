@@ -91,9 +91,13 @@ function leadStory(){let L=[];try{L=STORIES}catch(_){return null}const td=ymd(ne
  const nd=L.filter(ok).reduce((m,s)=>String(s.date||'')>m?String(s.date||''):m,'');
  if(ED.statewide){ return L.find(s=>s.lead&&ok(s)&&String(s.date||'')>=nd)||L.filter(ok).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||'')))[0]||null}
  return L.find(s=>s.lead&&ok(s)&&String(s.date||'')>=nd)||L.filter(ok).sort((a,b)=>String(b.date||'').localeCompare(String(a.date||''))||(/^tech-/.test(b.slug)?1:0)-(/^tech-/.test(a.slug)?1:0))[0]||null}
+/* T27.leadEnt: the front page leads with entertainment, local first and shows before food; a "breaking" story still leads */
+function leadEnt(){if(!window.ent27is)return null;let L=[];try{L=STORIES}catch(_){return null}const td=ymd(new Date());const ok=s=>s&&s.title&&(!s.date||s.date<=td)&&(!s.until||s.until>=td)&&s.topic!=='crime'&&!(window.FPX&&FPX(s));
+ const br=L.find(s=>s.breaking&&ok(s));if(br)return br;const w=s=>(/^nat-/.test(s.slug)?2:0)+(ent27grp(s)==='Food and Drink'?1:0);
+ return L.filter(s=>ok(s)&&ent27is(s)).sort((a,b)=>w(a)-w(b)||String(b.date||'').localeCompare(String(a.date||'')))[0]||null}
 function hero(){let v='';try{v=STATE.view}catch(_){}const old=document.getElementById('hero27');
  if(v!=='front'){if(old)old.remove();return}
- const s=leadStory();if(!s)return;if(old&&old.dataset.story===s.slug)return;if(old)old.remove();
+ const s=(C.leadEnt&&leadEnt())||leadStory();if(!s)return;if(old&&old.dataset.story===s.slug)return;if(old)old.remove();
  const anchor=document.getElementById('whatsOn')||document.getElementById('coverSlot');if(!anchor)return;
  const H=x=>String(x==null?'':x).replace(/[&<>"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
  const k=/^tech-/.test(s.slug)?'Tech':s.topic==='music'?'Music':s.topic==='stage'?'On stage':'Top story';
