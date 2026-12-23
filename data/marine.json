@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-23T22:29:32Z",
+ "updated": "2026-12-23T23:24:50Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-23T21:48:00Z",
+   "time": "2026-12-23T22:48:00Z",
    "wdir": 120,
-   "wspd_kt": 9.9,
+   "wspd_kt": 8.9,
    "gst_kt": 12.1,
    "pres_mb": 1026.4,
-   "atmp_f": 52,
+   "atmp_f": 53,
    "wtmp_f": 49
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-23T21:48:00Z",
-   "wdir": 120,
-   "wspd_kt": 2.9,
-   "gst_kt": 5.1,
+   "time": "2026-12-23T22:48:00Z",
+   "wdir": 130,
+   "wspd_kt": 7.0,
+   "gst_kt": 8.9,
    "pres_mb": 1026.4,
    "atmp_f": 51
   },
@@ -29,29 +29,29 @@
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-23T21:48:00Z",
-   "wdir": 150,
-   "wspd_kt": 8.0,
-   "gst_kt": 8.9,
+   "time": "2026-12-23T22:48:00Z",
+   "wdir": 140,
+   "wspd_kt": 11.1,
+   "gst_kt": 12.1,
    "pres_mb": 1026.4,
    "atmp_f": 51,
-   "wtmp_f": 48
+   "wtmp_f": 47
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-23T21:30:00Z",
-   "atmp_f": 52
+   "time": "2026-12-23T22:30:00Z",
+   "atmp_f": 53
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-23T22:00:00Z",
-   "wvht_ft": 4.3,
-   "dpd_s": 5.0,
-   "mwd": 175,
+   "time": "2026-12-23T23:00:00Z",
+   "wvht_ft": 4.6,
+   "dpd_s": 6.0,
+   "mwd": 187,
    "atmp_f": 55,
    "wtmp_f": 53
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-23T22:00:00Z",
+   "time": "2026-12-23T23:00:00Z",
    "wdir": 130,
-   "wspd_kt": 17.1,
-   "gst_kt": 17.1,
-   "pres_mb": 1026.7
+   "wspd_kt": 15.9,
+   "gst_kt": 15.9,
+   "pres_mb": 1026.8
   }
  ],
  "uscg": [
