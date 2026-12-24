@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-24",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
   {
@@ -230,6 +230,78 @@
     "credit": "Jamestown Island News",
     "graphic": true
    }
+  },
+  {
+   "id": "jt-pol-1221-knowles-petition",
+   "date": "2026-12-21",
+   "kind": "Town Council",
+   "council": true,
+   "follows": [
+    "jt-pol-1210-knowles-court"
+   ],
+   "headline": "Neighbors give the Town Council a petition against the Knowles Court housing plan",
+   "body": [
+    "Attorney Christian Infantolino submitted a petition with nearly 130 signatures opposing development of 11 Knowles Court to the Jamestown Town Council at its Dec. 21 meeting, along with letters of opposition from Tori McNally of Holmes Court and Marilyn Munger of Knowles Court, the Jamestown Press reported Dec. 24. “My clients would like this council to know there are many neighbors and Jamestown citizens who are opposed,” Infantolino wrote. The former council approved $14,500 for an architect to study 10 one- and two-bedroom apartments at the property, and voters approved a $3 million affordable housing bond in November, 1,857 to 1,292.",
+    "Town Administrator Ed Mello has been directed to take the plan to the Planning Commission with a pre-development application, and told the new councilors at their first meeting that the town must bring in outside counsel and consultants. “Is Knowles Court locked in 100% as affordable housing?” Councilman Richard Smith asked. Council President Marisa Quinn told Munger during open forum that 11 Knowles Court would be on an upcoming agenda; no date has been set, and Mello offered to present the full package to the council."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/petition-against-knowles-court-given-to-council/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-knowles-petition.svg",
+    "alt": "Graphic: Knowles Court petition filed, Jamestown Town Council, meeting of Dec. 21, 2026",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1221-fort-getty-fees",
+   "date": "2026-12-21",
+   "kind": "Town Council",
+   "council": true,
+   "headline": "Town Council keeps Fort Getty rates unchanged for 2027 on a 4-1 vote",
+   "body": [
+    "The Jamestown Town Council adopted the 2027 Fort Getty fee schedule with rates unchanged at its Dec. 21 meeting, voting 4-1 with Councilwoman Kirstin Reveron opposed, the Jamestown Press reported Dec. 24. Reveron wanted RV rates raised to reflect inflation. Interim Parks and Recreation Director Eileen Donnelly recommended keeping the current rates. “I would just keep it the way it is,” Council President Marisa Quinn said. Vice President Nick Insana agreed: “I don't know if it's worth 3% more in its current condition.” Councilman Bob Bailey also opposed an increase.",
+    "Seasonal RV sites stay at $5,850 for residents, with $2,925 due by Feb. 1, and $6,350 for nonresidents; the transient rate is $70 a night with a two-week minimum. Tent camping is $40 a night, boat trailer parking $750 a season, and the nonresident daily entry fee $20 a vehicle. The resident season parking pass for Fort Getty and Mackerel Cove remains $20. Pavilion rentals for residents and nonprofits run $600 Monday through Thursday, $900 on Fridays and Sundays and $1,200 on Saturdays, doubled for nonresidents."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/fort-getty-rates-status-quo-in-2027/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-fort-getty-fees.svg",
+    "alt": "Graphic: Fort Getty rates held for 2027, Jamestown Town Council, 4-1 vote, Dec. 21, 2026",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1221-school-prebudget",
+   "date": "2026-12-21",
+   "kind": "School Committee",
+   "council": true,
+   "headline": "School Committee previews budget pressures for the Town Council: raises, busing and health insurance",
+   "body": [
+    "The Jamestown School Committee met with the Town Council on Monday for the state-required pre-budget consultation, the Jamestown Press reported Dec. 24. Interim Superintendent Kathy Sipala said teacher raises will be 3.75 percent next fiscal year and support staff raises 3 percent, busing to Jamestown schools and the high schools of record in Narragansett and North Kingstown will rise 7 percent, and health insurance premiums are estimated to rise 10 percent, with final numbers not due until April. “I have to be honest; this is going to be more of a driver this year than it has,” Sipala said of health insurance.",
+    "Sipala budgeted $22,000 per student for career and technical education, up $4,000 from this year, for 44 students. “The formula is telling us to pay $27,000, so that's $5,000 per child in the career-and-tech education programs,” she said. The five-year capital plan includes new exterior doors for security and ventilation upgrades at Melrose School; the district has about $1.6 million in its fund balance and expects to draw $580,000 for the capital plan. School Committee Chairman Drew Allsopp also spoke. The formal budget presentation has not been scheduled."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/school-district-presents-overview-of-budget-plans/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-school-prebudget.svg",
+    "alt": "Graphic: School budget consultation, School Committee and Town Council, Dec. 21, 2026",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -238,14 +310,16 @@
    "title": "Knowles Court affordable housing",
    "opened": "2026-12-10",
    "storyIds": [
-    "jt-pol-1210-knowles-court"
+    "jt-pol-1210-knowles-court",
+    "jt-pol-1221-knowles-petition"
    ],
    "status": "open",
    "watch": "Town Council follow-up presentation of the full plan; consultant and counsel hires; pre-development application to the Planning Commission; use of the $3 million bond",
-   "next": "Follow-up presentation to the council",
+   "next": "Petition with nearly 130 signatures filed Dec. 21, 2026. Quinn says Knowles Court will be on an upcoming agenda (no date). Watch the pre-development application to the Planning Commission.",
    "sources": [
     "https://www.jamestownpress.com/articles/council-wants-full-knowles-court-plan/",
-    "https://www.jamestownri.gov/calendar"
+    "https://www.jamestownri.gov/calendar",
+    "https://www.jamestownpress.com/articles/petition-against-knowles-court-given-to-council/"
    ]
   },
   {
@@ -253,11 +327,14 @@
    "title": "Town Council and Water and Sewer Commissioners, Dec. 21",
    "opened": "2026-12-17",
    "storyIds": [
-    "jt-pol-1217-town-notices"
+    "jt-pol-1217-town-notices",
+    "jt-pol-1221-fort-getty-fees",
+    "jt-pol-1221-knowles-petition",
+    "jt-pol-1221-school-prebudget"
    ],
-   "status": "open",
+   "status": "closed",
    "watch": "Agenda, votes and minutes from the Dec. 21 meeting",
-   "next": "Meeting Dec. 21, 2026, 6:30 p.m.",
+   "next": "Meeting held Dec. 21, 2026: Fort Getty 2027 rates adopted 4-1; Knowles Court petition received; school pre-budget consultation.",
    "sources": [
     "https://www.jamestownpress.com/articles/meetings-364/",
     "https://opengov.sos.ri.gov/OpenMeetingsPublic/OpenMeetingDashboard?EntityID=1658"
@@ -300,9 +377,10 @@
    ],
    "status": "open",
    "watch": "Council goals workshop; appointments to boards and commissions; Fort Getty planning; water supply study; budget calendar for the Financial Town Meeting",
-   "next": "January 2027 meetings",
+   "next": "January 2027 meetings. Jan. 4, 2027, 6:30 p.m.: Town Council as Licensing Board hearing on a new Class B victualer license for Minami Restaurant, 22 Narragansett Ave. (legal notice, Jamestown Press, Dec. 24).",
    "sources": [
-    "https://www.jamestownpress.com/articles/quinn-led-council-sworn-into-office/"
+    "https://www.jamestownpress.com/articles/quinn-led-council-sworn-into-office/",
+    "https://www.jamestownpress.com/articles/legal-notices-537/"
    ]
   },
   {
@@ -345,6 +423,20 @@
    "next": "No date announced",
    "sources": [
     "https://www.jamestownpress.com/articles/beavertail-barricaded/"
+   ]
+  },
+  {
+   "id": "jt-school-budget-fy28",
+   "title": "Jamestown schools budget, fiscal 2028",
+   "opened": "2026-12-21",
+   "storyIds": [
+    "jt-pol-1221-school-prebudget"
+   ],
+   "status": "open",
+   "watch": "Formal budget presentation; health insurance figures in April; Financial Town Meeting",
+   "next": "Formal school budget presentation, date not set",
+   "sources": [
+    "https://www.jamestownpress.com/articles/school-district-presents-overview-of-budget-plans/"
    ]
   }
  ]
