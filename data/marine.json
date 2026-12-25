@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-25T05:25:47Z",
+ "updated": "2026-12-25T06:33:54Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-25T04:30:00Z",
-   "wdir": 210,
-   "wspd_kt": 14.0,
-   "gst_kt": 17.1,
-   "pres_mb": 1001.3,
-   "atmp_f": 58,
+   "time": "2026-12-25T05:30:00Z",
+   "wdir": 180,
+   "wspd_kt": 9.9,
+   "gst_kt": 11.1,
+   "pres_mb": 999.7,
+   "atmp_f": 56,
    "wtmp_f": 52
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-25T04:30:00Z",
-   "wdir": 150,
-   "wspd_kt": 8.0,
-   "gst_kt": 8.0,
-   "pres_mb": 1000.9,
-   "atmp_f": 58
+   "time": "2026-12-25T05:30:00Z",
+   "wdir": 160,
+   "wspd_kt": 9.9,
+   "gst_kt": 11.1,
+   "pres_mb": 999.2,
+   "atmp_f": 56
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-25T04:30:00Z",
+   "time": "2026-12-25T05:30:00Z",
    "wdir": 170,
-   "wspd_kt": 11.1,
+   "wspd_kt": 13.0,
    "gst_kt": 14.0,
-   "pres_mb": 1000.7,
-   "atmp_f": 56,
+   "pres_mb": 998.8,
+   "atmp_f": 54,
    "wtmp_f": 50
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-25T04:30:00Z",
-   "atmp_f": 56
+   "time": "2026-12-25T05:30:00Z",
+   "atmp_f": 58
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-25T05:00:00Z",
+   "time": "2026-12-25T06:00:00Z",
    "wvht_ft": 21.7,
    "dpd_s": 13.0,
-   "mwd": 170,
-   "atmp_f": 59,
-   "wtmp_f": 53
+   "mwd": 168,
+   "atmp_f": 60,
+   "wtmp_f": 54
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-25T05:00:00Z",
-   "wdir": 220,
-   "wspd_kt": 22.9,
-   "gst_kt": 25.1,
-   "pres_mb": 1001.6
+   "time": "2026-12-25T06:00:00Z",
+   "wdir": 190,
+   "wspd_kt": 32.1,
+   "gst_kt": 34.0,
+   "pres_mb": 999.6
   }
  ],
  "uscg": [
@@ -357,7 +357,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612251600;;631144\nFZUS51 KBOX 250303\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n1003 PM EST Thu Dec 24 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-251600-\nNarragansett Bay-\n1003 PM EST Thu Dec 24 2026\n\n...STORM WARNING IN EFFECT UNTIL 4 AM EST FRIDAY...\n\n.OVERNIGHT...S winds 25 to 30 kt with gusts up to 50 kt. Waves\n2 to 4 ft, except 8 to 11 ft at the bay entrance. Patchy fog.\nRain with a slight chance of tstms. Vsby 1 NM or less. \n.FRI...W winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to\n4 ft, except 7 to 10 ft at the bay entrance. Patchy fog in the\nmorning. Rain in the morning with vsby 1 NM or less. \n.FRI NIGHT...W winds 15 to 20 kt with gusts up to 30 kt. Waves\n2 to 4 ft, except 5 to 8 ft at the bay entrance. \n.SAT...W winds 10 to 15 kt, becoming SW 15 to 20 kt in the\nafternoon. Gusts up to 25 kt. Waves 2 to 4 ft, except 5 to 7 ft\nat the bay entrance. \n.SAT NIGHT...SW winds 10 to 15 kt with gusts up to 20 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 4 ft. \n.SUN...S winds around 5 kt. Waves 2 to 3 ft. \n.SUN NIGHT...E winds 5 to 10 kt, becoming NE 15 to 20 kt with\ngusts up to 25 kt after midnight. Waves 2 to 3 ft. Rain.\n.MON...N winds 25 to 30 kt. Waves 3 to 4 ft, except 5 to 7 ft at\nthe bay entrance. Rain.\n.MON NIGHT...W winds 20 to 25 kt with gusts up to 30 kt. Waves\n2 to 4 ft, except 5 to 7 ft at the bay entrance. A chance of\nrain. \n.TUE...W winds 10 to 15 kt with gusts up to 20 kt. Waves 2 to\n3 ft, except 4 to 6 ft at the bay entrance. \n.TUE NIGHT...NW winds 15 to 20 kt. Waves 2 to 3 ft. A chance of\nrain and snow.  \n\nWinds and waves higher in and near tstms.\n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612251900;;637747\nFZUS51 KBOX 250604\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n103 AM EST Fri Dec 25 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-251900-\nNarragansett Bay-\n103 AM EST Fri Dec 25 2026\n\n...GALE WARNING IN EFFECT THROUGH THIS EVENING...\n\n.REST OF TONIGHT...S winds 15 to 20 kt with gusts up to 25 kt.\nWaves 2 to 4 ft, except 8 to 11 ft at the bay entrance. Rain with\na slight chance of tstms. \n.FRI...W winds 10 to 15 kt, increasing to 15 to 20 kt in the\nafternoon. Gusts up to 35 kt. Waves 2 to 4 ft, except 7 to 10 ft\nat the bay entrance. Rain in the morning. \n.FRI NIGHT...W winds 10 to 15 kt with gusts up to 30 kt. Waves\n2 to 4 ft, except 5 to 8 ft at the bay entrance. \n.SAT...SW winds 10 to 15 kt with gusts up to 30 kt. Waves 2 to\n4 ft. \n.SAT NIGHT...SW winds 10 to 15 kt with gusts up to 25 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 4 ft. \n.SUN...SW winds around 5 kt, becoming SE around 5 kt in the\nafternoon. Waves 2 to 3 ft. \n.SUN NIGHT...E winds 10 to 15 kt, increasing to 25 to 30 kt after\nmidnight. Waves 2 to 4 ft. Rain.\n.MON...SW winds 25 to 30 kt with gusts up to 35 kt. Waves 3 to\n4 ft, except 5 to 7 ft at the bay entrance. Rain.\n.MON NIGHT...W winds 25 to 30 kt with gusts up to 35 kt. Waves\n2 to 4 ft. A chance of rain. \n.TUE AND TUE NIGHT...W winds 10 to 15 kt with gusts up to 25 kt,\nbecoming NW. Waves 2 to 3 ft.  \n\nWinds and waves higher in and near tstms.\n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
