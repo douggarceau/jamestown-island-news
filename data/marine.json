@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-25T11:24:29Z",
+ "updated": "2026-12-25T12:29:07Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-25T10:30:00Z",
+   "time": "2026-12-25T11:30:00Z",
    "wdir": 200,
-   "wspd_kt": 14.0,
+   "wspd_kt": 13.0,
    "gst_kt": 19.0,
-   "pres_mb": 999.7,
-   "atmp_f": 54,
+   "pres_mb": 999.5,
+   "atmp_f": 53,
    "wtmp_f": 53
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-25T10:30:00Z",
-   "wdir": 180,
-   "wspd_kt": 13.0,
-   "gst_kt": 17.1,
+   "time": "2026-12-25T11:30:00Z",
+   "wdir": 200,
+   "wspd_kt": 9.9,
+   "gst_kt": 13.0,
    "pres_mb": 999.4,
    "atmp_f": 55
   },
@@ -29,29 +29,29 @@
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-25T10:30:00Z",
+   "time": "2026-12-25T11:30:00Z",
    "wdir": 180,
-   "wspd_kt": 19.0,
-   "gst_kt": 20.0,
+   "wspd_kt": 17.1,
+   "gst_kt": 19.0,
    "pres_mb": 999.3,
-   "atmp_f": 53,
-   "wtmp_f": 51
+   "atmp_f": 52,
+   "wtmp_f": 50
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-25T10:30:00Z",
+   "time": "2026-12-25T11:30:00Z",
    "atmp_f": 53
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-25T10:30:00Z",
-   "wvht_ft": 23.0,
+   "time": "2026-12-25T11:30:00Z",
+   "wvht_ft": 20.7,
    "dpd_s": 13.0,
-   "mwd": 171,
+   "mwd": 175,
    "atmp_f": 55,
    "wtmp_f": 54
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-25T10:00:00Z",
+   "time": "2026-12-25T12:00:00Z",
    "wdir": 200,
-   "wspd_kt": 18.1,
-   "gst_kt": 19.0,
-   "pres_mb": 1000.2
+   "wspd_kt": 20.0,
+   "gst_kt": 22.0,
+   "pres_mb": 1000.7
   }
  ],
  "uscg": [
@@ -357,7 +357,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612252200;;646571\nFZUS51 KBOX 250903\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n402 AM EST Fri Dec 25 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-252200-\nNarragansett Bay-\n402 AM EST Fri Dec 25 2026\n\n...GALE WARNING IN EFFECT THROUGH THIS EVENING...\n\n.TODAY...W winds 10 to 15 kt, increasing to 15 to 20 kt this\nafternoon. Gusts up to 35 kt. Waves 2 to 4 ft, except 7 to 10 ft\nat the bay entrance. Rain this morning. \n.TONIGHT...W winds 10 to 15 kt with gusts up to 30 kt. Waves 2 to\n4 ft, except 5 to 8 ft at the bay entrance. \n.SAT...SW winds 10 to 15 kt with gusts up to 30 kt. Waves 2 to\n4 ft. \n.SAT NIGHT...SW winds 10 to 15 kt with gusts up to 25 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 4 ft. \n.SUN...SW winds around 5 kt, becoming SE around 5 kt in the\nafternoon. Waves 2 to 3 ft. \n.SUN NIGHT...E winds 10 to 15 kt, increasing to 25 to 30 kt after\nmidnight. Waves 2 to 4 ft. Rain.\n.MON...SW winds 25 to 30 kt with gusts up to 35 kt. Waves 3 to\n4 ft, except 5 to 7 ft at the bay entrance. Rain.\n.MON NIGHT...W winds 25 to 30 kt with gusts up to 35 kt. Waves\n2 to 4 ft. A chance of rain. \n.TUE AND TUE NIGHT...W winds 10 to 15 kt with gusts up to 25 kt,\nbecoming NW. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612260100;;654300\nFZUS51 KBOX 251203\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n702 AM EST Fri Dec 25 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-260100-\nNarragansett Bay-\n702 AM EST Fri Dec 25 2026\n\n...GALE WARNING IN EFFECT UNTIL 7 PM EST THIS EVENING...\n\n.TODAY...W winds 10 to 15 kt, increasing to 15 to 20 kt this\nafternoon. Gusts up to 35 kt. Waves 2 to 4 ft, except 7 to 10 ft\nat the bay entrance. Rain this morning. \n.TONIGHT...W winds 10 to 15 kt with gusts up to 30 kt. Waves 2 to\n4 ft, except 5 to 8 ft at the bay entrance. \n.SAT...SW winds 10 to 15 kt with gusts up to 30 kt. Waves 2 to\n4 ft. \n.SAT NIGHT...SW winds 10 to 15 kt with gusts up to 25 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 4 ft. \n.SUN...SW winds around 5 kt, becoming SE around 5 kt in the\nafternoon. Waves 2 to 3 ft. \n.SUN NIGHT...E winds 10 to 15 kt, increasing to 25 to 30 kt after\nmidnight. Waves 2 to 4 ft. Rain.\n.MON...SW winds 25 to 30 kt with gusts up to 35 kt. Waves 3 to\n4 ft, except 5 to 7 ft at the bay entrance. Rain.\n.MON NIGHT...W winds 25 to 30 kt with gusts up to 35 kt. Waves\n2 to 4 ft. A chance of rain. \n.TUE AND TUE NIGHT...W winds 10 to 15 kt with gusts up to 25 kt,\nbecoming NW. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
