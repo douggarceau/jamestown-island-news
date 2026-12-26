@@ -37,24 +37,20 @@
   return a;
  }
  const holidayBase=new URL('./',document.currentScript.src);
- const holidayEnd=Date.parse(document.currentScript.dataset.end||'2027-01-02T00:00:00-05:00');
- function decorate(group,side){
+ const holidayEnd=Date.parse(document.currentScript.dataset.end||'2027-01-03T00:00:00-05:00');
+ /* New Year's (owner, Dec 25, 2026): a small fireworks sky where Santa and Rudolph stood; newyear.js draws in it */
+ function decorate(group){
   const remaining=holidayEnd-Date.now();
   if(!(remaining>0))return;
-  const img=element('img','np-christmas');
-  img.alt='';img.setAttribute('aria-hidden','true');
-  img.decoding='async';img.draggable=false;
-  img.style.cssText='display:block;width:100%!important;height:clamp(120px,15vw,192px)!important;max-width:210px!important;object-fit:contain!important;margin:0 auto!important;pointer-events:none;flex:none';
-  img.onerror=()=>img.remove();
-  img.src=new URL(side?'holiday-rudolph.webp':'holiday-santa.webp',holidayBase).href;
+  const sky=element('div','np-fw');sky.setAttribute('aria-hidden','true');
   const first=group.querySelector('.np-revenue')||group.firstElementChild;
-  if(!first||group.classList.contains('np-phone'))group.append(img);
-  else first.after(img);
-  setTimeout(()=>img.remove(),remaining);
+  if(!first||group.classList.contains('np-phone'))group.append(sky);
+  else first.after(sky);
+  setTimeout(()=>sky.remove(),remaining);
  }
  function phone(){
   const g=group(homes.slice(0,2),'np-phone');
-  decorate(g,0);decorate(g,1);
+  decorate(g);
   if(homes.length>2&&settings.mobileMore){
    const more=element('details','np-details');
    more.append(element('summary','','Other publications'),group(homes.slice(2),'np-more'));g.append(more);
@@ -128,7 +124,7 @@
    let required=0;
    for(const [i,c] of sides.entries()){
     const group=panels[i];
-    const decoration=group.querySelector('.np-christmas');
+    const decoration=group.querySelector('.np-fw');
     if(decoration)decoration.style.display=front?'block':'none';
     if(c.firstElementChild!==group)c.prepend(group);
     if(i===1&&book&&book.previousElementSibling!==group)group.after(book);

@@ -1,5 +1,8 @@
 # Jamestown Island News: standing rules
 
+## New Year's decorations — owner, Dec 25, 2026
+- The Christmas decorations (garland and lights, Santa, Rudolph, sleigh bell) were swapped for the same fireworks as The Guitar Doug Report: newyear.js, with side-column skies placed by press.js. Do not put the Christmas set back this season; xmas.js, sleigh-bell.js and the two images are kept but not loaded. Everything turns off by itself on Jan 3, 2027, 12:00 a.m. Eastern.
+
 ## Front page — owner directive, Dec 22, 2026 (replaces the Dec 17 front-page order wherever they differ)
 - No crime on the front page: no Crime Watch block, no crime or arrest headline, and no scandal or officer-charged story anywhere on it. Crime lives in the Crime Watch tab. The owner's complaint: the front "just keeps showing the same old story" about the trooper arrest.
 - The front is packed with entertainment. Order: entertainment lead story, the Entertainment panel (stories by topic, then live music and shows ahead from data/cal.json), one town headline, News, then today's listings.
