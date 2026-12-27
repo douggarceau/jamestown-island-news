@@ -1,7 +1,34 @@
 {
- "asof": "2026-12-17",
+ "asof": "2026-12-27",
  "dept": "JPD",
  "stories": [
+  {
+   "id": "jt-1202-trooper-dui-dismissed",
+   "date": "2026-12-02",
+   "kind": "Court",
+   "area": "North Main Road",
+   "dept": "JPD",
+   "headline": "State police detective pleads guilty to refusing a chemical test in Jamestown stop; DUI charge dismissed",
+   "body": [
+    "A Rhode Island State Police detective stopped by Jamestown police on North Main Road in October pleaded guilty at the Rhode Island Traffic Tribunal to refusing to submit to a chemical test, and state prosecutors then dismissed the charge of driving under the influence, NBC 10 News reported Dec. 2. The detective, Michael Bowen, 36, was stopped while driving an SUV on two flat tires, according to the police report.",
+    "On the refusal plea he received 10 hours of community service, an alcohol education program, an ignition interlock device for six months and a 30-day license suspension, the station reported. No reason for the dismissal was given. “Detective Bowen has not returned to work. This is an ongoing personnel matter,” State Police Lt. Col. Erik Yanyar said in a statement to NBC 10 News."
+   ],
+   "sources": [
+    [
+     "NBC 10 WJAR, Dec. 2, 2026",
+     "https://turnto10.com/news/local/prosecutors-drop-dui-charge-against-rhode-island-state-trooper-jamestown-refusal-submit-chemical-test-traffic-tribunal-december-2-2026"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/crime-watch-lights-jpd.svg",
+    "alt": "Crime Watch graphic: red and blue police lights above the letters JPD",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   },
+   "follows": [
+    "jt-1019-detective-dui"
+   ]
+  },
   {
    "id": "jt-1019-detective-dui",
    "date": "2026-10-19",
@@ -108,6 +135,24 @@
    "next": "",
    "sources": [
     "https://turnto10.com/news/local/attorney-general-neronha-to-announce-update-on-cold-case-investigation-oct-6-2026"
+   ]
+  },
+  {
+   "id": "jt-trooper-dui",
+   "title": "State police detective's DUI stop on North Main Road (Oct. 15)",
+   "area": "North Main Road",
+   "opened": "2026-12-27",
+   "storyIds": [
+    "jt-1019-detective-dui",
+    "jt-1202-trooper-dui-dismissed"
+   ],
+   "status": "closed: guilty plea to refusal; DUI charge dismissed Dec. 2",
+   "watch": [
+    "State Police personnel decision"
+   ],
+   "next": "",
+   "sources": [
+    "https://turnto10.com/news/local/prosecutors-drop-dui-charge-against-rhode-island-state-trooper-jamestown-refusal-submit-chemical-test-traffic-tribunal-december-2-2026"
    ]
   }
  ]
