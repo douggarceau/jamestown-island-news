@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-28T22:25:02Z",
+ "updated": "2026-12-28T23:25:14Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-28T21:30:00Z",
-   "wdir": 60,
-   "wspd_kt": 14.0,
-   "gst_kt": 20.0,
-   "pres_mb": 996.6,
-   "atmp_f": 54,
+   "time": "2026-12-28T22:30:00Z",
+   "wdir": 10,
+   "wspd_kt": 19.0,
+   "gst_kt": 22.9,
+   "pres_mb": 994.3,
+   "atmp_f": 52,
    "wtmp_f": 50
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-28T21:30:00Z",
-   "wdir": 10,
-   "wspd_kt": 20.0,
-   "gst_kt": 26.0,
+   "time": "2026-12-28T22:30:00Z",
+   "wdir": 360,
+   "wspd_kt": 18.1,
+   "gst_kt": 21.0,
    "pres_mb": 996.3,
    "atmp_f": 51
   },
@@ -29,41 +29,41 @@
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-28T21:30:00Z",
-   "wdir": 30,
-   "wspd_kt": 27.0,
-   "gst_kt": 40.0,
-   "pres_mb": 996.1,
-   "atmp_f": 50,
+   "time": "2026-12-28T22:30:00Z",
+   "wdir": 10,
+   "wspd_kt": 25.1,
+   "gst_kt": 32.1,
+   "pres_mb": 995.7,
+   "atmp_f": 49,
    "wtmp_f": 48
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-28T21:30:00Z",
-   "atmp_f": 51
+   "time": "2026-12-28T22:30:00Z",
+   "atmp_f": 50
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-28T21:30:00Z",
-   "wvht_ft": 14.4,
-   "dpd_s": 10.0,
-   "mwd": 133,
-   "atmp_f": 54,
+   "time": "2026-12-28T23:00:00Z",
+   "wvht_ft": 15.7,
+   "dpd_s": 11.0,
+   "mwd": 144,
+   "atmp_f": 53,
    "wtmp_f": 53
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-28T21:00:00Z",
-   "wdir": 70,
-   "wspd_kt": 29.0,
-   "gst_kt": 32.1,
-   "pres_mb": 995.6
+   "time": "2026-12-28T23:00:00Z",
+   "wdir": 20,
+   "wspd_kt": 15.9,
+   "gst_kt": 20.0,
+   "pres_mb": 994.0
   }
  ],
  "uscg": [
