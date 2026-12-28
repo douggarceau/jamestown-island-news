@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-27T23:24:25Z",
+ "updated": "2026-12-28T00:43:54Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-27T22:48:00Z",
-   "wdir": 110,
-   "wspd_kt": 1.9,
-   "gst_kt": 1.9,
-   "pres_mb": 1026.9,
-   "atmp_f": 46,
+   "time": "2026-12-28T00:00:00Z",
+   "wdir": 80,
+   "wspd_kt": 0.0,
+   "gst_kt": 1.0,
+   "pres_mb": 1027.1,
+   "atmp_f": 45,
    "wtmp_f": 49
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-27T22:48:00Z",
-   "wdir": 190,
+   "time": "2026-12-28T00:00:00Z",
+   "wdir": 300,
    "wspd_kt": 1.9,
    "gst_kt": 2.9,
-   "pres_mb": 1026.7,
-   "atmp_f": 45
+   "pres_mb": 1027.2,
+   "atmp_f": 41
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-27T22:48:00Z",
-   "wdir": 140,
-   "wspd_kt": 6.0,
-   "gst_kt": 7.0,
-   "pres_mb": 1026.6,
-   "atmp_f": 46,
+   "time": "2026-12-28T00:00:00Z",
+   "wdir": 330,
+   "wspd_kt": 4.1,
+   "gst_kt": 4.1,
+   "pres_mb": 1026.9,
+   "atmp_f": 43,
    "wtmp_f": 49
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-27T22:30:00Z",
-   "atmp_f": 46
+   "time": "2026-12-28T00:00:00Z",
+   "atmp_f": 44
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-27T22:30:00Z",
+   "time": "2026-12-28T00:00:00Z",
    "wvht_ft": 3.0,
-   "dpd_s": 9.0,
-   "mwd": 161,
+   "dpd_s": 10.0,
+   "mwd": 160,
    "atmp_f": 51,
    "wtmp_f": 52
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-27T23:00:00Z",
+   "time": "2026-12-28T00:00:00Z",
    "wdir": 80,
    "wspd_kt": 7.0,
    "gst_kt": 8.0,
-   "pres_mb": 1027.2
+   "pres_mb": 1027.4
   }
  ],
  "uscg": [
@@ -357,7 +357,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612281000;;793357\nFZUS51 KBOX 272103\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n403 PM EST Sun Dec 27 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-281000-\nNarragansett Bay-\n403 PM EST Sun Dec 27 2026\n\n...STORM WARNING IN EFFECT FROM MONDAY MORNING THROUGH MONDAY\nAFTERNOON...\n\n.TONIGHT...E winds 5 to 10 kt, becoming NE 15 to 20 kt with gusts\nup to 30 kt after midnight. Waves 2 to 3 ft. A chance of rain\nafter midnight. \n.MON...NE winds 25 to 30 kt with gusts up to 45 kt. Waves around\n3 ft, except 5 to 7 ft at the bay entrance. Rain likely in the\nmorning, then rain in the afternoon.\n.MON NIGHT...NE winds 20 to 25 kt, becoming NW 15 to 20 kt after\nmidnight. Gusts up to 40 kt. Waves 2 to 3 ft, except 6 to 9 ft at\nthe bay entrance. Patchy fog. Rain. Vsby 1 NM or less. \n.TUE...W winds 15 to 20 kt with gusts up to 30 kt. Waves 2 to\n4 ft, except 5 to 8 ft at the bay entrance. Patchy fog in the\nmorning. Rain likely in the morning. \n.TUE NIGHT THROUGH WED NIGHT...W winds 10 to 15 kt with gusts up\nto 25 kt. Waves 2 to 4 ft. \n.THU THROUGH FRI NIGHT...N winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612281300;;800946\nFZUS51 KBOX 280003\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n702 PM EST Sun Dec 27 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-281300-\nNarragansett Bay-\n703 PM EST Sun Dec 27 2026\n\n...STORM WARNING IN EFFECT FROM MONDAY MORNING THROUGH MONDAY\nAFTERNOON...\n\n.TONIGHT...E winds 5 to 10 kt, becoming NE 15 to 20 kt with gusts\nup to 30 kt after midnight. Waves 2 to 3 ft. A chance of rain\nafter midnight. \n.MON...NE winds 25 to 30 kt with gusts up to 45 kt. Waves around\n3 ft, except 5 to 7 ft at the bay entrance. Rain likely in the\nmorning, then rain in the afternoon.\n.MON NIGHT...NE winds 20 to 25 kt, becoming NW 15 to 20 kt after\nmidnight. Gusts up to 40 kt. Waves 2 to 3 ft, except 6 to 9 ft at\nthe bay entrance. Patchy fog. Rain. Vsby 1 NM or less. \n.TUE...W winds 15 to 20 kt with gusts up to 30 kt. Waves 2 to\n4 ft, except 5 to 8 ft at the bay entrance. Patchy fog in the\nmorning. Rain likely in the morning. \n.TUE NIGHT THROUGH WED NIGHT...W winds 10 to 15 kt with gusts up\nto 25 kt. Waves 2 to 4 ft. \n.THU THROUGH FRI NIGHT...N winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
