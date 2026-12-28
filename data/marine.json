@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-28T19:24:18Z",
+ "updated": "2026-12-28T20:25:22Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-28T18:30:00Z",
-   "wdir": 40,
-   "wspd_kt": 19.0,
-   "gst_kt": 28.0,
-   "pres_mb": 1002.7,
+   "time": "2026-12-28T19:30:00Z",
+   "wdir": 30,
+   "wspd_kt": 14.0,
+   "gst_kt": 20.0,
+   "pres_mb": 998.4,
    "atmp_f": 52,
-   "wtmp_f": 49
+   "wtmp_f": 50
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-28T18:30:00Z",
-   "wdir": 10,
-   "wspd_kt": 21.0,
-   "gst_kt": 25.1,
-   "pres_mb": 1003.1,
-   "atmp_f": 50
+   "time": "2026-12-28T19:30:00Z",
+   "wdir": 360,
+   "wspd_kt": 22.9,
+   "gst_kt": 29.0,
+   "pres_mb": 999.5,
+   "atmp_f": 51
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-28T18:30:00Z",
-   "wdir": 30,
-   "wspd_kt": 22.9,
-   "gst_kt": 34.0,
-   "pres_mb": 1003.5,
-   "atmp_f": 49,
+   "time": "2026-12-28T19:30:00Z",
+   "wdir": 10,
+   "wspd_kt": 22.0,
+   "gst_kt": 31.1,
+   "pres_mb": 1000.4,
+   "atmp_f": 50,
    "wtmp_f": 48
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-28T18:30:00Z",
+   "time": "2026-12-28T19:30:00Z",
    "atmp_f": 50
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-28T19:00:00Z",
-   "wvht_ft": 13.1,
+   "time": "2026-12-28T20:00:00Z",
+   "wvht_ft": 16.1,
    "dpd_s": 9.0,
-   "mwd": 115,
+   "mwd": 114,
    "atmp_f": 54,
    "wtmp_f": 53
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-28T19:00:00Z",
+   "time": "2026-12-28T20:00:00Z",
    "wdir": 70,
-   "wspd_kt": 46.1,
-   "gst_kt": 51.1,
-   "pres_mb": 998.0
+   "wspd_kt": 40.0,
+   "gst_kt": 47.0,
+   "pres_mb": 996.9
   }
  ],
  "uscg": [
