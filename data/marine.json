@@ -1,39 +1,39 @@
 {
- "updated": "2026-12-29T14:25:05Z",
+ "updated": "2026-12-29T15:24:52Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-29T13:48:00Z",
-   "wdir": 280,
-   "wspd_kt": 13.0,
-   "gst_kt": 19.0,
-   "pres_mb": 999.5,
-   "atmp_f": 44,
+   "time": "2026-12-29T14:30:00Z",
+   "wdir": 300,
+   "wspd_kt": 8.9,
+   "gst_kt": 13.0,
+   "pres_mb": 1000.6,
+   "atmp_f": 43,
    "wtmp_f": 49
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-29T13:48:00Z",
-   "wdir": 280,
-   "wspd_kt": 7.0,
-   "gst_kt": 13.0,
-   "pres_mb": 999.6,
-   "atmp_f": 44
+   "time": "2026-12-29T14:30:00Z",
+   "wdir": 290,
+   "wspd_kt": 13.0,
+   "gst_kt": 17.1,
+   "pres_mb": 1000.1,
+   "atmp_f": 43
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-29T13:48:00Z",
-   "wdir": 290,
-   "wspd_kt": 18.1,
+   "time": "2026-12-29T14:30:00Z",
+   "wdir": 280,
+   "wspd_kt": 17.1,
    "gst_kt": 20.0,
-   "pres_mb": 999.2,
+   "pres_mb": 1000.0,
    "atmp_f": 42,
    "wtmp_f": 48
   },
@@ -41,29 +41,29 @@
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-29T12:30:00Z",
+   "time": "2026-12-29T14:30:00Z",
    "atmp_f": 43
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-29T14:00:00Z",
+   "time": "2026-12-29T15:00:00Z",
    "wvht_ft": 13.8,
    "dpd_s": 13.0,
-   "mwd": 145,
-   "atmp_f": 45,
+   "mwd": 146,
+   "atmp_f": 46,
    "wtmp_f": 53
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-29T14:00:00Z",
+   "time": "2026-12-29T15:00:00Z",
    "wdir": 280,
-   "wspd_kt": 22.0,
-   "gst_kt": 24.1,
-   "pres_mb": 999.9
+   "wspd_kt": 19.0,
+   "gst_kt": 21.0,
+   "pres_mb": 1001.4
   }
  ],
  "uscg": [
@@ -244,6 +244,17 @@
    "desc": "General/LAA/RNA/Safety Zone From: 2026-12-23 To: 2026-12-31 A 500-meter Safety Zone may be enforced around Ørsted Northeast Program operations from 8:00am, December 23, 2026, to 8:00am, December 30, 2026, Mariners are to avoid transiting within 500-meters of the following positions: Sunrise Wind Lease Area 487 Offshore Converter Station (OCS): AU08: 40-59-36.262N, 071-07-16.954W. Sunrise Wind Lease Area 487 Wind Turbine Generator (WTG) AV09: 40-58-36.944N, 71-05-55.245W, AT12: 41-00-41.732N, 71-02-01.390W, AS13: 41-01-43.145N, 71-00-43.977W, AS14: 41-01-44.201N, 70-59-24.872 W Northeast Program SCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip. LEVIATHAN is stationed at AU08 for offshore converter station commissioning. ARIES RAM XII is condu"
   },
   {
+   "title": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
+   "group": "LAA/RNA",
+   "type": "Safety Zone",
+   "waterway": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
+   "begin": "2026-12-30",
+   "end": "2027-01-07",
+   "updated": "2026-12-29",
+   "nm": 18.2,
+   "desc": "General/LAA/RNA/Safety Zone From: 2026-12-30 To: 2027-01-07 A 500-meter Safety Zone may be enforced around Ørsted Northeast Program operations from 8:00am, December 30, 2026, to 8:00am, January 06, 2027, Mariners are to avoid transiting within 500-meters of the following positions: Sunrise Wind Lease Area 487 Offshore Converter Station (OCS): AU08: 40-59-36.262N, 071-07-16.954W. Sunrise Wind Lease Area 487 Wind Turbine Generator (WTG) AV09: 40-58-36.944N, 71-05-55.245W Northeast Program SCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip. After completion of AV09, SCYLLA is expected to transit to New London for scheduled maintenance. LEVIATHAN is stationed at AU08 for offshore converter station commissioning. ARIES RAM XII is conducting mainten"
+  },
+  {
    "title": "Providence River - Seekonk River/General/Bridges/Construction",
    "group": "Bridges",
    "type": "Construction",
@@ -357,7 +368,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612300100;;890537\nFZUS51 KBOX 291203\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n702 AM EST Tue Dec 29 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-300100-\nNarragansett Bay-\n702 AM EST Tue Dec 29 2026\n\n.TODAY...W winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to\n4 ft, except 5 to 8 ft at the bay entrance. Patchy fog this\nmorning with vsby 1 to 3 NM. \n.TONIGHT...W winds 10 to 15 kt, diminishing to 5 to 10 kt after\nmidnight. Waves 2 to 4 ft. \n.WED...NW winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. A chance of snow in the morning. \n.WED NIGHT...NW winds 10 to 15 kt. Gusts up to 20 kt in the\nevening. Waves 2 to 3 ft. \n.THU AND THU NIGHT...NW winds 5 to 10 kt. Waves 2 to 3 ft. \n.FRI THROUGH SAT NIGHT...N winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612300400;;897408\nFZUS51 KBOX 291503\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n1003 AM EST Tue Dec 29 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-300400-\nNarragansett Bay-\n1003 AM EST Tue Dec 29 2026\n\n.THIS AFTERNOON...W winds 15 to 20 kt with gusts up to 25 kt.\nWaves 2 to 4 ft, except 5 to 7 ft at the bay entrance. \n.TONIGHT...W winds 10 to 15 kt, diminishing to 5 to 10 kt after\nmidnight. Waves 2 to 4 ft. \n.WED...NW winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. A chance of snow in the morning. \n.WED NIGHT...NW winds 10 to 15 kt. Gusts up to 20 kt in the\nevening. Waves 2 to 3 ft. \n.THU AND THU NIGHT...NW winds 5 to 10 kt. Waves 2 to 3 ft. \n.FRI THROUGH SAT NIGHT...N winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
