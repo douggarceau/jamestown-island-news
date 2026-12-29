@@ -1,57 +1,57 @@
 {
- "updated": "2026-12-29T11:25:27Z",
+ "updated": "2026-12-29T12:29:45Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-29T10:30:00Z",
-   "wdir": 260,
-   "wspd_kt": 6.0,
-   "gst_kt": 7.0,
-   "pres_mb": 994.2,
-   "atmp_f": 47,
+   "time": "2026-12-29T11:30:00Z",
+   "wdir": 250,
+   "wspd_kt": 9.9,
+   "gst_kt": 12.1,
+   "pres_mb": 996.0,
+   "atmp_f": 45,
    "wtmp_f": 50
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-29T10:30:00Z",
-   "wdir": 310,
-   "wspd_kt": 8.0,
-   "gst_kt": 9.9,
-   "pres_mb": 993.7,
-   "atmp_f": 46
+   "time": "2026-12-29T11:30:00Z",
+   "wdir": 270,
+   "wspd_kt": 8.9,
+   "gst_kt": 12.1,
+   "pres_mb": 996.1,
+   "atmp_f": 44
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-29T10:30:00Z",
-   "wdir": 320,
-   "wspd_kt": 15.9,
-   "gst_kt": 17.1,
-   "pres_mb": 993.6,
-   "atmp_f": 44,
-   "wtmp_f": 49
+   "time": "2026-12-29T11:30:00Z",
+   "wdir": 300,
+   "wspd_kt": 11.1,
+   "gst_kt": 14.0,
+   "pres_mb": 995.9,
+   "atmp_f": 43,
+   "wtmp_f": 48
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-29T10:30:00Z",
-   "atmp_f": 46
+   "time": "2026-12-29T11:30:00Z",
+   "atmp_f": 44
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-29T11:00:00Z",
-   "wvht_ft": 15.1,
-   "dpd_s": 12.0,
-   "mwd": 157,
+   "time": "2026-12-29T12:00:00Z",
+   "wvht_ft": 14.1,
+   "dpd_s": 13.0,
+   "mwd": 149,
    "atmp_f": 45,
    "wtmp_f": 53
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-29T11:00:00Z",
-   "wdir": 230,
-   "wspd_kt": 25.1,
-   "gst_kt": 27.0,
-   "pres_mb": 995.5
+   "time": "2026-12-29T12:00:00Z",
+   "wdir": 250,
+   "wspd_kt": 22.9,
+   "gst_kt": 25.1,
+   "pres_mb": 996.7
   }
  ],
  "uscg": [
@@ -357,7 +357,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612292200;;882303\nFZUS51 KBOX 290903\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n402 AM EST Tue Dec 29 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-292200-\nNarragansett Bay-\n402 AM EST Tue Dec 29 2026\n\n...SMALL CRAFT ADVISORY IN EFFECT UNTIL 7 AM EST THIS MORNING...\n\n.TODAY...W winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to\n4 ft, except 5 to 8 ft at the bay entrance. Patchy fog this\nmorning with vsby 1 to 3 NM. \n.TONIGHT...W winds 10 to 15 kt, diminishing to 5 to 10 kt after\nmidnight. Waves 2 to 4 ft. \n.WED...NW winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. A chance of snow in the morning. \n.WED NIGHT...NW winds 10 to 15 kt. Gusts up to 20 kt in the\nevening. Waves 2 to 3 ft. \n.THU AND THU NIGHT...NW winds 5 to 10 kt. Waves 2 to 3 ft. \n.FRI THROUGH SAT NIGHT...N winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612300100;;890537\nFZUS51 KBOX 291203\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n702 AM EST Tue Dec 29 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-300100-\nNarragansett Bay-\n702 AM EST Tue Dec 29 2026\n\n.TODAY...W winds 15 to 20 kt with gusts up to 25 kt. Waves 2 to\n4 ft, except 5 to 8 ft at the bay entrance. Patchy fog this\nmorning with vsby 1 to 3 NM. \n.TONIGHT...W winds 10 to 15 kt, diminishing to 5 to 10 kt after\nmidnight. Waves 2 to 4 ft. \n.WED...NW winds 10 to 15 kt. Gusts up to 20 kt in the afternoon.\nWaves 2 to 3 ft. A chance of snow in the morning. \n.WED NIGHT...NW winds 10 to 15 kt. Gusts up to 20 kt in the\nevening. Waves 2 to 3 ft. \n.THU AND THU NIGHT...NW winds 5 to 10 kt. Waves 2 to 3 ft. \n.FRI THROUGH SAT NIGHT...N winds 10 to 15 kt with gusts up to\n20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
