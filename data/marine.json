@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-29T04:36:23Z",
+ "updated": "2026-12-29T05:33:01Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-29T04:00:00Z",
-   "wdir": 340,
-   "wspd_kt": 5.1,
-   "gst_kt": 7.0,
-   "pres_mb": 991.8,
+   "time": "2026-12-29T04:30:00Z",
+   "wdir": 330,
+   "wspd_kt": 4.1,
+   "gst_kt": 8.9,
+   "pres_mb": 991.6,
    "atmp_f": 50,
    "wtmp_f": 50
   },
@@ -18,22 +18,22 @@
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-29T04:00:00Z",
-   "wdir": 310,
-   "wspd_kt": 7.0,
-   "gst_kt": 8.9,
-   "pres_mb": 991.8,
-   "atmp_f": 49
+   "time": "2026-12-29T04:30:00Z",
+   "wdir": 300,
+   "wspd_kt": 5.1,
+   "gst_kt": 7.0,
+   "pres_mb": 991.6,
+   "atmp_f": 50
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-29T04:00:00Z",
-   "wdir": 330,
-   "wspd_kt": 7.0,
-   "gst_kt": 8.9,
-   "pres_mb": 991.7,
+   "time": "2026-12-29T04:30:00Z",
+   "wdir": 310,
+   "wspd_kt": 8.9,
+   "gst_kt": 9.9,
+   "pres_mb": 991.5,
    "atmp_f": 48,
    "wtmp_f": 49
   },
@@ -41,29 +41,29 @@
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-29T04:00:00Z",
+   "time": "2026-12-29T04:30:00Z",
    "atmp_f": 49
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-29T04:00:00Z",
-   "wvht_ft": 15.7,
-   "dpd_s": 11.0,
-   "mwd": 137,
-   "atmp_f": 53,
+   "time": "2026-12-29T05:00:00Z",
+   "wvht_ft": 15.4,
+   "dpd_s": 13.0,
+   "mwd": 142,
+   "atmp_f": 52,
    "wtmp_f": 53
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-29T04:00:00Z",
-   "wdir": 120,
+   "time": "2026-12-29T05:00:00Z",
+   "wdir": 240,
    "wspd_kt": 6.0,
-   "gst_kt": 6.0,
-   "pres_mb": 991.9
+   "gst_kt": 7.0,
+   "pres_mb": 991.6
   }
  ],
  "uscg": [
