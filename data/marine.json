@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-30T16:24:26Z",
+ "updated": "2026-12-30T17:24:54Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-30T14:30:00Z",
-   "wdir": 300,
-   "wspd_kt": 9.9,
-   "gst_kt": 18.1,
-   "pres_mb": 1009.2,
-   "atmp_f": 36,
+   "time": "2026-12-30T16:18:00Z",
+   "wdir": 310,
+   "wspd_kt": 14.0,
+   "gst_kt": 20.0,
+   "pres_mb": 1008.8,
+   "atmp_f": 38,
    "wtmp_f": 47
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-30T14:30:00Z",
-   "wdir": 280,
-   "wspd_kt": 11.1,
-   "gst_kt": 15.9,
-   "pres_mb": 1009.1,
-   "atmp_f": 35
+   "time": "2026-12-30T16:30:00Z",
+   "wdir": 270,
+   "wspd_kt": 12.1,
+   "gst_kt": 21.0,
+   "pres_mb": 1008.4,
+   "atmp_f": 39
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-30T14:30:00Z",
-   "wdir": 280,
-   "wspd_kt": 13.0,
-   "gst_kt": 17.1,
-   "pres_mb": 1009.0,
-   "atmp_f": 35,
+   "time": "2026-12-30T16:18:00Z",
+   "wdir": 310,
+   "wspd_kt": 20.0,
+   "gst_kt": 26.0,
+   "pres_mb": 1008.6,
+   "atmp_f": 36,
    "wtmp_f": 46
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-30T14:30:00Z",
-   "atmp_f": 36
+   "time": "2026-12-30T16:30:00Z",
+   "atmp_f": 38
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-30T15:00:00Z",
+   "time": "2026-12-30T16:00:00Z",
    "wvht_ft": 5.6,
-   "dpd_s": 10.0,
-   "mwd": 160,
-   "atmp_f": 36,
+   "dpd_s": 5.0,
+   "mwd": 312,
+   "atmp_f": 40,
    "wtmp_f": 52
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-30T15:00:00Z",
-   "wdir": 310,
-   "wspd_kt": 22.9,
-   "gst_kt": 26.0,
-   "pres_mb": 1009.0
+   "time": "2026-12-30T17:00:00Z",
+   "wdir": 320,
+   "wspd_kt": 21.0,
+   "gst_kt": 24.1,
+   "pres_mb": 1008.6
   }
  ],
  "uscg": [
