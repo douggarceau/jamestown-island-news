@@ -1,69 +1,69 @@
 {
- "updated": "2026-12-30T08:28:34Z",
+ "updated": "2026-12-30T09:26:33Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-30T07:30:00Z",
-   "wdir": 10,
-   "wspd_kt": 8.9,
-   "gst_kt": 14.0,
-   "pres_mb": 1006.1,
-   "atmp_f": 38,
+   "time": "2026-12-30T08:48:00Z",
+   "wdir": 360,
+   "wspd_kt": 6.0,
+   "gst_kt": 11.1,
+   "pres_mb": 1006.2,
+   "atmp_f": 37,
    "wtmp_f": 49
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-30T07:30:00Z",
-   "wdir": 320,
-   "wspd_kt": 6.0,
-   "gst_kt": 8.0,
-   "pres_mb": 1006.5,
+   "time": "2026-12-30T08:48:00Z",
+   "wdir": 280,
+   "wspd_kt": 1.9,
+   "gst_kt": 4.1,
+   "pres_mb": 1006.1,
    "atmp_f": 34
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-30T07:30:00Z",
-   "wdir": 300,
-   "wspd_kt": 2.9,
-   "gst_kt": 7.0,
-   "pres_mb": 1006.6,
-   "atmp_f": 35,
-   "wtmp_f": 47
+   "time": "2026-12-30T08:48:00Z",
+   "wdir": 290,
+   "wspd_kt": 1.9,
+   "gst_kt": 8.0,
+   "pres_mb": 1005.6,
+   "atmp_f": 34,
+   "wtmp_f": 46
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-30T07:30:00Z",
+   "time": "2026-12-30T08:30:00Z",
    "atmp_f": 36
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-30T08:00:00Z",
-   "wvht_ft": 6.2,
-   "dpd_s": 11.0,
-   "mwd": 146,
-   "atmp_f": 42,
+   "time": "2026-12-30T09:00:00Z",
+   "wvht_ft": 5.9,
+   "dpd_s": 10.0,
+   "mwd": 163,
+   "atmp_f": 41,
    "wtmp_f": 52
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-30T08:00:00Z",
-   "wdir": 360,
-   "wspd_kt": 14.0,
-   "gst_kt": 15.9,
-   "pres_mb": 1007.1
+   "time": "2026-12-30T09:00:00Z",
+   "wdir": 350,
+   "wspd_kt": 15.0,
+   "gst_kt": 17.1,
+   "pres_mb": 1006.2
   }
  ],
  "uscg": [
@@ -368,7 +368,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612301900;;933709\nFZUS51 KBOX 300603\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n103 AM EST Wed Dec 30 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-301900-\nNarragansett Bay-\n103 AM EST Wed Dec 30 2026\n\n.REST OF TONIGHT...NW winds 5 to 10 kt. Waves 2 to 3 ft. A chance\nof snow. \n.WED...NW winds 10 to 15 kt with gusts up to 20 kt. Waves 2 to\n3 ft. Snow likely with a chance of rain in the morning. \n.WED NIGHT...NW winds 10 to 15 kt with gusts up to 20 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 3 ft. \n.THU...NW winds 5 to 10 kt. Waves around 2 ft. \n.THU NIGHT...NW winds around 5 kt. Waves around 2 ft. \n.FRI AND FRI NIGHT...NW winds 5 to 10 kt. Waves around 2 ft. \n.SAT...N winds 5 to 10 kt. Waves around 2 ft. A chance of rain\nand snow. \n.SAT NIGHT...N winds 10 to 15 kt with gusts up to 20 kt. Waves\n2 to 3 ft. A chance of rain. \n.SUN AND SUN NIGHT...N winds 10 to 15 kt with gusts up to 20 kt.\nWaves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612302200;;942781\nFZUS51 KBOX 300903\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n402 AM EST Wed Dec 30 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-302200-\nNarragansett Bay-\n402 AM EST Wed Dec 30 2026\n\n.TODAY...NW winds 10 to 15 kt with gusts up to 20 kt. Waves 2 to\n3 ft. Snow likely with a chance of rain this morning, then a\nslight chance of rain this afternoon. \n.TONIGHT...NW winds 10 to 15 kt with gusts up to 20 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 3 ft. \n.THU...NW winds 5 to 10 kt. Waves around 2 ft. \n.THU NIGHT...NW winds around 5 kt. Waves around 2 ft. \n.FRI...N winds around 5 kt, becoming SW in the afternoon. Waves\naround 2 ft. \n.FRI NIGHT...W winds around 5 kt. Waves 1 foot or less, then\naround 2 ft after midnight. \n.SAT...N winds 5 to 10 kt. Waves around 2 ft. A chance of rain. \n.SAT NIGHT...N winds 15 to 20 kt. Waves 2 to 3 ft. A chance of\nrain. \n.SUN AND SUN NIGHT...N winds 15 to 20 kt, diminishing to 10 to\n15 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
