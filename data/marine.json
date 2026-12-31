@@ -1,40 +1,37 @@
 {
- "updated": "2026-12-30T23:24:34Z",
+ "updated": "2026-12-31T00:39:13Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-30T22:30:00Z",
-   "wdir": 280,
-   "wspd_kt": 12.1,
-   "gst_kt": 17.1,
-   "pres_mb": 1012.9,
-   "atmp_f": 41,
+   "time": "2026-12-30T23:48:00Z",
+   "wdir": 300,
+   "wspd_kt": 9.9,
+   "gst_kt": 18.1,
+   "pres_mb": 1014.7,
    "wtmp_f": 47
   },
   {
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-30T22:30:00Z",
+   "time": "2026-12-30T23:48:00Z",
    "wdir": 280,
-   "wspd_kt": 8.9,
-   "gst_kt": 13.0,
-   "pres_mb": 1012.9,
-   "atmp_f": 41
+   "wspd_kt": 5.1,
+   "gst_kt": 12.1,
+   "pres_mb": 1014.7
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-30T22:30:00Z",
-   "wdir": 300,
-   "wspd_kt": 9.9,
-   "gst_kt": 13.0,
-   "pres_mb": 1012.7,
-   "atmp_f": 40,
+   "time": "2026-12-30T23:48:00Z",
+   "wdir": 280,
+   "wspd_kt": 14.0,
+   "gst_kt": 18.1,
+   "pres_mb": 1014.3,
    "wtmp_f": 46
   },
   {
@@ -48,22 +45,22 @@
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-30T23:00:00Z",
+   "time": "2026-12-31T00:00:00Z",
    "wvht_ft": 5.9,
-   "dpd_s": 5.0,
-   "mwd": 266,
-   "atmp_f": 45,
+   "dpd_s": 6.0,
+   "mwd": 268,
+   "atmp_f": 44,
    "wtmp_f": 52
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-30T22:00:00Z",
-   "wdir": 310,
-   "wspd_kt": 14.0,
-   "gst_kt": 15.0,
-   "pres_mb": 1012.3
+   "time": "2026-12-30T23:00:00Z",
+   "wdir": 300,
+   "wspd_kt": 22.0,
+   "gst_kt": 25.1,
+   "pres_mb": 1013.4
   }
  ],
  "uscg": [
@@ -368,7 +365,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612311000;;973807\nFZUS51 KBOX 302103\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n403 PM EST Wed Dec 30 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-311000-\nNarragansett Bay-\n403 PM EST Wed Dec 30 2026\n\n.TONIGHT...NW winds 10 to 15 kt with gusts up to 20 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 3 ft. \n.THU...NW winds 5 to 10 kt. Waves around 2 ft. \n.THU NIGHT...NW winds 5 to 10 kt. Waves around 2 ft. \n.FRI...NW winds around 5 kt, becoming SW in the afternoon. Waves\naround 2 ft. \n.FRI NIGHT...W winds around 5 kt. Waves around 2 ft. \n.SAT AND SAT NIGHT...N winds 15 to 20 kt. Waves 2 to 3 ft. A\nchance of rain. A chance of snow. \n.SUN THROUGH MON NIGHT...N winds 15 to 20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202612311300;;981717\nFZUS51 KBOX 310003\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n702 PM EST Wed Dec 30 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-311300-\nNarragansett Bay-\n702 PM EST Wed Dec 30 2026\n\n.TONIGHT...NW winds 10 to 15 kt with gusts up to 20 kt,\ndiminishing to 5 to 10 kt after midnight. Waves 2 to 3 ft. \n.THU...NW winds 5 to 10 kt. Waves around 2 ft. \n.THU NIGHT...NW winds 5 to 10 kt. Waves around 2 ft. \n.FRI...NW winds around 5 kt, becoming SW in the afternoon. Waves\naround 2 ft. \n.FRI NIGHT...W winds around 5 kt. Waves around 2 ft. \n.SAT AND SAT NIGHT...N winds 15 to 20 kt. Waves 2 to 3 ft. A\nchance of rain. A chance of snow. \n.SUN THROUGH MON NIGHT...N winds 15 to 20 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
