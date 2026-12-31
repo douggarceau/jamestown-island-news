@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T11:24:25Z",
+ "updated": "2026-12-31T12:29:46Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-31T10:48:00Z",
-   "wdir": 310,
-   "wspd_kt": 8.0,
-   "gst_kt": 9.9,
-   "pres_mb": 1019.4,
+   "time": "2026-12-31T11:48:00Z",
+   "wdir": 300,
+   "wspd_kt": 6.0,
+   "gst_kt": 8.9,
+   "pres_mb": 1019.5,
    "atmp_f": 30,
    "wtmp_f": 47
   },
@@ -18,22 +18,22 @@
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-31T10:48:00Z",
-   "wdir": 230,
+   "time": "2026-12-31T11:48:00Z",
+   "wdir": 270,
    "wspd_kt": 2.9,
    "gst_kt": 4.1,
    "pres_mb": 1019.5,
-   "atmp_f": 27
+   "atmp_f": 26
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-31T10:48:00Z",
-   "wdir": 310,
+   "time": "2026-12-31T11:48:00Z",
+   "wdir": 300,
    "wspd_kt": 11.1,
-   "gst_kt": 13.0,
-   "pres_mb": 1019.1,
+   "gst_kt": 12.1,
+   "pres_mb": 1019.3,
    "atmp_f": 29,
    "wtmp_f": 44
   },
@@ -41,17 +41,17 @@
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-31T10:48:00Z",
-   "atmp_f": 29
+   "time": "2026-12-31T11:48:00Z",
+   "atmp_f": 28
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-31T10:30:00Z",
-   "wvht_ft": 4.9,
+   "time": "2026-12-31T12:00:00Z",
+   "wvht_ft": 4.3,
    "dpd_s": 10.0,
-   "mwd": 178,
+   "mwd": 170,
    "atmp_f": 36,
    "wtmp_f": 51
   },
@@ -59,11 +59,11 @@
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-31T10:00:00Z",
+   "time": "2026-12-31T11:00:00Z",
    "wdir": 320,
    "wspd_kt": 13.0,
    "gst_kt": 15.0,
-   "pres_mb": 1019.4
+   "pres_mb": 1019.7
   }
  ],
  "uscg": [
@@ -101,17 +101,6 @@
    "desc": "RI- NARRANGANSETT BAY - WEST PASSAGE – UNEXPLODED ORDNANCE-UPDATE 9/2/2022 Sixteen (16) unexploded ordnances have been located via survey in Narragansett Bay – West Passage in positions: (1.) 41-27-7.68N 071-24-35.64W; (2.) 41-27-25.74N 071-24-38.94W; (3.) 41-27-33.60N 071-24-38.34W (4.) 41-24-49.80N 071-22-58.14W (5.) 41-26-40.32N 071-24-42.54W (6.) 41-26-34.44N 071-24-8.22W; (7.) 41-26-00.18N 071-24-30.48W;(8.) 41-28-00.96N 071-24-28.68W; (9.) 41-24-43.74N 071-4.26.40W; (10.) 41-24-56.52N 071-21-59.64W; (11.) 41-24-52.62N 071-23-43.62W; (12.) 41-27-38.88N 071-24-6.978W; (13.) 41-26-4.324N 071-24-30.591W; (14.) 41-27-36.236N 071-24-37.026N; (15.) 41-26-44.709N 071-24-38.97W; (16.) 41-24-45.927N 071-21-39.508W. Mariners are urged to avoid the ordnances and transit the area with caution."
   },
   {
-   "title": "Sector Southeastern New England, Submerged Lands Act (SLA) - West Passage/General/Miscellaneous",
-   "group": "Miscellaneous",
-   "type": "",
-   "waterway": "West Passage",
-   "begin": "2026-10-13",
-   "end": "2026-12-31",
-   "updated": "2026-10-13",
-   "nm": 3.4,
-   "desc": "General/Miscellaneous From: 2026-10-13 To: 2026-12-31 Location: 41-26-37.572N/071-20-37.536W 41-22-38.388N/071-18-48.780W 41-22-43.032N/071-27-26.640W 41-26-34.764N/071-24-57.096W 41-26-37.572N/071-20-37.536W Anduril Industries will conduct autonomous underwater vehicle testing in Rhode Island Sound from October 1, 2026, through December 31, 2026, daily from 0600 to 1800. Operations will involve a 19-foot autonomous underwater vehicle and support vessel F/V VOYAGER. The operating area is bounded by the approximate positions listed above. Mariners are requested to use caution when transiting the area. F/V VOYAGER may be contacted on VHF-FM channels 16 and 13. Once submerged and on mission, the AUV will be restricted in its ability to maneuver until it reaches its preset destination. the underwater vehicle will not operate in marked channels of separation schemes."
-  },
-  {
    "title": "Sector Southeastern New England, Submerged Lands Act (SLA) - Sakonnet River/General/Miscellaneous",
    "group": "Miscellaneous",
    "type": "",
@@ -143,17 +132,6 @@
    "updated": "2026-11-04",
    "nm": 10.4,
    "desc": "General/Hazards To Navigation/Obstructions From: 2026-11-04 To: 2027-05-03 Blue Acres Aquaculture will conduct seaweed aquaculture operations in the Harbor of Refuge, Point Judith, Narragansett, Rhode Island, from November 1, 2026, through May 1, 2027. The aquaculture site is bounded by the following approximate positions: 41°21'33.95\" N, 071°30'29.95\" W; 41°21'24.95\" N, 071°30'34.67\" W; 41°21'32.23\" N, 071°30'25.88\" W; and 41°21'23.14\" N, 071°30'30.46\" W. Mariners are advised of anchors, buoys, and lines associated with the operation and are urged to exercise caution when transiting the area"
-  },
-  {
-   "title": "Providence River Approach - Bristol Harbor/General/Miscellaneous",
-   "group": "Miscellaneous",
-   "type": "",
-   "waterway": "Bristol Harbor",
-   "begin": "2026-05-12",
-   "end": "2026-12-31",
-   "updated": "2026-05-13",
-   "nm": 10.8,
-   "desc": "General/Miscellaneous From: 2025-11-14 To: 2026-12-31 Location: 41-39-45.216N/071-16-29.964W Jaia Robotics will be conducting autonomous underwater vehicle testing, in Narragansett Bay, Monday through Friday, between 8:00am to 7:00pm. The autonomous, underwater, vehicles are around 36 inches in length, and the vehicles come in red/yellow configurations."
   },
   {
    "title": "Greenwich Bay Approach - Greenwich Bay/General/Hazards To Navigation/Obstructions",
@@ -220,28 +198,6 @@
    "updated": "2026-05-05",
    "nm": 15.5,
    "desc": "General/Bridges/Repairs, Painting, Or Fender Replacement From: 2026-05-18 To: 2027-02-01 Location: 41-42-33.510N/071-10-13.650W Bridge Name: I 195 Bridge From May 18, 2026 – January 31, 2027, daily between 7:00 a.m. and 5:00 p.m., fender repairs using barges will be conducted on the Braga (I-195) Bridge across the Taunton River, mile 0.4, between Fall River and Somerset, MA. While material barges are on site, the width of the channel will be reduced from 400 feet to approximately 335 feet. Mariners requiring additional information regarding this project can contact the contractor on-site via marine radio VHF-FM Ch. 13/16 or by calling 978-844-4768. Mariners are advised to exercise caution when transiting this area."
-  },
-  {
-   "title": "Providence River Approach - Providence River/General/Marine Construction (Excluding Bridges)/Dredging",
-   "group": "Marine Construction (Excluding Bridges)",
-   "type": "Dredging",
-   "waterway": "Providence River",
-   "begin": "2026-11-13",
-   "end": "2026-12-31",
-   "updated": "2026-11-18",
-   "nm": 16.3,
-   "desc": "General/Marine Construction (Excluding Bridges)/Dredging From: 2026-11-13 To: 2026-12-31 Location: 41-46-08.580N/071-23-10.140W 41-46-04.584N/071-23-09.924W 41-46-03.576N/071-23-14.892W 41-46-08.508N/071-23-15.720W 41-46-08.580N/071-23-10.140W Mariners are advised that OSM Marine will conduct Maintenance dredging inside marina basin of the Rhode Island Yacht Club with disposal of the material into the Providence River CAD cell. from November 18 through December 31, 2026. There will be 8 – 10 dumps over the course of the project. The primary work site is located near 41° 48’ 33.28′”N, 71°23’ 47.83′”W, with a lay barge positioned near Buoy 19 at approximately 41°01.3′ N, 73°07.1′ W. Vessels may contact project equipment on VHF-FM Channels 13 and 16. Mariners are urged to proceed at their slowest safe speed to minimize wake and use caution when passing."
-  },
-  {
-   "title": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
-   "group": "LAA/RNA",
-   "type": "Safety Zone",
-   "waterway": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)",
-   "begin": "2026-12-23",
-   "end": "2026-12-31",
-   "updated": "2026-12-22",
-   "nm": 18.2,
-   "desc": "General/LAA/RNA/Safety Zone From: 2026-12-23 To: 2026-12-31 A 500-meter Safety Zone may be enforced around Ørsted Northeast Program operations from 8:00am, December 23, 2026, to 8:00am, December 30, 2026, Mariners are to avoid transiting within 500-meters of the following positions: Sunrise Wind Lease Area 487 Offshore Converter Station (OCS): AU08: 40-59-36.262N, 071-07-16.954W. Sunrise Wind Lease Area 487 Wind Turbine Generator (WTG) AV09: 40-58-36.944N, 71-05-55.245W, AT12: 41-00-41.732N, 71-02-01.390W, AS13: 41-01-43.145N, 71-00-43.977W, AS14: 41-01-44.201N, 70-59-24.872 W Northeast Program SCYLLA and supporting vessels are installing wind turbine generators (WTGs). Components are stored in New London, CT. Barge 455-8 and tugs SAM and OCEAN SUN transport one complete WTG per roundtrip. LEVIATHAN is stationed at AU08 for offshore converter station commissioning. ARIES RAM XII is condu"
   },
   {
    "title": "Sector Southeastern New England, Exclusive Economic Zone (EEZ)/General/LAA/RNA/Safety Zone",
@@ -368,7 +324,7 @@
  "cwf": {
   "zone": "ANZ236",
   "name": "Narragansett Bay",
-  "text": "Expires:202612312200;;003390\nFZUS51 KBOX 310903\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n403 AM EST Thu Dec 31 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-312200-\nNarragansett Bay-\n403 AM EST Thu Dec 31 2026\n\n.TODAY...NW winds 5 to 10 kt. Waves around 2 ft. \n.TONIGHT...N winds around 5 kt. Waves around 2 ft. \n.FRI...N winds around 5 kt, becoming SW in the afternoon. Waves\naround 2 ft. \n.FRI NIGHT...W winds around 5 kt, becoming NW after midnight.\nWaves around 2 ft. \n.SAT...N winds 5 to 10 kt, increasing to 10 to 15 kt with gusts\nup to 20 kt in the afternoon. Waves around 2 ft. A chance of\nrain. \n.SAT NIGHT...N winds 15 to 20 kt with gusts up to 25 kt. Waves\n2 to 3 ft. A chance of rain in the evening. \n.SUN THROUGH MON NIGHT...N winds 15 to 20 kt with gusts up to\n25 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
+  "text": "Expires:202701010100;;010942\nFZUS51 KBOX 311203\nCWFBOX\n\nCoastal Waters Forecast for Massachusetts and Rhode Island\nNational Weather Service Boston/Norton MA\n703 AM EST Thu Dec 31 2026\n\nCoastal waters from the Merrimack River MA to Watch Hill RI out\nto 60 NM\n\n\nANZ236-010100-\nNarragansett Bay-\n703 AM EST Thu Dec 31 2026\n\n.TODAY...NW winds 5 to 10 kt. Waves around 2 ft. \n.TONIGHT...N winds around 5 kt. Waves around 2 ft. \n.FRI...N winds around 5 kt, becoming SW in the afternoon. Waves\naround 2 ft. \n.FRI NIGHT...W winds around 5 kt, becoming NW after midnight.\nWaves around 2 ft. \n.SAT...N winds 5 to 10 kt, increasing to 10 to 15 kt with gusts\nup to 20 kt in the afternoon. Waves around 2 ft. A chance of\nrain. \n.SAT NIGHT...N winds 15 to 20 kt with gusts up to 25 kt. Waves\n2 to 3 ft. A chance of rain in the evening. \n.SUN THROUGH MON NIGHT...N winds 15 to 20 kt with gusts up to\n25 kt. Waves 2 to 3 ft.  \n\nSeas are reported as significant wave height, which is the\naverage of the highest third of the waves. Individual wave\nheights may be more than twice the significant wave height.\n\n$$"
  },
  "errors": []
 }
