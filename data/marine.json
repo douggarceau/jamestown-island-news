@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T21:24:15Z",
+ "updated": "2026-12-31T22:24:06Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-31T20:48:00Z",
-   "wdir": 360,
-   "wspd_kt": 5.1,
-   "gst_kt": 7.0,
-   "pres_mb": 1019.8,
+   "time": "2026-12-31T21:48:00Z",
+   "wdir": 350,
+   "wspd_kt": 7.0,
+   "gst_kt": 9.9,
+   "pres_mb": 1020.3,
    "atmp_f": 44,
    "wtmp_f": 46
   },
@@ -18,52 +18,52 @@
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-31T20:48:00Z",
-   "wdir": 330,
-   "wspd_kt": 8.9,
-   "gst_kt": 11.1,
-   "pres_mb": 1019.7,
-   "atmp_f": 45
+   "time": "2026-12-31T21:48:00Z",
+   "wdir": 300,
+   "wspd_kt": 1.9,
+   "gst_kt": 2.9,
+   "pres_mb": 1020.5,
+   "atmp_f": 41
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-31T20:48:00Z",
-   "wdir": 320,
-   "wspd_kt": 11.1,
-   "gst_kt": 12.1,
-   "pres_mb": 1019.5,
-   "atmp_f": 44,
+   "time": "2026-12-31T21:48:00Z",
+   "wdir": 340,
+   "wspd_kt": 8.9,
+   "gst_kt": 11.1,
+   "pres_mb": 1020.2,
+   "atmp_f": 42,
    "wtmp_f": 46
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-31T20:30:00Z",
-   "atmp_f": 43
+   "time": "2026-12-31T21:48:00Z",
+   "atmp_f": 41
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-31T20:30:00Z",
-   "wvht_ft": 3.3,
+   "time": "2026-12-31T22:00:00Z",
+   "wvht_ft": 2.6,
    "dpd_s": 10.0,
-   "mwd": 167,
-   "atmp_f": 40,
+   "mwd": 163,
+   "atmp_f": 41,
    "wtmp_f": 51
   },
   {
    "id": "BUZM3",
    "name": "Buzzards Bay tower",
    "what": "Offshore tower: wind, pressure",
-   "time": "2026-12-31T21:00:00Z",
-   "wdir": 20,
-   "wspd_kt": 2.9,
-   "gst_kt": 4.1,
-   "pres_mb": 1020.2
+   "time": "2026-12-31T22:00:00Z",
+   "wdir": 330,
+   "wspd_kt": 12.1,
+   "gst_kt": 13.0,
+   "pres_mb": 1020.7
   }
  ],
  "uscg": [
