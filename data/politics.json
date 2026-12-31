@@ -1,5 +1,5 @@
 {
- "asof": "2026-12-24",
+ "asof": "2026-12-31",
  "note": "Politics (owner directive, Dec 17, 2026). Order: \"top\" (scandals and officials arrested and charged), then \"official\" (Jamestown only: Police, Fire, Town Council, Town Hall announcements), then \"council\", then the rest; newest first within each. openStories is the running file of open political stories checked daily for genuine new developments; a follow-up story lists the earlier ids in \"follows\".",
  "stories": [
   {
@@ -302,6 +302,51 @@
     "credit": "Jamestown Island News",
     "graphic": true
    }
+  },
+  {
+   "id": "jt-pol-1221-ferry-landing",
+   "date": "2026-12-21",
+   "kind": "Town Council",
+   "council": true,
+   "headline": "Town Council directs administration to move ahead with old ferry landing upgrades at East Ferry",
+   "body": [
+    "The Jamestown Town Council, at its Dec. 21 meeting, directed the town administration to move forward with a three-phase rehabilitation of the old ferry landing at East Ferry, the Jamestown Press reported Dec. 31. Town Administrator Ed Mello described the site as “the rock pile that is directly south of the woodpile pier.” The first phase, which could be done this offseason, is estimated at about $250,000; TPG would contribute $25,000 on top of its annual lease, the state’s coastal regulatory agency has already given permission, and five fender piles are financed by Cruise RI, operator of the Jamestown Newport Ferry. The second phase adds two seasonal sail shades, and the third a ticket booth and public bathroom, with $35,000 estimated for the bathroom building.",
+    "The whole project was estimated at about $800,000, the Press reported, and having the town manage the work rather than hiring a contractor through a request for proposals lowered the estimate to about $417,000. The waterfront reserve holds $593,000, and three leases bring in about $146,000 a year. “It’s a lot of work,” Mello said, “but not really a complex project.” Councilwoman Kirstin Reveron said, “I’m in favor of a bathroom that’s close.”"
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/council-shows-support-for-old-ferry-landing-upgrades/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-ferry-landing.svg",
+    "alt": "Graphic: Old ferry landing upgrades advance, Jamestown Town Council, Dec. 21, 2026",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
+  },
+  {
+   "id": "jt-pol-1231-woodpile-pier",
+   "date": "2026-12-31",
+   "kind": "Harbor Commission",
+   "headline": "Harbor Commission hears woodpile pier repairs will exceed $600,000",
+   "body": [
+    "Repairs to the woodpile pier at East Ferry are estimated to exceed $600,000, according to an engineering report from Tighe & Bond presented to the Jamestown Harbor Commission at its December meeting, the Jamestown Press reported Dec. 31. “The overall results of that survey were, in my words, disappointing,” said Jim Heagney, executive director of the waterfront. “They estimate the life expectancy of that pier between five and 10 years, or perhaps even one major storm away.” The engineers could not fully assess the pier underwater, found the outer half in worse condition and recommended a longer-range plan that includes replacing the pier.",
+    "Commissioner John Potter, who serves on the facilities subcommittee, said the urgent repairs would clean out the waterfront capital reserve. “It feels like quite an urgent thing we need to do,” he said. Commissioner Paul Sprague, also on the subcommittee, asked about a concrete floating wave attenuator as an alternative and said even replacing the outermost section would cost millions. Sprague said he believed the first 150 feet of the pier were paid for by the town and an early-1990s addition with a federal grant, and suggested seeking federal money again. No vote was reported and no dates were set for the next steps."
+   ],
+   "sources": [
+    [
+     "Jamestown Press",
+     "https://www.jamestownpress.com/articles/600k-needed-to-fix-woodpile-pier/"
+    ]
+   ],
+   "photo": {
+    "src": "img/graphics/politics-jt-woodpile-pier.svg",
+    "alt": "Graphic: Woodpile pier repairs estimated over $600,000, Jamestown Harbor Commission, December 2026",
+    "credit": "Jamestown Island News",
+    "graphic": true
+   }
   }
  ],
  "openStories": [
@@ -437,6 +482,22 @@
    "next": "Formal school budget presentation, date not set",
    "sources": [
     "https://www.jamestownpress.com/articles/school-district-presents-overview-of-budget-plans/"
+   ]
+  },
+  {
+   "id": "jt-east-ferry-waterfront",
+   "title": "East Ferry: old ferry landing upgrades and woodpile pier repairs",
+   "opened": "2026-12-31",
+   "storyIds": [
+    "jt-pol-1221-ferry-landing",
+    "jt-pol-1231-woodpile-pier"
+   ],
+   "status": "open",
+   "watch": "Phase 1 work at the old ferry landing; Harbor Commission and Town Council action on woodpile pier repairs, replacement planning and federal funding",
+   "next": "Phase 1 of the old ferry landing possible this offseason; no date set for pier decisions",
+   "sources": [
+    "https://www.jamestownpress.com/articles/council-shows-support-for-old-ferry-landing-upgrades/",
+    "https://www.jamestownpress.com/articles/600k-needed-to-fix-woodpile-pier/"
    ]
   }
  ]
