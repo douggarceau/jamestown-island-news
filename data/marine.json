@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-31T12:29:46Z",
+ "updated": "2026-12-31T13:25:40Z",
  "note": "Collected hourly from NOAA NDBC, U.S. Coast Guard NAVCEN and NWS. Not for navigation.",
  "buoys": [
   {
    "id": "NWPR1",
    "name": "Newport (Naval Station pier)",
    "what": "Shore station: wind, pressure, water temperature",
-   "time": "2026-12-31T11:48:00Z",
-   "wdir": 300,
-   "wspd_kt": 6.0,
-   "gst_kt": 8.9,
-   "pres_mb": 1019.5,
+   "time": "2026-12-31T12:48:00Z",
+   "wdir": 310,
+   "wspd_kt": 7.0,
+   "gst_kt": 11.1,
+   "pres_mb": 1019.4,
    "atmp_f": 30,
    "wtmp_f": 47
   },
@@ -18,40 +18,40 @@
    "id": "PDVR1",
    "name": "Quonset / Port of Davisville",
    "what": "Shore station: wind, water temperature",
-   "time": "2026-12-31T11:48:00Z",
+   "time": "2026-12-31T12:48:00Z",
    "wdir": 270,
    "wspd_kt": 2.9,
-   "gst_kt": 4.1,
-   "pres_mb": 1019.5,
-   "atmp_f": 26
+   "gst_kt": 5.1,
+   "pres_mb": 1019.3,
+   "atmp_f": 28
   },
   {
    "id": "CPTR1",
    "name": "Conimicut Light",
    "what": "Upper bay: wind, water temperature",
-   "time": "2026-12-31T11:48:00Z",
-   "wdir": 300,
-   "wspd_kt": 11.1,
-   "gst_kt": 12.1,
-   "pres_mb": 1019.3,
-   "atmp_f": 29,
-   "wtmp_f": 44
+   "time": "2026-12-31T12:48:00Z",
+   "wdir": 310,
+   "wspd_kt": 12.1,
+   "gst_kt": 15.0,
+   "pres_mb": 1019.0,
+   "atmp_f": 28,
+   "wtmp_f": 43
   },
   {
    "id": "PRUR1",
    "name": "Prudence Island",
    "what": "Mid-bay: air temperature, wind",
-   "time": "2026-12-31T11:48:00Z",
-   "atmp_f": 28
+   "time": "2026-12-31T12:48:00Z",
+   "atmp_f": 29
   },
   {
    "id": "44097",
    "name": "Block Island buoy (offshore)",
    "what": "Open ocean: wave height, period, direction",
-   "time": "2026-12-31T12:00:00Z",
+   "time": "2026-12-31T13:00:00Z",
    "wvht_ft": 4.3,
-   "dpd_s": 10.0,
-   "mwd": 170,
+   "dpd_s": 11.0,
+   "mwd": 163,
    "atmp_f": 36,
    "wtmp_f": 51
   },
