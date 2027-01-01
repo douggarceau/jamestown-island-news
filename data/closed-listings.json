@@ -169,6 +169,41 @@
     "deadline": null,
     "last_checked": "2026-11-12"
    }
+  },
+  {
+   "date": "2027-01-01",
+   "file": "gigs.json",
+   "section": "jobs",
+   "reason": "deadline 2026-12-31 passed",
+   "item": {
+    "id": "JT-FD-5606",
+    "employer": "Jamestown Fire Department",
+    "title": "EMT-Paramedic / EMT-Cardiac / AEMT-Cardiac",
+    "category": "Town and public service",
+    "location_scope": "Jamestown worksite",
+    "address": "Not published",
+    "pay_text": "$26.80/hour in body; $26.27/hour in header — confirm",
+    "hours": "Part-time; 8 a.m.–6 p.m. or 6 p.m.–8 a.m.",
+    "requirements": "Valid Rhode Island qualifying EMS license; firefighter training not required.",
+    "arrangement": "Part-time in recruiting ad; town also has a per-diem contractor notice",
+    "source_url": "https://www.firefighterapp.com/Jamestown-RI-Part-Time-Jobs/5606/",
+    "application_url": "https://www.firefighterapp.com/Jamestown-RI-Part-Time-Jobs/5606/",
+    "source_kind": "employer_or_authorized_recruitment",
+    "phone": "Not published",
+    "email": "mlopes@jamestownfd.com",
+    "contact_note": "",
+    "notes": [
+     "Ad states Sunday/holiday rate of $40.20/hour.",
+     "Published application fee: $35.",
+     "Town EMS per-diem contractor notice is tracked as a related notice, not counted as an additional vacancy without proof that it is distinct.",
+     "W-2 versus contract classification needs clarification from employer."
+    ],
+    "priority": "standard",
+    "date_posted": null,
+    "date_posted_display": null,
+    "deadline": "2026-12-31T23:59:00-05:00",
+    "last_checked": "2026-11-12"
+   }
   }
  ]
 }
