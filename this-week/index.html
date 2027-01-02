@@ -61,4 +61,4 @@ fetch('/data/cal.json',{cache:'no-cache'}).then(r=>r.json()).then(j=>{const E=(j
 const seen=new Set(),G={};E.sort((a,b)=>a.date.localeCompare(b.date)||mins(a.time)-mins(b.time)||a.artists.localeCompare(b.artists)).forEach(e=>{const k=e.date+'|'+e.time+'|'+e.artists.toLowerCase();if(seen.has(k))return;seen.add(k);(G[e.date]=G[e.date]||[]).push(e)});
 let h='';for(let i=0;i<7;i++){const k=add(td,i),L=G[k]||[];h+='<h2 class="dayh">'+X(day(k))+'</h2>'+(L.length?'<ul class="rows">'+L.map(e=>{const t=/^https?:/.test(e.url||'')?'<a href="'+X(e.url)+'" rel="noopener">'+X(e.artists)+'</a>':X(e.artists);return '<li><span class="t">'+X(e.time||'All day')+'</span> <b>'+t+'</b><small>'+X(e.venue||'')+'</small></li>'}).join('')+'</ul>':'<p class="none">Nothing listed yet.</p>')}
 box.innerHTML=h;box.dataset.from=td}).catch(()=>{})})();</script>
-</body></html>
+<script src="/imx.js?v=1" defer></script></body></html>
